@@ -322,5 +322,8 @@
   .md-typeset a.case-card, .md-typeset ol.timeline > li, .md-typeset .numbered > ol > li { break-inside: avoid; }
   .md-typeset h2.bar-title { break-after: avoid; margin-top: 2.4rem; }
   .md-typeset .ask, .md-typeset .takeaway { box-shadow: none; }
+  /* grid のままだと一覧が丸ごと次のページへ送られるので、印刷時は縦に並べる */
+  .md-typeset .cases { display: block; }
+  .md-typeset a.case-card { margin-bottom: 0.8rem; }
   .md-typeset .case-nav { display: none; }
 }

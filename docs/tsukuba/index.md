@@ -74,11 +74,11 @@ hide:
 
 </div>
 
-## 是正措置として、何が行われましたか？ {.bar-title}
+## 是正措置として、何が伝えられましたか？ {.bar-title}
 
 <div class="body" markdown>
 
-**多くの点が改められました。**
+**多くの点が改められました。通報した人に通知されたのかは、確認できていません。**
 {.answer}
 
 - 訪問は原則複数に。通報者は、市の対応が速かったと述べている
@@ -134,7 +134,7 @@ hide:
 
 </div>
 
-## この事例が示すこと {.bar-title}
+## この事例から言えること {.bar-title}
 
 <div class="body takeaway" markdown>
 

@@ -92,7 +92,7 @@
   box-sizing: border-box;
   width: 100%;
   max-width: var(--col);
-  margin: 4.6rem auto 1.5rem;
+  margin: 4.6rem auto 1.5rem !important; /* 共通CSSの h2 上余白（!important）に勝たせる */
   padding-left: 1rem;
   font-family: var(--serif);
   font-size: 1.25rem;
@@ -127,6 +127,7 @@
   height: 1px;
   background: var(--line-strong);
 }
+.md-typeset .body > ul + p, .md-typeset .body > p + ul { margin-top: 1.1rem; }
 
 /* ---------- トップ：事例の一覧 ---------- */
 .md-typeset .cases { display: grid; gap: 1rem; }
@@ -290,7 +291,7 @@
   .md-typeset .hero-band .hero-ask { margin-top: 1.8rem; padding: 0.9rem 1rem; }
   .md-typeset .summary > div { display: block; }
   .md-typeset .summary dt { padding: 0 0 0.15rem; }
-  .md-typeset h2.bar-title { margin-top: 3.4rem; font-size: 1.15rem; }
+  .md-typeset h2.bar-title { margin-top: 3.4rem !important; font-size: 1.15rem; }
   .md-typeset a.case-card { padding: 1.1rem 1.1rem 0.9rem; }
   .md-typeset .case-dl { display: block; }
   .md-typeset .case-dl .k { display: block; padding-top: 0.5rem; }
@@ -320,10 +321,13 @@
   .md-typeset .hero-band .hero-ask { border-left-color: #003682; background: none; }
   .md-typeset .summary, .md-typeset .summary > div { border-color: #bbb; }
   .md-typeset a.case-card, .md-typeset ol.timeline > li, .md-typeset .numbered > ol > li { break-inside: avoid; }
-  .md-typeset h2.bar-title { break-after: avoid; margin-top: 2.4rem; }
+  .md-typeset h2.bar-title { break-after: avoid; margin-top: 2.2rem !important; }
   .md-typeset .ask, .md-typeset .takeaway { box-shadow: none; }
   /* grid のままだと一覧が丸ごと次のページへ送られるので、印刷時は縦に並べる */
   .md-typeset .cases { display: block; }
+  /* 縦並びの枠（flex）は中の各節をページの途中で分割できないので、印刷時は通常の流れにする */
+  .center-container { display: block; }
+  .md-typeset .hero-band { max-width: var(--col); margin: 0 auto; }
   .md-typeset a.case-card { margin-bottom: 0.8rem; }
   .md-typeset .case-nav { display: none; }
 }

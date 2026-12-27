@@ -32,7 +32,7 @@ hide:
 
 </div>
 
-## どこに、何回、通報しましたか？ {.bar-title}
+## どこに、通報しましたか？ {.bar-title}
 
 <div class="body" markdown>
 
@@ -45,7 +45,7 @@ hide:
 
 </div>
 
-## 会社から連絡はありましたか？ {.bar-title}
+## 連絡はありましたか？ {.bar-title}
 
 <div class="body" markdown>
 
@@ -127,7 +127,7 @@ hide:
 
 </div>
 
-## この事例が示すこと {.bar-title}
+## この事例から言えること {.bar-title}
 
 <div class="body takeaway" markdown>
 

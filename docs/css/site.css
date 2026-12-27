@@ -309,6 +309,8 @@
 
 /* ---------- 印刷（PDFにして渡すとき） ---------- */
 @media print {
+  /* 帯の色を使わず、文字を黒にする（変数ごと差し替える） */
+  [data-md-color-scheme] { --hero-fg: #111111; --hero-muted: #555555; --hero-line: #bbbbbb; --hero-panel: transparent; }
   .hero-band::before { display: none; }
   .md-typeset .hero-band { padding: 0 0 1.5rem; }
   .md-typeset .hero-band h1,

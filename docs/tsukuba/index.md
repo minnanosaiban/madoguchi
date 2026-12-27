@@ -8,13 +8,19 @@ hide:
 
 <div class="center-container" markdown>
 
-<div class="hero-band" markdown>
+<div class="hero-band case-hero" markdown>
 
-# つくば市 <small>「事実なし」。同じ通知が、是正を求めていた</small>
+<p class="kicker">事例</p>
 
-**通報**　生活保護の事務の誤り、訪問時の安全、県の監査への事実と異なる回答など（市の職員）  
-**返ってきたもの**　最初の報告には1年余り判断が返らず。市の公益通報制度の通知は「事実なし」  
-**いま**　市の監査が管理職の重大な過失を認めた（2026年9月）。職員らは第三者による検証を求めている
+# つくば市
+
+<p class="hero-sub">「事実なし」。同じ通知が、是正を求めていた</p>
+
+<dl class="summary">
+<div><dt>通報</dt><dd>生活保護の事務の誤り、訪問時の安全、県の監査への事実と異なる回答など（市の職員）</dd></div>
+<div><dt>返ってきたもの</dt><dd>最初の報告には1年余り判断が返らず。市の公益通報制度の通知は「事実なし」</dd></div>
+<div><dt>いま</dt><dd>市の監査が管理職の重大な過失を認めた（2026年9月）。職員らは第三者による検証を求めている</dd></div>
+</dl>
 
 </div>
 
@@ -33,6 +39,7 @@ hide:
 <div class="body" markdown>
 
 **上司、市の公平委員会、市の公益通報制度、茨城県警。**
+{.answer}
 
 - 2022年11月：上司に、払い過ぎへの判断を求める記録票
 - 2023年12月：公平委員会に、訪問時の安全対策
@@ -46,6 +53,7 @@ hide:
 <div class="body" markdown>
 
 **最初の報告には、1年余り判断が返りませんでした。**
+{.answer}
 
 - 記録票は2024年1月、課長の印がないまま通報者の手元に戻った
 - 対象の世帯は、判断が出ないまま保護を終えた
@@ -58,6 +66,7 @@ hide:
 <div class="body" markdown>
 
 **現金の扱いと監査への回答をめぐる通報には、「事実なし」と通知されました。**
+{.answer}
 
 - 理由は、違法性が認められないこと（この通報をしたのが誰かは、確認できていません）
 - 同じ通知は、実態と違う監査報告を不適切な事務として、是正を求めていた
@@ -70,6 +79,7 @@ hide:
 <div class="body" markdown>
 
 **多くの点が改められました。**
+{.answer}
 
 - 訪問は原則複数に。通報者は、市の対応が速かったと述べている
 - 現金の扱いが改められた
@@ -90,33 +100,35 @@ hide:
 
 <div class="body" markdown>
 
-| 時期 | 出来事 |
-|---|---|
-| **2022年11月** | **上司に、払い過ぎへの判断を求める記録票を提出** |
-| 2023年10月 | 管理職との面談で、返還金の管理と国の負担金の仕組みを説明 |
-| 2023年11月 | 県の監査で、市が、ケースワーカーは現金を扱わないと説明 |
-| **2023年12月** | **公平委員会に、訪問時の安全対策を求める措置要求** |
-| 2023年12月〜2024年1月 | 訪問を原則複数に。現金の扱いを是正 |
-| 2024年1月 | 記録票が、課長の印がないまま戻る（提出から1年余り） |
-| 2024年2月 | 公平委員会が受理を通知 |
-| 2024年4月 | 通報者が異動 |
-| 2024年8月 | 市が、国の負担金の問題を管理職の認識不足と説明 |
-| 2024年9月 | 通報者が措置要求を取り下げ |
-| **2024年末** | **県警に公益通報。2025年1月に受理の通知** |
-| 2024年12月 | 県が特別監査の結果を通知。市の監査への回答を厳しく指摘 |
-| 2025年1月 | 市が県に、現金の扱いの黙認と、事実と違う報告を認める |
-| **2025年2月** | **市の公益通報制度が「事実なし」と通知。同じ通知で是正を要求** |
-| 2025年6月 | 市が調査報告書を公表 |
-| 2025年11月 | 別の職員が、県への虚偽報告について刑事告発 |
-| **2026年1月** | **市の公益通報制度に通報。2月に受理・調査開始の通知** |
-| 2026年3月・6月 | 第三者委員会を求める請願が、市議会で不採択 |
-| 2026年9月 | 市の監査が元課長らの重大な過失を認め、賠償請求を求める |
+<p class="t-legend"><span class="t-dot"></span>通報・申し入れと、それへの回答</p>
+
+<ol class="timeline">
+<li class="key"><span class="t-date">2022年11月</span><span class="t-text">上司に、払い過ぎへの判断を求める記録票を提出</span></li>
+<li><span class="t-date">2023年10月</span><span class="t-text">管理職との面談で、返還金の管理と国の負担金の仕組みを説明</span></li>
+<li><span class="t-date">2023年11月</span><span class="t-text">県の監査で、市が、ケースワーカーは現金を扱わないと説明</span></li>
+<li class="key"><span class="t-date">2023年12月</span><span class="t-text">公平委員会に、訪問時の安全対策を求める措置要求</span></li>
+<li><span class="t-date">2023年12月〜2024年1月</span><span class="t-text">訪問を原則複数に。現金の扱いを是正</span></li>
+<li><span class="t-date">2024年1月</span><span class="t-text">記録票が、課長の印がないまま戻る（提出から1年余り）</span></li>
+<li><span class="t-date">2024年2月</span><span class="t-text">公平委員会が受理を通知</span></li>
+<li><span class="t-date">2024年4月</span><span class="t-text">通報者が異動</span></li>
+<li><span class="t-date">2024年8月</span><span class="t-text">市が、国の負担金の問題を管理職の認識不足と説明</span></li>
+<li><span class="t-date">2024年9月</span><span class="t-text">通報者が措置要求を取り下げ</span></li>
+<li class="key"><span class="t-date">2024年末</span><span class="t-text">県警に公益通報。2025年1月に受理の通知</span></li>
+<li><span class="t-date">2024年12月</span><span class="t-text">県が特別監査の結果を通知。市の監査への回答を厳しく指摘</span></li>
+<li><span class="t-date">2025年1月</span><span class="t-text">市が県に、現金の扱いの黙認と、事実と違う報告を認める</span></li>
+<li class="key"><span class="t-date">2025年2月</span><span class="t-text">市の公益通報制度が「事実なし」と通知。同じ通知で是正を要求</span></li>
+<li><span class="t-date">2025年6月</span><span class="t-text">市が調査報告書を公表</span></li>
+<li><span class="t-date">2025年11月</span><span class="t-text">別の職員が、県への虚偽報告について刑事告発</span></li>
+<li class="key"><span class="t-date">2026年1月</span><span class="t-text">市の公益通報制度に通報。2月に受理・調査開始の通知</span></li>
+<li><span class="t-date">2026年3月・6月</span><span class="t-text">第三者委員会を求める請願が、市議会で不採択</span></li>
+<li><span class="t-date">2026年9月</span><span class="t-text">市の監査が元課長らの重大な過失を認め、賠償請求を求める</span></li>
+</ol>
 
 </div>
 
 ## 市の言い分 {.bar-title}
 
-<div class="body" markdown>
+<div class="body claim" markdown>
 
 調査は終了した。第三者委員会は不要である。
 
@@ -124,15 +136,19 @@ hide:
 
 ## この事例が示すこと {.bar-title}
 
-<div class="body" markdown>
+<div class="body takeaway" markdown>
 
 「事実なし」は、何もなかったという意味ではありませんでした。認定欄の一言だけでは、通報した人にも、あとから読む人にも、何が認められ何が認められなかったのかが伝わりません。
+
+</div>
+
+<div class="body sources" markdown>
 
 資料：[課長の印はなかった（通報者本人による公開記録）](https://kacho-no-in-wa-nakatta.cqqqqqa.chatgpt.site/)
 ※本人の公開記録の要約です。元の資料は確認していません。
 
 </div>
 
-<p class="case-back width-40"><a href="../">← トップページ</a></p>
+<p class="case-nav"><a href="../">← トップページ</a><a href="../dokkyo/">次の事例：獨協医科大学埼玉医療センター →</a></p>
 
 </div>

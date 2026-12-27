@@ -8,13 +8,19 @@ hide:
 
 <div class="center-container" markdown>
 
-<div class="hero-band" markdown>
+<div class="hero-band case-hero" markdown>
 
-# 獨協医科大学埼玉医療センター <small>是正を申し入れた後、職務から外された</small>
+<p class="kicker">事例</p>
 
-**通報**　リハビリの実施時間の過大申告など、診療報酬の請求に関する問題（言語聴覚士）  
-**返ってきたもの**　病院からも行政からも、調査結果の通知はなし（通報者の説明）  
-**いま**　50万円の賠償を命じる判決が確定（2025年1月）
+# 獨協医科大学埼玉医療センター
+
+<p class="hero-sub">是正を申し入れた後、職務から外された</p>
+
+<dl class="summary">
+<div><dt>通報</dt><dd>リハビリの実施時間の過大申告など、診療報酬の請求に関する問題（言語聴覚士）</dd></div>
+<div><dt>返ってきたもの</dt><dd>病院からも行政からも、調査結果の通知はなし（通報者の説明）</dd></div>
+<div><dt>いま</dt><dd>50万円の賠償を命じる判決が確定（2025年1月）</dd></div>
+</dl>
 
 </div>
 
@@ -35,6 +41,7 @@ hide:
 <div class="body" markdown>
 
 **病院長・事務局と、関東信越厚生局。**
+{.answer}
 
 - 病院長・事務局に、不正があるとして是正を申し入れた（判決の認定）
 - 2018年から、厚生局に通報した（通報者の説明）
@@ -46,6 +53,7 @@ hide:
 <div class="body" markdown>
 
 **いずれも、ありませんでした（通報者の説明）。**
+{.answer}
 
 病院と厚生局がこの点をどう説明しているかは、このサイトでは確認できていません。
 
@@ -56,6 +64,7 @@ hide:
 <div class="body" markdown>
 
 **言語聴覚士の職務から外されました。裁判所は、不法行為と認めました。**
+{.answer}
 
 - 2019年5月、診療録では診療報酬を請求できないとして、職務から外すと通告された
 - 裁判所は、請求できない内容であることを「うかがわせる証拠はない」とした
@@ -65,31 +74,33 @@ hide:
 
 ## 時系列 {.bar-title}
 
-<div class="body dates" markdown>
+<div class="body" markdown>
 
 「判決」とあるものは判決の認定、「本人」とあるものは通報者の説明です。
 
-| 時期 | 出来事 | 出典 |
-|---|---|---|
-| 2013年 | 厚生局の指導を受け、病院が診療報酬を返戻 | 判決 |
-| 時期の記載なし | **病院長・事務局に、不正があるとして是正を申し入れ** | 判決 |
-| **2018年8月** | **厚生労働省・厚生局に通報** | 本人 |
-| 2018年11月 | 主任が、カンファレンスを実施できなかった患者の計画書を作るよう指示 | 判決 |
-| **2019年1月17日** | **院内の自主点検で、計画書は指示されて後から作ったと説明** | 判決 |
-| 2019年1月29日 | 医師ら3人に会議室へ呼び出される | 判決 |
-| 2019年5月1日 | 言語聴覚士の職務から外すと通告される | 判決 |
-| 2019年7月 | 労働組合が是正を要求。条件付きで復帰。その後、診療録の書き方の指導 | 判決 |
-| 2020年2月 | 提訴 | － |
-| 2023年12月 | 一審判決。法人と個人4名に50万円の支払いを命じる | － |
-| 2024年7月 | 控訴審判決。双方の控訴・附帯控訴を棄却 | － |
-| 2025年1月 | 最高裁が上告を受理せず、判決が確定 | － |
-| 現在 | 厚生局による調査は行われていない | 本人 |
+<p class="t-legend"><span class="t-dot"></span>通報・申し入れと、それへの回答</p>
+
+<ol class="timeline">
+<li><span class="t-date">2013年</span><span class="t-text">厚生局の指導を受け、病院が診療報酬を返戻<span class="t-src">判決</span></span></li>
+<li class="key"><span class="t-date">時期の記載なし</span><span class="t-text">病院長・事務局に、不正があるとして是正を申し入れ<span class="t-src">判決</span></span></li>
+<li class="key"><span class="t-date">2018年8月</span><span class="t-text">厚生労働省・厚生局に通報<span class="t-src">本人</span></span></li>
+<li><span class="t-date">2018年11月</span><span class="t-text">主任が、カンファレンスを実施できなかった患者の計画書を作るよう指示<span class="t-src">判決</span></span></li>
+<li class="key"><span class="t-date">2019年1月17日</span><span class="t-text">院内の自主点検で、計画書は指示されて後から作ったと説明<span class="t-src">判決</span></span></li>
+<li><span class="t-date">2019年1月29日</span><span class="t-text">医師ら3人に会議室へ呼び出される<span class="t-src">判決</span></span></li>
+<li><span class="t-date">2019年5月1日</span><span class="t-text">言語聴覚士の職務から外すと通告される<span class="t-src">判決</span></span></li>
+<li><span class="t-date">2019年7月</span><span class="t-text">労働組合が是正を要求。条件付きで復帰。その後、診療録の書き方の指導<span class="t-src">判決</span></span></li>
+<li><span class="t-date">2020年2月</span><span class="t-text">提訴</span></li>
+<li><span class="t-date">2023年12月</span><span class="t-text">一審判決。法人と個人4名に50万円の支払いを命じる</span></li>
+<li><span class="t-date">2024年7月</span><span class="t-text">控訴審判決。双方の控訴・附帯控訴を棄却</span></li>
+<li><span class="t-date">2025年1月</span><span class="t-text">最高裁が上告を受理せず、判決が確定</span></li>
+<li><span class="t-date">現在</span><span class="t-text">厚生局による調査は行われていない<span class="t-src">本人</span></span></li>
+</ol>
 
 </div>
 
 ## 病院の言い分（裁判での主張） {.bar-title}
 
-<div class="body" markdown>
+<div class="body claim" markdown>
 
 月330単位は目標で、義務ではない。通報者の診療録には不備が多く、指導には根拠があった。
 
@@ -99,14 +110,18 @@ hide:
 
 ## この事例が示すこと {.bar-title}
 
-<div class="body" markdown>
+<div class="body takeaway" markdown>
 
 院内で是正を申し入れた人に、調べた結果は返らず、職務外しが返ってきました。申し入れを受け止め、調べ、結果を返す道筋が働いていなかった事例です。
+
+</div>
+
+<div class="body sources" markdown>
 
 資料：さいたま地裁越谷支部 令和5年12月5日判決（労働判例ジャーナル145号）、東京高裁 令和6年7月18日判決、最高裁 令和7年1月24日決定
 
 </div>
 
-<p class="case-back width-40"><a href="../">← トップページ</a></p>
+<p class="case-nav"><a href="../">← トップページ</a><span></span></p>
 
 </div>

@@ -1,13 +1,324 @@
-/* サイト固有：本文の節は tomo の見出し（about-sec-title）と本文幅（width-40）にそろえる */
-.md-typeset .body { width: 100%; max-width: 32rem; margin: 0 auto; line-height: 1.9; }
-.md-typeset .hero-band h1 small { display: block; font-size: .55em; line-height: 1.6; margin-top: .6rem; }
-.md-typeset .body table:not([class]) { font-size: .7rem; }
-.md-typeset .body table:not([class]) th, .md-typeset .body table:not([class]) td { min-width: 0; padding: .6em .7em; }
-.md-typeset .body td:first-child { min-width: 5.6em; }
-.md-typeset .body.dates td:nth-child(3), .md-typeset .body.dates th:nth-child(3) { white-space: nowrap; }
-.md-typeset .case-back { margin-top: 4rem !important; }
-@media print { .md-typeset .case-back { display: none; } }
-/* 問いの形の長い見出しは、字間を詰める（短い「事例」は tomo のまま） */
-.md-typeset p.about-sec-title.q { letter-spacing: .04em; text-indent: 0; line-height: 1.7 !important; margin-bottom: 1.5rem !important; }
-/* 事例ページの問いの見出し：hotline と同じく左寄せ＋縦棒（.bar-title） */
-.md-typeset h2.bar-title { max-width: 32rem; margin: 4rem auto 1.5rem; font-size: 1.2rem; font-weight: 400; line-height: 1.7; letter-spacing: 0; color: var(--md-typeset-color) !important; width: 100%; box-sizing: border-box; }
+/* 通報、その後の問題 — サイト固有の見た目。
+   方針：紺1色＋無彩色（共通トークンのまま）。見出しは明朝、本文はゴシック。
+   冒頭は紺の帯に白い文字。区切りは細い線と面の濃淡で表し、囲み罫は最小限にする。 */
+
+:root {
+  --serif: "Noto Serif JP", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  --col: 32rem; /* 本文の幅（共通の .width-40 と同じ） */
+}
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #ffffff; /* ヘッダーとタブは白。下の紺の帯を引き立てる */
+  --hero-bg: #0f2a4d;
+  --hero-fg: #ffffff;
+  --hero-muted: rgba(255, 255, 255, 0.74);
+  --hero-line: rgba(255, 255, 255, 0.22);
+  --hero-panel: rgba(255, 255, 255, 0.08);
+}
+[data-md-color-scheme="slate"] {
+  --hero-bg: #0a1930;
+  --hero-fg: #f2f4f7;
+  --hero-muted: rgba(255, 255, 255, 0.68);
+  --hero-line: rgba(255, 255, 255, 0.18);
+  --hero-panel: rgba(255, 255, 255, 0.06);
+}
+
+/* ---------- 冒頭の帯 ---------- */
+.md-typeset .hero-band { width: 100%; padding: 4.4rem 0 4rem; color: var(--hero-fg) !important; }
+.hero-band::before { background: var(--hero-bg); }
+.md-typeset .hero-band h1 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 2.2rem !important;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+  color: var(--hero-fg) !important;
+}
+.md-typeset .hero-band p { color: var(--hero-fg) !important; }
+.md-typeset .hero-band .kicker {
+  margin: 0 0 0.9rem;
+  font-size: 12px;
+  letter-spacing: 0.32em;
+  color: var(--hero-muted) !important;
+}
+.md-typeset .hero-band .hero-sub {
+  margin: 0.7rem 0 0;
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--hero-muted) !important;
+}
+.md-typeset .case-hero .hero-sub { font-size: 1.15rem; color: var(--hero-fg) !important; }
+
+/* トップ：要望の一文 */
+.md-typeset .hero-band .hero-ask {
+  margin: 2.4rem 0 0;
+  padding: 1.1rem 1.3rem;
+  border-left: 3px solid var(--hero-fg);
+  background: var(--hero-panel);
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.8;
+}
+.md-typeset .hero-band .hero-note {
+  margin: 1.3rem 0 0;
+  font-size: 15px;
+  line-height: 2;
+  color: var(--hero-muted) !important;
+}
+
+/* 事例：通報／返ってきたもの／いま */
+.md-typeset .summary { margin: 2.2rem 0 0; border-top: 1px solid var(--hero-line); }
+.md-typeset .summary > div {
+  display: grid;
+  grid-template-columns: 7.5em 1fr;
+  column-gap: 1rem;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--hero-line);
+}
+.md-typeset .summary dt {
+  margin: 0;
+  padding-top: 0.2em;
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: var(--hero-muted) !important;
+}
+.md-typeset .summary dd { margin: 0; font-size: 15px; font-weight: 400; line-height: 1.8; }
+
+/* ---------- 節の見出し（左の縦棒は共通の .bar-title） ---------- */
+.md-typeset h2.bar-title {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: var(--col);
+  margin: 4.6rem auto 1.5rem;
+  padding-left: 1rem;
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.6;
+  letter-spacing: 0.02em;
+  color: var(--md-typeset-color) !important;
+}
+
+/* ---------- 本文 ---------- */
+.md-typeset .body { box-sizing: border-box; width: 100%; max-width: var(--col); margin: 0 auto; font-size: 16px; line-height: 1.95; }
+.md-typeset .body > p { margin: 0 0 1rem; }
+.md-typeset .body > p:last-child { margin-bottom: 0; }
+
+/* 問いへの答えの一文 */
+.md-typeset .body p.answer { margin: 0 0 1.1rem; font-size: 18px !important; line-height: 1.75 !important; }
+
+/* 箇条書き：細い線で区切る */
+.md-typeset .body > ul { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.md-typeset .body > ul > li {
+  position: relative;
+  margin: 0;
+  padding: 0.75rem 0 0.75rem 1.3rem;
+  border-bottom: 1px solid var(--line);
+}
+.md-typeset .body > ul > li::before {
+  content: "";
+  position: absolute;
+  left: 0.2rem;
+  top: 1.55rem;
+  width: 0.45rem;
+  height: 1px;
+  background: var(--line-strong);
+}
+
+/* ---------- トップ：事例の一覧 ---------- */
+.md-typeset .cases { display: grid; gap: 1rem; }
+.md-typeset a.case-card {
+  display: block;
+  padding: 1.3rem 1.5rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--md-typeset-color);
+  text-decoration: none !important;
+  transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
+}
+.md-typeset a.case-card:hover,
+.md-typeset a.case-card:focus-visible {
+  border-color: var(--md-link-color);
+  box-shadow: 0 8px 24px rgba(0, 30, 80, 0.1);
+  transform: translateY(-2px);
+}
+.md-typeset .case-name { display: block; font-family: var(--serif); font-size: 1.15rem; font-weight: 600; line-height: 1.5; }
+.md-typeset .case-dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.35rem 1.1rem;
+  margin-top: 0.8rem;
+  font-size: 15px;
+  line-height: 1.8;
+}
+.md-typeset .case-dl .k { padding-top: 0.3em; font-size: 12px; letter-spacing: 0.08em; white-space: nowrap; color: var(--muted); }
+.md-typeset .case-go { display: block; margin-top: 0.9rem; font-size: 13px; text-align: right; color: var(--md-link-color); }
+
+/* ---------- トップ：番号つきの項目 ---------- */
+.md-typeset .numbered > ol { margin: 0; padding: 0; list-style: none; counter-reset: item; border-top: 1px solid var(--line); }
+.md-typeset .numbered > ol > li {
+  position: relative;
+  margin: 0;
+  padding: 1.15rem 0 1.15rem 3.1rem;
+  border-bottom: 1px solid var(--line);
+  counter-increment: item;
+}
+.md-typeset .numbered > ol > li::before {
+  content: counter(item);
+  position: absolute;
+  left: 0.3rem;
+  top: 0.8rem;
+  font-family: var(--serif);
+  font-size: 1.9rem;
+  line-height: 1.3;
+  color: var(--md-link-color);
+}
+.md-typeset .gaps > ol > li > strong:first-child,
+.md-typeset .objections > ul > li > strong:first-child {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--md-typeset-color);
+}
+.md-typeset .gaps > ol > li > strong:first-child + br,
+.md-typeset .objections > ul > li > strong:first-child + br { display: none; }
+
+/* 定めてほしいこと：このページの中心なので、面に載せる */
+.md-typeset .ask {
+  padding: 0.3rem 1.5rem;
+  border-top: 3px solid var(--md-link-color);
+  border-radius: 0 0 8px 8px;
+  background: var(--surface);
+  box-shadow: 0 2px 14px rgba(0, 30, 80, 0.06);
+}
+.md-typeset .ask > ol { border-top: 0; }
+.md-typeset .ask > ol > li:last-child { border-bottom: 0; }
+
+/* 反対意見 */
+.md-typeset .objections > ul { border-top: 0; }
+.md-typeset .objections > ul > li {
+  margin: 0 0 0.9rem;
+  padding: 1.1rem 1.3rem;
+  border: 0;
+  border-radius: 8px;
+  background: var(--surface-gray);
+}
+.md-typeset .objections > ul > li::before { display: none; }
+.md-typeset .objections > ul > li:last-child { margin-bottom: 0; }
+
+.md-typeset .about-note { font-size: 14px; color: var(--muted); }
+
+/* ---------- 事例：年表 ---------- */
+.md-typeset .t-legend { display: flex; align-items: center; gap: 0.5rem; margin: 0 0 1.2rem; font-size: 13px; color: var(--muted); }
+.md-typeset .t-dot { width: 11px; height: 11px; border-radius: 50%; background: var(--md-link-color); }
+.md-typeset ol.timeline { margin: 0; padding: 0; list-style: none; }
+.md-typeset ol.timeline > li { display: grid; grid-template-columns: 7.6em 1fr; column-gap: 1.6rem; margin: 0; }
+.md-typeset .t-date { padding: 0.6rem 0; font-size: 14px; line-height: 1.7; text-align: right; color: var(--muted); }
+.md-typeset .t-text { position: relative; padding: 0.6rem 0 0.6rem 1.5rem; border-left: 1px solid var(--line-strong); font-size: 15px; line-height: 1.75; }
+.md-typeset .t-text::before {
+  content: "";
+  position: absolute;
+  left: -5px;
+  top: 1.15rem;
+  width: 7px;
+  height: 7px;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  background: var(--md-default-bg-color);
+}
+.md-typeset .timeline .key .t-date,
+.md-typeset .timeline .key .t-text { font-weight: 700; color: var(--md-typeset-color); }
+.md-typeset .timeline .key .t-text::before {
+  left: -6px;
+  top: 1.1rem;
+  width: 11px;
+  height: 11px;
+  border: 0;
+  background: var(--md-link-color);
+}
+.md-typeset .t-src {
+  display: inline-block;
+  margin-left: 0.6em;
+  padding: 0 0.5em;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.7;
+  vertical-align: 0.1em;
+  white-space: nowrap;
+  color: var(--muted);
+}
+
+/* ---------- 事例：言い分・示すこと・資料 ---------- */
+.md-typeset .claim { padding: 1.2rem 1.4rem; border-radius: 8px; background: var(--surface-gray); }
+.md-typeset .takeaway {
+  padding: 1.4rem 1.5rem;
+  border-top: 3px solid var(--md-link-color);
+  border-radius: 0 0 8px 8px;
+  background: var(--surface);
+  box-shadow: 0 2px 14px rgba(0, 30, 80, 0.06);
+  font-family: var(--serif);
+  font-size: 17px;
+  line-height: 2;
+}
+.md-typeset .takeaway p { font-family: var(--serif); font-size: 17px !important; line-height: 2 !important; color: var(--md-typeset-color); }
+.md-typeset .sources { margin-top: 1.4rem; font-size: 13px; line-height: 1.9; color: var(--muted); }
+
+.md-typeset .case-nav {
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+  max-width: var(--col);
+  margin: 4.5rem auto 0;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+
+/* ---------- スマホ ---------- */
+@media only screen and (max-width: 767px) {
+  .md-typeset .hero-band { padding: 2rem 0 2.4rem; }
+  .md-typeset .hero-band h1 { font-size: 1.6rem !important; }
+  .md-typeset .hero-band .hero-ask { margin-top: 1.8rem; padding: 0.9rem 1rem; }
+  .md-typeset .summary > div { display: block; }
+  .md-typeset .summary dt { padding: 0 0 0.15rem; }
+  .md-typeset h2.bar-title { margin-top: 3.4rem; font-size: 1.15rem; }
+  .md-typeset a.case-card { padding: 1.1rem 1.1rem 0.9rem; }
+  .md-typeset .case-dl { display: block; }
+  .md-typeset .case-dl .k { display: block; padding-top: 0.5rem; }
+  .md-typeset .case-dl .v { display: block; }
+  .md-typeset .ask { padding: 0.2rem 1.1rem; }
+  .md-typeset .numbered > ol > li { padding-left: 2.5rem; }
+  .md-typeset .numbered > ol > li::before { left: 0.1rem; font-size: 1.6rem; }
+  /* 年表：日付を出来事の上に置く */
+  .md-typeset ol.timeline > li { position: relative; display: block; padding: 0.55rem 0 0.55rem 1.3rem; border-left: 1px solid var(--line-strong); }
+  .md-typeset .t-date { display: block; padding: 0; text-align: left; font-size: 13px; }
+  .md-typeset .t-text { display: block; padding: 0; border-left: 0; position: static; }
+  .md-typeset .t-text::before { left: -5px; top: 1rem; }
+  .md-typeset .timeline .key .t-text::before { left: -6px; top: 0.95rem; }
+  .md-typeset .case-nav { margin-top: 3.4rem; }
+}
+
+/* ---------- 印刷（PDFにして渡すとき） ---------- */
+@media print {
+  .hero-band::before { display: none; }
+  .md-typeset .hero-band { padding: 0 0 1.5rem; }
+  .md-typeset .hero-band h1,
+  .md-typeset .hero-band p,
+  .md-typeset .summary dt,
+  .md-typeset .summary dd { color: #111 !important; }
+  .md-typeset .hero-band .hero-ask { border-left-color: #003682; background: none; }
+  .md-typeset .summary, .md-typeset .summary > div { border-color: #bbb; }
+  .md-typeset a.case-card, .md-typeset ol.timeline > li, .md-typeset .numbered > ol > li { break-inside: avoid; }
+  .md-typeset h2.bar-title { break-after: avoid; margin-top: 2.4rem; }
+  .md-typeset .ask, .md-typeset .takeaway { box-shadow: none; }
+  .md-typeset .case-nav { display: none; }
+}

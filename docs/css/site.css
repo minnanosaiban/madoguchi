@@ -4,7 +4,7 @@
 .md-typeset .body table:not([class]) { font-size: .7rem; }
 .md-typeset .body table:not([class]) th, .md-typeset .body table:not([class]) td { min-width: 0; padding: .6em .7em; }
 .md-typeset .body td:first-child { min-width: 5.6em; }
-.md-typeset .body td:nth-child(3), .md-typeset .body th:nth-child(3) { white-space: nowrap; }
+.md-typeset .body.dates td:nth-child(3), .md-typeset .body.dates th:nth-child(3) { white-space: nowrap; }
 .md-typeset .case-back { margin-top: 4rem !important; }
 @media print { .md-typeset .case-back { display: none; } }
 /* 問いの形の長い見出しは、字間を詰める（短い「事例」は tomo のまま） */

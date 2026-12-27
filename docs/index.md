@@ -18,27 +18,16 @@ hide:
 
 </div>
 
-<p class="about-sec-title width-40">事例</p>
+<p class="about-sec-title q width-40">3つの事例で起きたこと</p>
 
-<div class="about-work width-40" markdown>
-<p class="about-work-title"><span class="about-work-no">01</span><a class="work-link" href="eneos/">ENEOS</a></p>
-<p class="about-work-links"><a class="arrow-link" href="eneos/"><i class="bi bi-file-text"></i> 事例を読む</a></p>
-<p><strong>「解決済み」。何が解決したのかは、示されなかった</strong></p>
-<p>通報：海外の消費税の支払いと会計処理</p>
-</div>
+<div class="body" markdown>
 
-<div class="about-work width-40" markdown>
-<p class="about-work-title"><span class="about-work-no">02</span><a class="work-link" href="tsukuba/">つくば市</a></p>
-<p class="about-work-links"><a class="arrow-link" href="tsukuba/"><i class="bi bi-file-text"></i> 事例を読む</a></p>
-<p><strong>「事実なし」。同じ通知が、是正を求めていた</strong></p>
-<p>通報：現金の扱いと、県の監査への回答</p>
-</div>
+| 事例 | 通報 | 返ってきたもの |
+|---|---|---|
+| [ENEOS](eneos/) | 海外の消費税の支払いと会計処理 | 3回目の通報に、2営業日で「解決済み」。何が解決したのかは示されず |
+| [つくば市](tsukuba/) | 現金の扱いと、県の監査への回答 | 「事実なし」。同じ通知が、事務の是正を求めていた |
+| [獨協医科大学埼玉医療センター](dokkyo/) | リハビリの診療報酬 | 調査結果の通知はなし（通報者の説明）。その後、職務から外された |
 
-<div class="about-work width-40" markdown>
-<p class="about-work-title"><span class="about-work-no">03</span><a class="work-link" href="dokkyo/">獨協医科大学埼玉医療センター</a></p>
-<p class="about-work-links"><a class="arrow-link" href="dokkyo/"><i class="bi bi-file-text"></i> 事例を読む</a></p>
-<p><strong>是正を申し入れた後、職務から外された</strong></p>
-<p>通報：リハビリの診療報酬</p>
 </div>
 
 <p class="about-sec-title q width-40">いまの仕組みで足りないところ</p>

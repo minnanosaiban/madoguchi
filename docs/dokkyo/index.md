@@ -65,7 +65,7 @@ hide:
 
 <p class="about-sec-title q width-40">時系列</p>
 
-<div class="body" markdown>
+<div class="body dates" markdown>
 
 「判決」とあるものは判決の認定、「本人」とあるものは通報者の説明です。
 

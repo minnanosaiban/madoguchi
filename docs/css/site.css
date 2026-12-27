@@ -9,3 +9,4 @@
 @media print { .md-typeset .case-back { display: none; } }
 /* 問いの形の長い見出しは、字間を詰める（短い「事例」は tomo のまま） */
 .md-typeset p.about-sec-title.q { letter-spacing: .04em; text-indent: 0; line-height: 1.7 !important; margin-bottom: 1.5rem !important; }
+.md-typeset .hero-band h1.bar-title { margin-bottom: 1.6rem; }

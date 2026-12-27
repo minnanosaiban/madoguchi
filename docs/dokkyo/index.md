@@ -10,7 +10,7 @@ hide:
 
 <div class="hero-band" markdown>
 
-# 獨協医科大学埼玉医療センター <small>是正を申し入れた後、職務から外された</small> {.bar-title}
+# 獨協医科大学埼玉医療センター <small>是正を申し入れた後、職務から外された</small>
 
 **通報**　リハビリの実施時間の過大申告など、診療報酬の請求に関する問題（言語聴覚士）  
 **返ってきたもの**　病院からも行政からも、調査結果の通知はなし（通報者の説明）  
@@ -18,7 +18,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">何が起きていましたか？</p>
+## 何が起きていましたか？ {.bar-title}
 
 <div class="body" markdown>
 
@@ -30,7 +30,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">どこに、通報しましたか？</p>
+## どこに、通報しましたか？ {.bar-title}
 
 <div class="body" markdown>
 
@@ -41,7 +41,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">連絡はありましたか？　調査結果は伝えられましたか？</p>
+## 連絡はありましたか？　調査結果は伝えられましたか？ {.bar-title}
 
 <div class="body" markdown>
 
@@ -51,7 +51,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">通報の後、何が起きましたか？</p>
+## 通報の後、何が起きましたか？ {.bar-title}
 
 <div class="body" markdown>
 
@@ -63,7 +63,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">時系列</p>
+## 時系列 {.bar-title}
 
 <div class="body dates" markdown>
 
@@ -87,7 +87,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">病院の言い分（裁判での主張）</p>
+## 病院の言い分（裁判での主張） {.bar-title}
 
 <div class="body" markdown>
 
@@ -97,7 +97,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">この事例が示すこと</p>
+## この事例が示すこと {.bar-title}
 
 <div class="body" markdown>
 

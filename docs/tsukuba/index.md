@@ -10,7 +10,7 @@ hide:
 
 <div class="hero-band" markdown>
 
-# つくば市 <small>「事実なし」。同じ通知が、是正を求めていた</small> {.bar-title}
+# つくば市 <small>「事実なし」。同じ通知が、是正を求めていた</small>
 
 **通報**　生活保護の事務の誤り、訪問時の安全、県の監査への事実と異なる回答など（市の職員）  
 **返ってきたもの**　最初の報告には1年余り判断が返らず。市の公益通報制度の通知は「事実なし」  
@@ -18,7 +18,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">何が起きていましたか？</p>
+## 何が起きていましたか？ {.bar-title}
 
 <div class="body" markdown>
 
@@ -28,7 +28,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">どこに、通報しましたか？</p>
+## どこに、通報しましたか？ {.bar-title}
 
 <div class="body" markdown>
 
@@ -41,7 +41,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">連絡はありましたか？</p>
+## 連絡はありましたか？ {.bar-title}
 
 <div class="body" markdown>
 
@@ -53,7 +53,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">調査結果として、何が伝えられましたか？</p>
+## 調査結果として、何が伝えられましたか？ {.bar-title}
 
 <div class="body" markdown>
 
@@ -65,7 +65,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">是正措置として、何が行われましたか？</p>
+## 是正措置として、何が行われましたか？ {.bar-title}
 
 <div class="body" markdown>
 
@@ -77,7 +77,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">通報の後、何が起きましたか？</p>
+## 通報の後、何が起きましたか？ {.bar-title}
 
 <div class="body" markdown>
 
@@ -86,7 +86,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">時系列</p>
+## 時系列 {.bar-title}
 
 <div class="body" markdown>
 
@@ -114,7 +114,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">市の言い分</p>
+## 市の言い分 {.bar-title}
 
 <div class="body" markdown>
 
@@ -122,7 +122,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">この事例が示すこと</p>
+## この事例が示すこと {.bar-title}
 
 <div class="body" markdown>
 

@@ -10,7 +10,7 @@ hide:
 
 <div class="hero-band" markdown>
 
-# ENEOS <small>「解決済み」。何が解決したのかは、示されなかった</small> {.bar-title}
+# ENEOS <small>「解決済み」。何が解決したのかは、示されなかった</small>
 
 **通報**　業務で、支払う必要のない海外の消費税を支払っている（従業員・顕名）  
 **返ってきたもの**　「不正行為等にはあたらない」。3回目の通報は2営業日で「解決済み」  
@@ -18,7 +18,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">何が起きていましたか？</p>
+## 何が起きていましたか？ {.bar-title}
 
 <div class="body" markdown>
 
@@ -26,7 +26,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">どこに、何回、通報しましたか？</p>
+## どこに、何回、通報しましたか？ {.bar-title}
 
 <div class="body" markdown>
 
@@ -38,7 +38,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">会社から連絡はありましたか？</p>
+## 会社から連絡はありましたか？ {.bar-title}
 
 <div class="body" markdown>
 
@@ -49,7 +49,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">調査結果として、何が伝えられましたか？</p>
+## 調査結果として、何が伝えられましたか？ {.bar-title}
 
 <div class="body" markdown>
 
@@ -61,7 +61,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">是正措置として、何が伝えられましたか？</p>
+## 是正措置として、何が伝えられましたか？ {.bar-title}
 
 <div class="body" markdown>
 
@@ -73,7 +73,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">通報の後、何が起きましたか？</p>
+## 通報の後、何が起きましたか？ {.bar-title}
 
 <div class="body" markdown>
 
@@ -82,7 +82,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">時系列</p>
+## 時系列 {.bar-title}
 
 <div class="body" markdown>
 
@@ -107,7 +107,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">会社の言い分</p>
+## 会社の言い分 {.bar-title}
 
 <div class="body" markdown>
 
@@ -115,7 +115,7 @@ hide:
 
 </div>
 
-<p class="about-sec-title q width-40">この事例が示すこと</p>
+## この事例が示すこと {.bar-title}
 
 <div class="body" markdown>
 

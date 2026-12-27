@@ -1,5 +1,5 @@
 ---
-title: 通報窓口が、窓口として機能するために
+title: 問題提起
 description: 通報窓口が窓口として機能するための問題提起と、3つの事例。
 hide:
   - navigation
@@ -8,7 +8,7 @@ hide:
 
 <div class="page" markdown>
 
-# 通報窓口が、窓口として機能するために
+# 通報、その後の問題 <br><small>通報窓口が、窓口として機能するために</small>
 
 <div class="lead" markdown>
 

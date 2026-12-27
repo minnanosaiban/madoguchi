@@ -1,11 +1,11 @@
-.md-typeset .page { max-width: 34rem; margin: 0 auto; line-height: 1.9; }
-.md-typeset .page h1 { font-weight: 300; line-height: 1.4; margin: 2rem 0 0; color: inherit; }
-.md-typeset .page h1 small { font-size: .7em; }
-.md-typeset .page h2 { margin-top: 3rem !important; font-size: 1.2rem; font-weight: 500; border-left: 4px solid var(--md-typeset-a-color); padding-left: .6rem; }
-.md-typeset .page .lead { margin-top: 1.5rem; padding: .2rem 1rem; background: rgba(120,140,180,.10); border-radius: .4rem; }
-.md-typeset .page table:not([class]) { font-size: .7rem; }
-.md-typeset .page table:not([class]) th, .md-typeset .page table:not([class]) td { min-width: 0; padding: .6em .7em; }
-.md-typeset .page td:first-child { min-width: 5.6em; }
-.md-typeset .page td:last-child { min-width: 3em; }
-.md-typeset .page .case-back { margin-top: 4rem; }
-@media print { .md-typeset .page .case-back { display: none; } }
+/* サイト固有：本文の節は tomo の見出し（about-sec-title）と本文幅（width-40）にそろえる */
+.md-typeset .body { width: 100%; max-width: 32rem; margin: 0 auto; line-height: 1.9; }
+.md-typeset .hero-band h1 small { display: block; font-size: .55em; line-height: 1.6; margin-top: .6rem; }
+.md-typeset .body table:not([class]) { font-size: .7rem; }
+.md-typeset .body table:not([class]) th, .md-typeset .body table:not([class]) td { min-width: 0; padding: .6em .7em; }
+.md-typeset .body td:first-child { min-width: 5.6em; }
+.md-typeset .body td:nth-child(3), .md-typeset .body th:nth-child(3) { white-space: nowrap; }
+.md-typeset .case-back { margin-top: 4rem !important; }
+@media print { .md-typeset .case-back { display: none; } }
+/* 問いの形の長い見出しは、字間を詰める（短い「事例」は tomo のまま） */
+.md-typeset p.about-sec-title.q { letter-spacing: .04em; text-indent: 0; line-height: 1.7 !important; margin-bottom: 1.5rem !important; }

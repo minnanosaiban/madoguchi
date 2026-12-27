@@ -1,17 +1,25 @@
 site_name: 通報、その後の問題
 site_description: 通報窓口の対応についての問題提起と事例。
-site_dir: site
 site_url: https://minnanosaiban.github.io/madoguchi/
+site_dir: site
 nav:
-  - 問題提起: index.md
-  - ENEOS: eneos/index.md
-  - つくば市: tsukuba/index.md
-  - 獨協医大: dokkyo/index.md
+  - Home: index.md
+  - 事例:
+      - ENEOS: eneos/index.md
+      - つくば市: tsukuba/index.md
+      - 獨協医大: dokkyo/index.md
 extra_css:
   - css/shared/tokens.css
   - css/shared/base.css
+  - css/shared/layout.css
+  - css/shared/components.css
   - css/shared/tabs.css
+  - css/shared/parts.css
   - css/site.css
+  - https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;700&display=swap
+  - https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css
+extra_javascript:
+  - js/custom.js
 theme:
   name: material
   variant: classic
@@ -21,13 +29,25 @@ theme:
     - scheme: default
       primary: white
       accent: indigo
+      toggle:
+        icon: bootstrap/brightness-high
+        name: ダークモードに切り替えます
+    - scheme: slate
+      primary: black
+      accent: indigo
+      toggle:
+        icon: bootstrap/moon-stars-fill
+        name: ライトモードに切り替えます
   features:
     - navigation.tabs
     - navigation.tabs.sticky
     - navigation.top
+    - navigation.indexes
+    - navigation.sections
 plugins: []
 markdown_extensions:
   - meta
   - md_in_html
   - attr_list
+  - nl2br
   - sane_lists

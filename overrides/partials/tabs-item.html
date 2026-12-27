@@ -1,0 +1,88 @@
+{#- tomo の tabs-item.html と同じ（子が2件以上あるタブをドロップダウンにする） -#}
+{% macro render_content(nav_item, ref) %}
+  {% set ref = ref or nav_item %}
+  {{ ref.title or nav_item.title }}
+{% endmacro %}
+{% macro render(nav_item, ref) %}
+  {% set ref = ref or nav_item %}
+  {% set class = "md-tabs__item" %}
+  {% if ref.active %}
+    {% set class = class ~ " md-tabs__item--active" %}
+  {% endif %}
+  {% if nav_item.children %}
+    {% set _ = namespace(index = none) %}
+      {% if "navigation.indexes" in features %}
+      {% for item in nav_item.children %}
+        {% if item.is_index and _.index is none %}
+          {% set _.index = item %}
+        {% endif %}
+      {% endfor %}
+    {% endif %}
+    {% set index = _.index %}
+    {% set first = index or nav_item.children | first %}
+    {% set sections = nav_item.children | selectattr("children") | list %}
+    {% set has_pages = nav_item.children | rejectattr("children") | rejectattr("is_index") | list | length > 0 %}
+    {% if sections | length > 0 and not has_pages and sections[0].children | selectattr("children") | list | length == 0 %}
+      {# 子がすべてセクション（アプリ／ツール／ウェブサイト）のとき：区切り見出し付きのドロップダウン #}
+      <li class="{{ class }} md-tabs__item--dropdown">
+        <details class="md-tabs__dropdown-details">
+          <summary class="md-tabs__link">
+            {{ render_content(nav_item, ref) }}
+            <i class="bi bi-chevron-down md-tabs__caret" aria-hidden="true"></i>
+          </summary>
+          <ul class="md-tabs__dropdown">
+            {% if index %}
+              <li>
+                <a href="{{ index.url | url }}" class="md-tabs__dropdown-link{% if index.active %} md-tabs__dropdown-link--active{% endif %}">
+                  {{ index.title }}
+                </a>
+              </li>
+            {% endif %}
+            {% for group in sections %}
+              <li class="md-tabs__dropdown-group">ー{{ group.title }}ー</li>
+              {% for child in group.children %}
+                <li>
+                  <a href="{{ child.url | url }}" class="md-tabs__dropdown-link{% if child.active %} md-tabs__dropdown-link--active{% endif %}">
+                    {{ child.title }}
+                  </a>
+                </li>
+              {% endfor %}
+            {% endfor %}
+          </ul>
+        </details>
+      </li>
+    {% elif first.children %}
+      {{ render(first, ref) }}
+    {% elif nav_item.children | length > 1 %}
+      <li class="{{ class }} md-tabs__item--dropdown">
+        <details class="md-tabs__dropdown-details">
+          <summary class="md-tabs__link">
+            {{ render_content(first, ref) }}
+            <i class="bi bi-chevron-down md-tabs__caret" aria-hidden="true"></i>
+          </summary>
+          <ul class="md-tabs__dropdown">
+            {% for child in nav_item.children %}
+              <li>
+                <a href="{{ child.url | url }}" class="md-tabs__dropdown-link{% if child.active %} md-tabs__dropdown-link--active{% endif %}">
+                  {{ child.title }}
+                </a>
+              </li>
+            {% endfor %}
+          </ul>
+        </details>
+      </li>
+    {% else %}
+      <li class="{{ class }}">
+        <a href="{{ first.url | url }}" class="md-tabs__link">
+          {{ render_content(first, ref) }}
+        </a>
+      </li>
+    {% endif %}
+  {% else %}
+    <li class="{{ class }}">
+      <a href="{{ nav_item.url | url }}" class="md-tabs__link">
+        {{ render_content(nav_item) }}
+      </a>
+    </li>
+  {% endif %}
+{% endmacro %}

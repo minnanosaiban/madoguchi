@@ -24,7 +24,23 @@ hide:
 
 </div>
 
-## 何が起きていましたか？ {.bar-title}
+<details class="page-toc">
+<summary>目次</summary>
+<ol>
+<li><a href="#q1">何が起きていましたか？</a></li>
+<li><a href="#q2">どこに、通報しましたか？</a></li>
+<li><a href="#q3">連絡はありましたか？</a></li>
+<li><a href="#q4">調査結果として、何が伝えられましたか？</a></li>
+<li><a href="#q5">是正措置として、何が伝えられましたか？</a></li>
+<li><a href="#q6">通報の後、何が起きましたか？</a></li>
+<li><a href="#q7">外部の機関は、どう対応しましたか？</a></li>
+<li><a href="#q8">時系列</a></li>
+<li><a href="#q9">市の言い分</a></li>
+<li><a href="#q10">この事例から言えること</a></li>
+</ol>
+</details>
+
+## 何が起きていましたか？ {#q1 .bar-title}
 
 <div class="body" markdown>
 
@@ -34,7 +50,7 @@ hide:
 
 </div>
 
-## どこに、通報しましたか？ {.bar-title}
+## どこに、通報しましたか？ {#q2 .bar-title}
 
 <div class="body" markdown>
 
@@ -48,7 +64,7 @@ hide:
 
 </div>
 
-## 連絡はありましたか？ {.bar-title}
+## 連絡はありましたか？ {#q3 .bar-title}
 
 <div class="body" markdown>
 
@@ -61,7 +77,7 @@ hide:
 
 </div>
 
-## 調査結果として、何が伝えられましたか？ {.bar-title}
+## 調査結果として、何が伝えられましたか？ {#q4 .bar-title}
 
 <div class="body" markdown>
 
@@ -74,7 +90,7 @@ hide:
 
 </div>
 
-## 是正措置として、何が伝えられましたか？ {.bar-title}
+## 是正措置として、何が伝えられましたか？ {#q5 .bar-title}
 
 <div class="body" markdown>
 
@@ -87,7 +103,7 @@ hide:
 
 </div>
 
-## 通報の後、何が起きましたか？ {.bar-title}
+## 通報の後、何が起きましたか？ {#q6 .bar-title}
 
 <div class="body" markdown>
 
@@ -96,7 +112,7 @@ hide:
 
 </div>
 
-## 外部の機関は、どう対応しましたか？ {.bar-title}
+## 外部の機関は、どう対応しましたか？ {#q7 .bar-title}
 
 <div class="body" markdown>
 
@@ -111,7 +127,7 @@ hide:
 
 </div>
 
-## 時系列 {.bar-title}
+## 時系列 {#q8 .bar-title}
 
 <div class="body" markdown>
 
@@ -141,7 +157,7 @@ hide:
 
 </div>
 
-## 市の言い分 {.bar-title}
+## 市の言い分 {#q9 .bar-title}
 
 <div class="body claim" markdown>
 
@@ -149,7 +165,7 @@ hide:
 
 </div>
 
-## この事例から言えること {.bar-title}
+## この事例から言えること {#q10 .bar-title}
 
 <div class="body takeaway" markdown>
 

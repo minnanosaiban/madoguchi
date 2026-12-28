@@ -24,7 +24,7 @@ hide:
 
 <div class="body cases">
 <a class="case-card" href="dokkyo/"><span class="case-name">獨協医科大学埼玉医療センター</span><span class="case-dl"><span class="k">通報</span><span class="v">リハビリの診療報酬</span><span class="k">返ってきたもの</span><span class="v">調査結果の通知はなし（通報者の説明）。その後、職務から外された</span></span><span class="case-go">事例を読む →</span></a>
-<a class="case-card" href="eneos/"><span class="case-name">ENEOS</span><span class="case-dl"><span class="k">通報</span><span class="v">通報対応のなかに、不正行為が生じていた疑念</span><span class="k">返ってきたもの</span><span class="v">「解決済み」と通知。しかし、何が解決したのかは示されず</span></span><span class="case-go">事例を読む →</span></a>
+<a class="case-card" href="eneos/"><span class="case-name">ENEOS</span><span class="case-dl"><span class="k">通報</span><span class="v">通報への対応のなかで、不適切な会計処理が行われた疑い</span><span class="k">返ってきたもの</span><span class="v">「解決済み」との通知。何が解決したのかは、示されていない</span></span><span class="case-go">事例を読む →</span></a>
 <a class="case-card" href="tsukuba/"><span class="case-name">つくば市</span><span class="case-dl"><span class="k">通報</span><span class="v">現金の扱いと、県の監査への回答</span><span class="k">返ってきたもの</span><span class="v">「事実なし」。同じ通知が、事務の是正を求めていた</span></span><span class="case-go">事例を読む →</span></a>
 </div>
 
@@ -37,7 +37,7 @@ hide:
 2. **「調べない」と決めるときの基準がない。**
    「解決済み」「事実なし」と判断した理由が示されなければ、通報した人は、もう一度通報すべきか、外部に伝えるべきかを決められません。
 3. **運用を確かめる場がない。**
-   行政が見るのは、窓口などの体制が整っているかどうかです。個々の通報がどう扱われたかを確かめる手段は、通報した人にとって、事実上、裁判しかありません。
+   行政が見るのは、窓口などの体制が整っているかどうかです。
 
 </div>
 

@@ -20,15 +20,23 @@ hide:
 
 </div>
 
+## 定めてほしいこと（案） {#t4 .bar-title}
+
+<div class="body numbered ask" markdown>
+
+1. 結果を知らせるときは、**何を調べ、何を確認したのか**を、通報した人が分かる程度に伝える。
+2. 調査をしない、または打ち切るときは、**その判断の根拠**を伝える。「解決済み」なら、何を、いつ、どう解決したのかを示す。
+3. 通報への対応が適切だったかを、**会社の外の機関（行政や第三者）が確かめられる仕組み**を設ける。
+
+</div>
+
 <nav class="top-toc">
-<p class="top-toc-ask"><a href="#t4">定めてほしいこと（案）を読む →</a></p>
 <ol>
 <li><a href="#t1">3つの事例で起きたこと</a></li>
 <li><a href="#t2">いまの仕組みで足りないところ</a></li>
 <li><a href="#t3">「濫用的通報」という指摘の使われ方</a></li>
-<li><a href="#t4">定めてほしいこと（案）</a></li>
 <li><a href="#t5">考えられる反対意見</a></li>
-<li><a href="#t6">2026年12月施行の法改正のスケジュール</a></li>
+<li><a href="#t6">法改正と、次の見直し</a></li>
 <li><a href="#t7">このサイトについて</a></li>
 </ol>
 </nav>
@@ -37,7 +45,7 @@ hide:
 
 <div class="body cases">
 <a class="case-card" href="dokkyo/"><span class="case-name">獨協医科大学埼玉医療センター</span><span class="case-dl"><span class="k">通報</span><span class="v">リハビリの診療報酬</span><span class="k">返ってきたもの</span><span class="v">調査結果の通知はなし（通報者の説明）。その後、職務から外された</span></span><span class="case-go">事例を読む →</span></a>
-<a class="case-card" href="eneos/"><span class="case-name">ENEOS</span><span class="case-dl"><span class="k">通報</span><span class="v">通報への対応のなかで、不適切な会計処理が行われた疑い</span><span class="k">返ってきたもの</span><span class="v">「解決済み」との通知。何が解決したのかは、示されていない</span></span><span class="case-go">事例を読む →</span></a>
+<a class="case-card" href="eneos/"><span class="case-name">ENEOS</span><span class="case-dl"><span class="k">通報</span><span class="v">豪州の消費税の払いすぎと、その後の会計処理への疑い</span><span class="k">返ってきたもの</span><span class="v">「解決済み」との通知。何が解決したのかは、示されていない</span></span><span class="case-go">事例を読む →</span></a>
 <a class="case-card" href="tsukuba/"><span class="case-name">つくば市</span><span class="case-dl"><span class="k">通報</span><span class="v">現金の扱いと、県の監査への回答</span><span class="k">返ってきたもの</span><span class="v">「事実なし」。同じ通知が、事務の是正を求めていた</span></span><span class="case-go">事例を読む →</span></a>
 </div>
 
@@ -46,11 +54,11 @@ hide:
 <div class="body numbered gaps" markdown>
 
 1. **結果を知らせることは決まっている。どこまで伝えるかは決まっていない。**
-   国の指針は、書面で通報した人に、是正したこと、または問題がなかったことを知らせるよう求めています。しかし、結論の一言でも、知らせたことになってしまいます。調べた内容を伝えることは、「努めることが望ましい」にとどまります。
+   国の指針は、法の対象となる事実を書面で通報した人に、是正したこと、または問題がなかったことを知らせるよう求めています。しかし、結論の一言でも、知らせたことになってしまいます。調べた内容を伝えることは、「努めることが望ましい」にとどまります。
 2. **「解決済み」かどうかを、通報した人が確かめられない。**
    国の指針の解説は、解決済みの案件は調査しない理由になりうるとし、その判断は可能な限り客観的に行うよう求めています。しかし、理由が示されなければ、客観的に判断されたのかは分かりません。
 3. **運用を確かめる場がない。**
-   国の指針は、規程に沿って運用することも求めています。しかし、個々の通報がどう扱われたかを、通報した人が行政に確かめてもらう手段は、見当たりません。
+   国の指針は、規程に沿って運用することも求めています。しかし、個々の通報がどう扱われたかを、通報した人が行政に確かめてもらう手段は、見当たりません。消費者庁には指導や勧告の権限がありますが、体制の整備についてのものです。
 
 </div>
 
@@ -82,16 +90,6 @@ hide:
 
 </div>
 
-## 定めてほしいこと（案） {#t4 .bar-title}
-
-<div class="body numbered ask" markdown>
-
-1. 結果を知らせるときは、**何を調べ、何を確認したのか**を、通報した人が分かる程度に伝える。
-2. 調査をしない、または打ち切るときは、**その判断の根拠**を伝える。「解決済み」なら、何を、いつ、どう解決したのかを示す。
-3. 通報への対応が適切だったかを、**会社の外から確かめられる仕組み**を設ける。
-
-</div>
-
 ## 考えられる反対意見 {#t5 .bar-title}
 
 <div class="body objections" markdown>
@@ -105,11 +103,17 @@ hide:
 
 </div>
 
-## 2026年12月施行の法改正のスケジュール {#t6 .bar-title}
+## 法改正と、次の見直し {#t6 .bar-title}
 
 <div class="body" markdown>
 
-2026年12月1日に施行された公益通報者保護法の改正は、次の順で進みました。
+- 次の見直しは、施行後3年が目途（2029年ごろ）です。改正法の附則は「五年」とする案でしたが、[衆議院の修正](https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_8562.htm)で「三年」になりました。
+- 濫用的通報について、[検討会の報告書](https://www.cao.go.jp/consumer/iinkai/2025/452/doc/20250212_shiryou1-2.pdf)は、消費者庁が実態を調査して対応を検討すべきだとしました。
+
+</div>
+
+<details class="body schedule" markdown>
+<summary>2026年12月施行の改正が進んだ経過</summary>
 
 - 2024年5月7日〜12月24日：消費者庁の検討会（全9回）
 - 2024年12月27日：[検討会の報告書](https://www.cao.go.jp/consumer/iinkai/2025/452/doc/20250212_shiryou1-2.pdf)
@@ -120,15 +124,9 @@ hide:
 - 2025年6月11日：公布（法律第62号）
 - 2026年12月1日：施行
 
-次の見直しは、施行後3年が目途（2029年ごろ）です。改正法の附則は「五年」とする案でしたが、[衆議院の修正](https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_8562.htm)で「三年」になりました。
-
-</div>
-
-<div class="body note" markdown>
-
 出典：[衆議院の審議経過](https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DDE826.htm)、[参議院の議案情報](https://www.sangiin.go.jp/japanese/joho1/kousei/gian/217/meisai/m217080217032.htm)、検討会の日程は報告書の巻末
 
-</div>
+</details>
 
 ## このサイトについて {#t7 .bar-title}
 

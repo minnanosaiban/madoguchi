@@ -19,7 +19,7 @@ hide:
 <dl class="summary">
 <div><dt>通報</dt><dd>通報対応のなかに、不正行為が生じていた疑念</dd></div>
 <div><dt>返ってきたもの</dt><dd>「解決済み」と通知。しかし、何が解決したのかは示されず</dd></div>
-<div><dt>いま</dt><dd>会社に対し、内容証明で照会</dd></div>
+<div><dt>いま</dt><dd>会社に対し、弁護士を通じて内容証明で照会。</dd></div>
 </dl>
 
 </div>

@@ -164,6 +164,6 @@ hide:
 
 </div>
 
-<p class="case-nav"><a href="../">← トップページ</a><a href="../dokkyo/">次の事例：獨協医科大学埼玉医療センター →</a></p>
+<p class="case-nav"><a href="../">← トップページ</a><span></span></p>
 
 </div>

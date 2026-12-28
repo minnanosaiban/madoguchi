@@ -165,6 +165,6 @@ hide:
 
 </div>
 
-<p class="case-nav"><a href="../">← トップページ</a><span></span></p>
+<p class="case-nav"><a href="../">← トップページ</a><a href="../eneos/">次の事例：ENEOS →</a></p>
 
 </div>

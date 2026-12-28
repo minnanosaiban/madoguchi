@@ -5,9 +5,9 @@ site_dir: site
 nav:
   - Home: index.md
   - 事例:
+      - 獨協医大: dokkyo/index.md
       - ENEOS: eneos/index.md
       - つくば市: tsukuba/index.md
-      - 獨協医大: dokkyo/index.md
 extra_css:
   - css/shared/tokens.css
   - css/shared/base.css

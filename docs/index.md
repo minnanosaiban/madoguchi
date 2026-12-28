@@ -23,9 +23,9 @@ hide:
 ## 3つの事例で起きたこと {.bar-title}
 
 <div class="body cases">
+<a class="case-card" href="dokkyo/"><span class="case-name">獨協医科大学埼玉医療センター</span><span class="case-dl"><span class="k">通報</span><span class="v">リハビリの診療報酬</span><span class="k">返ってきたもの</span><span class="v">調査結果の通知はなし（通報者の説明）。その後、職務から外された</span></span><span class="case-go">事例を読む →</span></a>
 <a class="case-card" href="eneos/"><span class="case-name">ENEOS</span><span class="case-dl"><span class="k">通報</span><span class="v">海外の消費税の支払いと会計処理</span><span class="k">返ってきたもの</span><span class="v">3回目の通報に、2営業日で「解決済み」。何が解決したのかは示されず</span></span><span class="case-go">事例を読む →</span></a>
 <a class="case-card" href="tsukuba/"><span class="case-name">つくば市</span><span class="case-dl"><span class="k">通報</span><span class="v">現金の扱いと、県の監査への回答</span><span class="k">返ってきたもの</span><span class="v">「事実なし」。同じ通知が、事務の是正を求めていた</span></span><span class="case-go">事例を読む →</span></a>
-<a class="case-card" href="dokkyo/"><span class="case-name">獨協医科大学埼玉医療センター</span><span class="case-dl"><span class="k">通報</span><span class="v">リハビリの診療報酬</span><span class="k">返ってきたもの</span><span class="v">調査結果の通知はなし（通報者の説明）。その後、職務から外された</span></span><span class="case-go">事例を読む →</span></a>
 </div>
 
 ## いまの仕組みで足りないところ {.bar-title}

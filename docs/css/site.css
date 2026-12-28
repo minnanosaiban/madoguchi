@@ -137,15 +137,21 @@
 
 /* ---------- 目次（トップ・事例） ---------- */
 .md-typeset .top-toc { width: 100%; max-width: var(--col); margin: 2.2rem auto 0; font-size: 14px; }
-.md-typeset .top-toc .top-toc-ask { margin: 0 0 .7rem; font-weight: 700; font-size: 16px !important; }
+.md-typeset .top-toc-ask { box-sizing: border-box; width: 100%; max-width: var(--col); margin: 2.2rem auto 0; font-weight: 700; font-size: 16px !important; }
+.md-typeset .top-toc-ask + .top-toc.labeled { margin-top: 1rem; }
 .md-typeset .top-toc ol { display: grid; grid-template-columns: 1fr 1fr; gap: .3rem 1.8rem; margin: 0; padding: .9rem 0 .9rem 1.4rem; border-top: 1px solid var(--md-default-fg-color--lightest); border-bottom: 1px solid var(--md-default-fg-color--lightest); }
 .md-typeset .top-toc ol li { margin: 0; }
-.md-typeset .top-toc + h2.bar-title { margin-top: 2.8rem !important; }
+.md-typeset .top-toc + h2.bar-title { margin-top: 4rem !important; }
+/* トップ：見出しつきの目次（面に載せて、本文と区別する） */
+.md-typeset .top-toc.labeled { box-sizing: border-box; margin-top: 2.6rem; padding: 1.1rem 1.4rem 1.2rem; border-radius: 8px; background: var(--surface-gray); font-size: 15px; }
+.md-typeset .top-toc .top-toc-label { margin: 0 0 .6rem; font-size: 13px !important; font-weight: 700; letter-spacing: 0.3em; color: var(--muted); }
+.md-typeset .top-toc.labeled ol { padding: 0 0 0 1.4rem; border: 0; gap: .45rem 1.8rem; }
 @media screen and (max-width: 767px) { .md-typeset .top-toc ol { grid-template-columns: 1fr; } }
-@media print { .md-typeset .top-toc { display: none; } }
+@media print { .md-typeset .top-toc, .md-typeset .top-toc-ask { display: none; } }
 
 /* ---------- 文字のリンク：青＋下線でそろえる（事例カードは除く） ---------- */
 .md-typeset .top-toc a,
+.md-typeset .top-toc-ask a,
 .md-typeset .body a:not(.case-card),
 .md-typeset .sources a,
 .md-typeset .case-nav a { color: var(--md-link-color); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
@@ -236,7 +242,7 @@
 .md-typeset .about-note { font-size: 14px; color: var(--muted); }
 
 /* ---------- トップ：冒頭直下のお願い ---------- */
-.md-typeset .hero-band + h2.bar-title { margin-top: 2.6rem !important; }
+.md-typeset .hero-band + h2.bar-title { margin-top: 3.6rem !important; }
 .md-typeset details.schedule { margin: 1.2rem auto 0; font-size: 14px; }
 .md-typeset details.schedule > summary { font-weight: 700; cursor: pointer; }
 
@@ -329,6 +335,8 @@
   .md-typeset .summary > div { display: block; }
   .md-typeset .summary dt { padding: 0 0 0.15rem; }
   .md-typeset h2.bar-title { margin-top: 3.4rem !important; font-size: 1.15rem; }
+  .md-typeset .top-toc + h2.bar-title { margin-top: 3rem !important; }
+  .md-typeset .hero-band + h2.bar-title { margin-top: 2.8rem !important; }
   .md-typeset a.case-card { padding: 1.1rem 1.1rem 0.9rem; }
   .md-typeset .case-dl { display: block; }
   .md-typeset .case-dl .k { display: block; padding-top: 0.5rem; }

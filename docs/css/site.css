@@ -133,15 +133,22 @@
 .md-typeset .body.note p { font-size: 14px !important; line-height: 1.8; margin: 0; }
 .md-typeset .body.note a { text-decoration: underline; }
 
-/* ---------- 事例：折りたたみ式の目次 ---------- */
-.md-typeset details.page-toc { width: 100%; max-width: var(--col); margin: 2.2rem auto 0; padding: 0; border: 1px solid var(--md-default-fg-color--lightest); border-radius: 6px; box-shadow: none; font-size: 15px; }
-.md-typeset details.page-toc > summary { margin: 0; padding: .6rem 2.4rem .6rem 1rem; background: transparent; border: 0; font-weight: 700; }
-.md-typeset details.page-toc > summary::before { display: none; }
-.md-typeset details.page-toc > ol { margin: 0 0 .8rem 0; padding: 0 1rem 0 2.6rem; }
-.md-typeset details.page-toc > ol li { margin: .3rem 0; }
-.md-typeset details.page-toc + h2.bar-title { margin-top: 2.6rem !important; }
 .md-typeset h2.bar-title { scroll-margin-top: 5rem; }
-@media print { .md-typeset details.page-toc { display: none; } }
+
+/* ---------- 目次（トップ・事例） ---------- */
+.md-typeset .top-toc { width: 100%; max-width: var(--col); margin: 2.2rem auto 0; font-size: 14px; }
+.md-typeset .top-toc .top-toc-ask { margin: 0 0 .7rem; font-weight: 700; font-size: 16px !important; }
+.md-typeset .top-toc ol { display: grid; grid-template-columns: 1fr 1fr; gap: .3rem 1.8rem; margin: 0; padding: .9rem 0 .9rem 1.4rem; border-top: 1px solid var(--md-default-fg-color--lightest); border-bottom: 1px solid var(--md-default-fg-color--lightest); }
+.md-typeset .top-toc ol li { margin: 0; }
+.md-typeset .top-toc + h2.bar-title { margin-top: 2.8rem !important; }
+@media screen and (max-width: 767px) { .md-typeset .top-toc ol { grid-template-columns: 1fr; } }
+@media print { .md-typeset .top-toc { display: none; } }
+
+/* ---------- 文字のリンク：青＋下線でそろえる（事例カードは除く） ---------- */
+.md-typeset .top-toc a,
+.md-typeset .body a:not(.case-card),
+.md-typeset .sources a,
+.md-typeset .case-nav a { color: var(--md-link-color); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 
 /* ---------- トップ：事例の一覧 ---------- */
 .md-typeset .cases { display: grid; gap: 1rem; }

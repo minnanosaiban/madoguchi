@@ -24,8 +24,8 @@ hide:
 
 </div>
 
-<details class="page-toc">
-<summary>目次</summary>
+<nav class="top-toc">
+<p class="top-toc-ask"><a href="#q10">この事例から言えることを読む →</a></p>
 <ol>
 <li><a href="#q1">何が起きていましたか？</a></li>
 <li><a href="#q2">どこに、通報しましたか？</a></li>
@@ -38,7 +38,7 @@ hide:
 <li><a href="#q9">病院の言い分</a></li>
 <li><a href="#q10">この事例から言えること</a></li>
 </ol>
-</details>
+</nav>
 
 ## 何が起きていましたか？ {#q1 .bar-title}
 

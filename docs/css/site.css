@@ -50,6 +50,15 @@
 }
 .md-typeset .case-hero .hero-sub { font-size: 1.15rem; color: var(--hero-fg) !important; }
 
+/* トップ：いまの制度と足りない点（要望の前に置く） */
+.md-typeset .hero-band .hero-lead {
+  margin: 2rem 0 0;
+  font-size: 15px;
+  line-height: 2;
+  color: var(--hero-fg) !important;
+}
+.md-typeset .hero-band .hero-lead + .hero-ask { margin-top: 1.3rem; }
+
 /* トップ：要望の一文 */
 .md-typeset .hero-band .hero-ask {
   margin: 2.4rem 0 0;
@@ -250,8 +259,11 @@
 
 /* ---------- トップ：冒頭直下のお願い ---------- */
 .md-typeset .hero-band + h2.bar-title { margin-top: 3.6rem !important; }
-.md-typeset details.schedule { margin: 1.2rem auto 0; font-size: 14px; }
-.md-typeset details.schedule > summary { font-weight: 700; cursor: pointer; }
+.md-typeset .schedule { margin: 1.8rem auto 0; font-size: 14px; }
+/* 経過の年表は「2024年5月〜12月」が入る幅にする（折り返さない） */
+.md-typeset .schedule ol.timeline > li { grid-template-columns: 10em 1fr; }
+.md-typeset .schedule .t-date { white-space: nowrap; }
+.md-typeset .schedule ol.timeline + p { margin-top: 1.6rem; }
 
 /* ---------- 事例：お金の流れ ---------- */
 .md-typeset figure.flow { display: block; margin: 3rem auto 0; text-align: left; }
@@ -394,7 +406,11 @@
   .md-typeset .case-nav { display: none; }
 }
 /* 本文内の小見出し：前の箇条書きとの間を空ける */
-.md-typeset .body ul + h3 { margin-top: 3rem !important; }
+.md-typeset .body ul + h3,
+.md-typeset .body p + h3 { margin-top: 3rem !important; }
+.md-typeset .body h3 { scroll-margin-top: 5rem; }
+/* 資料ページ：見出し帯のすぐ下に本文が来るとき */
+.md-typeset .case-hero + .body { margin-top: 2.6rem; }
 /* 本文の「ひとつめの問題」など：図の赤い印と同じ色 */
 .md-typeset strong.prob { color: var(--md-warn-red); }
 /* 備考の中の画像 */

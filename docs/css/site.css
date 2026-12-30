@@ -146,6 +146,13 @@
 .md-typeset .top-toc.labeled { box-sizing: border-box; margin-top: 2.6rem; padding: 1.1rem 1.4rem 1.2rem; border-radius: 8px; background: var(--surface-gray); font-size: 15px; }
 .md-typeset .top-toc .top-toc-label { margin: 0 0 .6rem; font-size: 13px !important; font-weight: 700; letter-spacing: 0.3em; color: var(--muted); }
 .md-typeset .top-toc.labeled ol { padding: 0 0 0 1.4rem; border: 0; gap: .45rem 1.8rem; }
+/* トップページの目次：上下の余白を広めに、同じ高さでとる */
+.md-typeset .body.ask + .top-toc.labeled { margin-top: 4rem; }
+.md-typeset .body.ask + .top-toc + h2.bar-title { margin-top: 4rem !important; }
+@media screen and (max-width: 767px) {
+  .md-typeset .body.ask + .top-toc.labeled { margin-top: 3rem; }
+  .md-typeset .body.ask + .top-toc + h2.bar-title { margin-top: 3rem !important; }
+}
 @media screen and (max-width: 767px) { .md-typeset .top-toc ol { grid-template-columns: 1fr; } }
 @media print { .md-typeset .top-toc, .md-typeset .top-toc-ask { display: none; } }
 
@@ -252,7 +259,8 @@
 .md-typeset figure.flow svg { display: block; width: 100%; max-width: 480px; margin: 0 auto; }
 .md-typeset figure.flow svg text { font-family: inherit; text-anchor: middle; }
 .md-typeset figure.flow .node { fill: var(--surface-gray); }
-.md-typeset figure.flow .name { fill: var(--md-main-color); font-size: 16px; font-weight: 700; }
+.md-typeset figure.flow .name { fill: var(--md-main-color); font-size: min(16px, 3.4vw); font-weight: 700; }
+.md-typeset figure.flow + .body { margin-top: 40px; }
 .md-typeset figure.flow .lab { fill: var(--muted); font-size: 14px; }
 .md-typeset figure.flow .lab.leg { font-size: 12px; }
 .md-typeset figure.flow .lab.start { text-anchor: start; }
@@ -263,7 +271,7 @@
 .md-typeset figure.flow .head-unk { fill: var(--muted); }
 .md-typeset figure.flow .mark { stroke: var(--md-warn-red); stroke-width: 2; }
 .md-typeset figure.flow .head-mark { fill: var(--md-warn-red); }
-.md-typeset figure.flow .pill-t { fill: var(--md-warn-red); font-size: 14px; font-weight: 700; }
+.md-typeset figure.flow .pill-t { fill: var(--md-warn-red); font-size: min(14px, 3.2vw); font-weight: 700; }
 .md-typeset figure.flow p.flow-note { max-width: none; margin: 1.2rem 0 0 !important; font-size: 13px !important; line-height: 1.7; text-align: center; color: var(--muted) !important; }
 
 /* ---------- 事例：年表 ---------- */
@@ -385,3 +393,9 @@
   .md-typeset a.case-card { margin-bottom: 0.8rem; }
   .md-typeset .case-nav { display: none; }
 }
+/* 本文内の小見出し：前の箇条書きとの間を空ける */
+.md-typeset .body ul + h3 { margin-top: 3rem !important; }
+/* 本文の「ひとつめの問題」など：図の赤い印と同じ色 */
+.md-typeset strong.prob { color: var(--md-warn-red); }
+/* 備考の中の画像 */
+.md-typeset .body.note img.note-img { display: block; width: 100%; max-width: 460px; margin: .9rem 0 .4rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: 6px; }

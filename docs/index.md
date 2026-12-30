@@ -47,7 +47,7 @@ hide:
 
 <div class="body cases">
 <a class="case-card" href="dokkyo/"><span class="case-name">獨協医科大学埼玉医療センター</span><span class="case-dl"><span class="k">通報</span><span class="v">リハビリの診療報酬</span><span class="k">返ってきたもの</span><span class="v">調査結果の通知はなし（通報者の説明）。その後、職務から外された</span></span><span class="case-go">事例を読む →</span></a>
-<a class="case-card" href="eneos/"><span class="case-name">ENEOS</span><span class="case-dl"><span class="k">通報</span><span class="v">豪州消費税の払いすぎを通報。その通報への会社の対応のなかに、不適切な会計処理の疑い</span><span class="k">返ってきたもの</span><span class="v">「解決済み」との通知。根拠となる事実は、示されていない</span></span><span class="case-go">事例を読む →</span></a>
+<a class="case-card" href="eneos/"><span class="case-name">ENEOS</span><span class="case-dl"><span class="k">通報</span><span class="v">豪州消費税の払いすぎを通報。その通報への会社の対応のなかに、不適切な会計処理の疑い</span><span class="k">返ってきたもの</span><span class="v">「解決済み」と通知。国の検討会が挙げた濫用的通報の例とほぼ同じ言葉で、通報者に濫用的通報を示唆</span></span><span class="case-go">事例を読む →</span></a>
 <a class="case-card" href="tsukuba/"><span class="case-name">つくば市</span><span class="case-dl"><span class="k">通報</span><span class="v">現金の扱いと、県の監査への回答</span><span class="k">返ってきたもの</span><span class="v">「事実なし」。同じ通知が、事務の是正を求めていた</span></span><span class="case-go">事例を読む →</span></a>
 </div>
 

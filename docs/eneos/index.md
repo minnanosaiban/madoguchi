@@ -31,6 +31,7 @@ hide:
 <li><a href="#q1">何が起きていましたか？</a></li>
 <li><a href="#q2">どこに、何を通報しましたか？</a></li>
 <li><a href="#q3">通報者には、何が伝えられましたか？</a></li>
+<li><a href="#q6">通報の後、何が起きましたか？</a></li>
 <li><a href="#q7">外部の機関は、どう対応しましたか？</a></li>
 <li><a href="#q8">時系列</a></li>
 <li><a href="#q10">この事例から言えること</a></li>
@@ -41,9 +42,12 @@ hide:
 
 <div class="body" markdown>
 
+**消費税の払いすぎ（ひとつめの問題）を通報した後、会社の通報対応のなかに、不適切会計の疑い（ふたつめの問題）が生じました。**
+{.answer}
+
 - 通報者は、会社が豪州企業に、支払う必要のない豪州消費税を支払っていることを、会社の窓口に通報しました<strong class="prob">（ひとつめの問題）</strong>。
 - その通報の後、消費税にあたる金額が、会社の豪州子会社から本社に送金されました。会社は、子会社が還付を受けて精算した、と説明しています。
-- しかし、子会社が受けた還付の「対象取引」は、示されていません。還付を受けていないのに送金したのであれば、不適切な会計処理のおそれがあります<strong class="prob">（ふたつめの問題）</strong>。
+- しかし、還付の「対象取引」は、示されていません。子会社が還付を受けていないのに送金したのであれば、不適切会計のおそれがあります<strong class="prob">（ふたつめの問題）</strong>。
 
 </div>
 
@@ -104,7 +108,7 @@ hide:
 
 <div class="body note" markdown>
 
-備考：この豪州企業が属する国際的なグループは、ENEOSホールディングスが2026年5月に公表した海外事業の買収で、ENEOS側の助言者でした（[同グループの発表](https://www.nortonrosefulbright.com/en-sg/news/press-releases/2026/05/norton-rose-fulbright-advises-eneos-on-acquisition-of-regional-refining-and-downstream-assets)）。
+備考：ENEOSホールディングスは、2026年5月に、海外事業の買収を公表しました。この買収でENEOS側に助言したのは、消費税を支払った相手の豪州企業と同じ、国際的なグループです（[同グループの発表](https://www.nortonrosefulbright.com/en-sg/news/press-releases/2026/05/norton-rose-fulbright-advises-eneos-on-acquisition-of-regional-refining-and-downstream-assets)）。
 
 <img class="note-img" src="img/kaishu-post-20260515.png" alt="ENEOSホールディングスによる海外事業の買収を伝える、高市早苗氏のXへの投稿（2026年5月15日）" loading="lazy">
 
@@ -130,20 +134,33 @@ hide:
 
 <div class="body" markdown>
 
-**回答はありました。しかし、根拠となる事実は示されませんでした。**
+**回答はありました。しかし、会社の説明を裏づける事実は示されませんでした。**
 {.answer}
 
-- 会社は、消費税がかからない理由を「GSTの法改正により」とする説明を、通報者に共有しました。<span class="aside">しかし、この法改正は、裏づける事実が見つかりません。GST-free（豪州GST法38-190条）だったのであれば、豪州企業はGSTをかけずに請求するのが、正しい扱いでした。</span>
-- また、会社は、子会社が還付を受けて本社と精算した、と通報者に説明しました。本社には、この送金を本社の分の還付額だとする記録があります。<span class="aside">しかし、子会社が還付を受けたことを裏づける事実や記録は、一貫して示されていません。還付を受けていなかったのであれば、この記録は、正確な会計帳簿を求める会社法（432条）に合わないことになります。</span>
-- 2024年の通報への「解決済み」という通知の意味を、2026年に尋ねると、「すでに解決した事案であることを知りながら専ら自己の利益のために通報制度を利用することは、適切な制度利用とは言いかねます」と回答されました。<span class="aside">この回答の言葉は、消費者庁の資料と国の検討会の報告書が濫用的通報の例に挙げた「既に是正され、解決した事案であることを知りながら、専ら自己の利益を実現するために行う通報」と、ほぼ同じです。</span>
+- 会社は、消費税がかからない理由を、「GSTの法改正により」と通報者に共有しました。しかし、該当する法改正は見つかりません。
+- 会社は、子会社が還付を受けて本社と精算した、と通報者に説明しました。しかし、還付を受けたことを裏づける記録は、示されていません。
+- 「解決済み」の意味を尋ねると、「すでに解決した事案であることを知りながら専ら自己の利益のために通報制度を利用することは、適切な制度利用とは言いかねます」と回答されました。この言葉は、国が濫用的通報の例に挙げた言葉と、ほぼ同じです。
 
 </div>
 
 <div class="body note" markdown>
 
-備考：消費者庁の検討会では、濫用的通報に罰則を設けるべきとの意見も出されました。一方で、通報しようとする人が萎縮するおそれを挙げ、さらに検討が必要とする提案もありました。
+備考：消費者庁の資料と国の検討会の報告書は、濫用的通報の例として、「既に是正され、解決した事案であることを知りながら、専ら自己の利益を実現するために行う通報」を挙げています。検討会では、濫用的通報に罰則を設けるべきとの意見も出されました。一方で、通報しようとする人が萎縮するおそれを挙げ、さらに検討が必要とする提案もありました。
 [消費者庁「濫用的通報について」（2024年11月・PDF）](https://www.caa.go.jp/policies/policy/consumer_partnerships/meeting_materials/assets/consumer_partnerships_cms205_241105_04.pdf)
 [公益通報者保護制度検討会 報告書（2024年12月・PDF）17〜18頁](https://www.cao.go.jp/consumer/iinkai/2025/452/doc/20250212_shiryou1-2.pdf)
+
+</div>
+
+## 通報の後、何が起きましたか？ {#q6 .bar-title}
+
+<div class="body" markdown>
+
+**ひとつめの通報の後、業務の移管が行われ、通報者は、会社と豪州企業の契約に関する情報から遮断された状態になりました（会社も裁判で認めています）。**
+{.answer}
+
+そのうえで、会社は、通報後に結んだ契約を、通報者が社内SNSで訴えるまで通知しませんでした。この契約（2018年9月）は、豪州消費税は課さないが、豪州企業が課すべきと判断すれば請求できる、と定めています。支払う必要のない消費税について、豪州企業が請求できる余地を残す内容です。
+
+裁判所は、業務の移管は担当者の異動に伴うもので、不利益な取扱いではないと判断しました。
 
 </div>
 
@@ -168,19 +185,19 @@ hide:
 <ol class="timeline">
 <li><span class="t-date">2015年11月</span><span class="t-text">豪州企業への支払い手続き（消費税を含む）</span></li>
 <li class="key"><span class="t-date">2016年9月</span><span class="t-text">通報フォームで通報。その後、通報窓口とやりとり</span></li>
-<li class="key"><span class="t-date">2017年8月</span><span class="t-text">回答</span></li>
-<li class="key"><span class="t-date">2018年11月</span><span class="t-text">通報フォームで通報。その後、通報窓口とやりとり</span></li>
-<li class="key"><span class="t-date">2019年10月</span><span class="t-text">回答</span></li>
+<li><span class="t-date">2017年8月</span><span class="t-text">回答</span></li>
+<li><span class="t-date">2018年11月</span><span class="t-text">通報フォームで通報。その後、通報窓口とやりとり</span></li>
+<li><span class="t-date">2019年10月</span><span class="t-text">回答</span></li>
 <li><span class="t-date">2021年5月</span><span class="t-text">提訴（1件目）。一審・二審で棄却（二審は2023年6月）</span></li>
 <li><span class="t-date">2024年2月</span><span class="t-text">提訴（2件目）。一審・二審で棄却（二審は2025年9月）</span></li>
-<li class="key"><span class="t-date">2024年5月22日</span><span class="t-text">新社長の呼びかけもあり、通報フォームで通報</span></li>
+<li><span class="t-date">2024年5月22日</span><span class="t-text">新社長の呼びかけもあり、通報フォームで通報</span></li>
 <li class="key"><span class="t-date">2024年5月27日</span><span class="t-text">回答。「既に解決済みのため、調査不開始」</span></li>
-<li class="key"><span class="t-date">2026年9月29日</span><span class="t-text">弁護士の助言により、通報フォームで通報。その後、通報フォームで質問と指摘を重ねる</span></li>
+<li><span class="t-date">2026年9月29日</span><span class="t-text">弁護士の助言により、通報フォームで通報。その後、通報フォームで質問と指摘を重ねる</span></li>
 <li class="key"><span class="t-date">2026年10月5日</span><span class="t-text">回答。通報者に濫用的通報を示唆</span></li>
-<li class="key"><span class="t-date">2026年11月5日</span><span class="t-text">弁護士を通じて内容証明で照会。豪州の税務当局から子会社へ金銭の支払いがあったのか</span></li>
-<li class="key"><span class="t-date">2026年11月19日</span><span class="t-text">回答</span></li>
-<li class="key"><span class="t-date">2026年12月1日</span><span class="t-text">内容証明で再度の照会</span></li>
-<li class="key"><span class="t-date">2026年12月14日</span><span class="t-text">回答</span></li>
+<li><span class="t-date">2026年11月5日</span><span class="t-text">弁護士を通じて内容証明で照会。豪州の税務当局から子会社へ金銭の支払いがあったのか</span></li>
+<li><span class="t-date">2026年11月19日</span><span class="t-text">回答</span></li>
+<li><span class="t-date">2026年12月1日</span><span class="t-text">内容証明で再度の照会</span></li>
+<li><span class="t-date">2026年12月14日</span><span class="t-text">回答</span></li>
 <li><span class="t-date">現在</span><span class="t-text">次の照会内容を検討中</span></li>
 </ol>
 

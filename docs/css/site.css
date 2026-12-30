@@ -402,4 +402,10 @@
 /* 図の下の段落：下の備考までの余白を、上の見た目の余白（約48px）にそろえる */
 .md-typeset figure.flow + .body + .body.note { margin-top: 48px; }
 /* 箇条書きの中の補足：少し小さい文字、薄いグレーの背景 */
-.md-typeset .body li .aside { display: block; margin-top: .5rem; padding: .6rem .9rem; border-radius: 6px; background: var(--surface-gray); font-size: .88em; line-height: 1.8; }
+/* 短い「しかし…」：背景も線もなし、小さい文字で1行下げる */
+.md-typeset .body li .but { display: block; margin-top: .2rem; font-size: .88em; line-height: 1.8; color: var(--muted); }
+/* 補足：背景なし。1行空けて、少し小さい文字で続ける */
+.md-typeset .body li .aside { display: block; margin-top: .7rem; font-size: .9em; line-height: 1.85; }
+/* 補足のある項目は、上下の余白を広めにとる */
+.md-typeset .body > ul > li:has(.aside) { padding-top: 1.15rem; padding-bottom: 1.15rem; }
+.md-typeset .body > ul > li:has(.aside)::before { top: 1.95rem; }

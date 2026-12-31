@@ -581,12 +581,12 @@
   .md-sidebar--secondary .md-nav--secondary > .md-nav__list > .md-nav__item > .md-nav__link { min-height: calc(2.9em + 0.8em); padding-top: 0.4em; padding-bottom: 0.4em; font-size: 13px; line-height: 1.45; }
 }
 
-/* ---------- 「ページトップへ戻る」：題名や見出しにも、右の目次にも重ならないよう、画面の左下に小さく置く ---------- */
+/* ---------- 「ページトップへ戻る」：題名や見出しにも、右の目次にも重ならないよう、画面の右下に小さく置く ---------- */
 .md-top {
   top: auto !important;
   bottom: 1.2rem;
-  left: 1.4rem !important;
-  right: auto;
+  left: auto !important;
+  right: 1.4rem;
   margin: 0 !important;
   transform: none !important;
   padding: 0.45rem 0.9rem;
@@ -671,6 +671,16 @@
 @media screen and (min-width: 76.25em) {
   .md-sidebar--secondary .md-nav--secondary > .md-nav__list > .md-nav__item > .md-nav__link { min-height: 0; padding-top: 0.9em; padding-bottom: 0.9em; line-height: 1.3; }
 }
+
+/* 高さの低い画面（ノートPCなど）：項の間を詰めて、下の項が「トップに戻る」ボタンに重ならないようにする。
+   上の「項と項の間の余白」より後ろに置くこと。 */
+@media screen and (min-width: 76.25em) and (max-height: 640px) {
+  .md-sidebar--secondary .md-nav--secondary > .md-nav__list > .md-nav__item > .md-nav__link { padding-top: 0.35em; padding-bottom: 0.35em; }
+}
+
+/* 高さの低い画面（ノートPCなど）：流れの図を少し縮めて、1画面に収まるようにする。文字も同じ割合で小さくなる。 */
+@media screen and (min-width: 48em) and (max-height: 680px) { .md-typeset figure.flow > svg { zoom: 0.88; } }
+@media screen and (min-width: 48em) and (max-height: 600px) { .md-typeset figure.flow > svg { zoom: 0.76; } }
 
 /* ---------- 節と節の間：見出しの上の余白を広げて（92px→128px）、各節がひとかたまりに見えるようにする ----------
    前の節の本文に続く見出しだけ。ページ冒頭の見出し（帯や本文中の目次の直後）は、そのまま。画面の幅が広いときだけ。 */

@@ -3,28 +3,26 @@ title: ENEOS
 description: ENEOSの通報の事例。
 hide:
   - navigation
-  - toc
 ---
 
 <div class="center-container" markdown>
 
 <div class="hero-band case-hero" markdown>
 
-<p class="kicker">事例</p>
+<p class="kicker">通報事例</p>
 
 # ENEOS
 
 <p class="hero-sub">「解決済み」。根拠となる事実は、示されなかった</p>
 
 <dl class="summary">
-<div><dt>通報</dt><dd>豪州消費税の払いすぎを通報。その通報への会社の対応のなかに、不適切な会計処理の疑い</dd></div>
-<div><dt>返ってきたもの</dt><dd>「解決済み」と通知。国の検討会が挙げた濫用的通報の例とほぼ同じ言葉で、通報者に濫用的通報を示唆</dd></div>
-<div><dt>いま</dt><dd>弁護士を通じて、「解決済み」の根拠を照会。回答は「どう対応するか」の説明で、「実際に対応したか」は示されず。次の照会を検討中</dd></div>
+<div><dt>通報</dt><dd>まず、豪州消費税の払いすぎを通報。その後、通報への対応のなかに不適切な会計処理の疑いがあると指摘</dd></div>
+<div><dt>返ってきたもの</dt><dd>「解決済み」と通知。意味を尋ねると、国が挙げた濫用的通報の例とほぼ同じ言葉で通報者を注意</dd></div>
 </dl>
 
 </div>
 
-<p class="top-toc-ask"><a href="#q10">先に、この事例から言えることを読む →</a></p>
+<p class="top-toc-ask"><a href="#q10">先に、この事例から言えることを読む <i class="bi bi-arrow-right" aria-hidden="true"></i></a></p>
 <nav class="top-toc labeled" aria-label="目次">
 <p class="top-toc-label">目次</p>
 <ol>
@@ -70,9 +68,9 @@ hide:
 <rect class="node" x="72%" y="92" width="28%" height="64" rx="9"/>
 <rect class="node" x="0" y="278" width="28%" height="64" rx="9"/>
 <rect class="node" x="72%" y="278" width="28%" height="64" rx="9"/>
-<text class="name" x="14%" y="120">本社</text>
-<text class="name" x="14%" y="141">（ENEOS）</text>
-<text class="name" x="86%" y="120">豪州</text>
+<text class="name" x="14%" y="120">ENEOS</text>
+<text class="name" x="14%" y="141">本社</text>
+<text class="name" x="86%" y="120">豪州企業</text>
 <text class="name" x="86%" y="141">コンサルタント</text>
 <text class="name" x="14%" y="306">ENEOS</text>
 <text class="name" x="14%" y="327">豪州子会社</text>
@@ -86,10 +84,10 @@ hide:
 <text class="lab end" x="86%" y="213" dx="-12">消費税を納付</text>
 <text class="lab end" x="86%" y="233" dx="-12">（制度上）</text>
 <line class="unk" x1="71%" y1="310" x2="29%" y2="310" marker-end="url(#fl-u)"/>
-<text class="lab" x="50%" y="300">還付（相殺含む）</text>
+<text class="lab" x="50%" y="300">「還付」が確認できず</text>
 <line class="mark" x1="50%" y1="384" x2="50%" y2="320" marker-end="url(#fl-m)"/>
 <text class="pill-t" x="50%" y="404">ふたつめの問題</text>
-<text class="pill-t" x="50%" y="434">会社が通報対応として説明した「還付の方法」</text>
+<text class="pill-t" x="50%" y="434">会社が通報対応として説明した「還付による解決」</text>
 <text class="pill-t" x="50%" y="454">しかし、「還付を受けた」を裏づける事実が示されていない</text>
 <text class="lab leg" x="50%" y="484">実施されていなければ、会計の記録と食い違い、</text>
 <text class="lab leg" x="50%" y="501">会社法上の問題になり得る</text>
@@ -108,7 +106,7 @@ hide:
 
 <div class="body note" markdown>
 
-備考：ENEOSホールディングスは、2026年5月に、海外事業の買収を公表しました。この買収でENEOS側に助言したのは、消費税を支払った相手の豪州企業と同じ、国際的なグループです（[同グループの発表](https://www.nortonrosefulbright.com/en-sg/news/press-releases/2026/05/norton-rose-fulbright-advises-eneos-on-acquisition-of-regional-refining-and-downstream-assets)）。
+備考：消費税の支払先となった豪州企業のグループは、ENEOSホールディングスが2026年5月に公表した海外事業の買収で、ENEOS側に助言しています（[同グループの発表](https://www.nortonrosefulbright.com/en-sg/news/press-releases/2026/05/norton-rose-fulbright-advises-eneos-on-acquisition-of-regional-refining-and-downstream-assets)）。
 
 <img class="note-img" src="img/kaishu-post-20260515.png" alt="ENEOSホールディングスによる海外事業の買収を伝える、高市早苗氏のXへの投稿（2026年5月15日）" loading="lazy">
 
@@ -137,7 +135,7 @@ hide:
 **回答はありました。しかし、会社の説明を裏づける事実は示されませんでした。**
 {.answer}
 
-- 会社は、消費税がかからない理由を、「GSTの法改正により」と通報者に共有しました。しかし、該当する法改正は見つかりません。
+- 会社は、消費税がかからない理由を、「GSTの法改正により」と通報者にも共有しました。しかし、該当する法改正は見つかりません。
 - 会社は、子会社が還付を受けて本社と精算した、と通報者に説明しました。しかし、還付を受けたことを裏づける記録は、示されていません。
 - 「解決済み」の意味を尋ねると、「すでに解決した事案であることを知りながら専ら自己の利益のために通報制度を利用することは、適切な制度利用とは言いかねます」と回答されました。この言葉は、国が濫用的通報の例に挙げた言葉と、ほぼ同じです。
 
@@ -207,13 +205,13 @@ hide:
 
 <div class="body takeaway" markdown>
 
-会社は、通報に対し、還付を受けて対応を完了したと伝えました。しかし、「どの支払いについて」還付を受けたのかは、示されていません。「解決済み」の一言でも、何が解決したのかは分かりません。
+会社は、通報に対し、「還付を受け対応を完了している」と伝えました。しかし、「どの支払いについて」還付を受けたのかは、示されていません。その後の、「解決済み」との一言も、何が解決したのかは分かりません。
 
 「解決済み」の中身が示されないまま、その後の通報が「解決済みと知りながら」の利用だとして、濫用的通報を示唆されれば、通報した人は、それ以上指摘しにくくなります。
 
 国の報告書の例には、何を知らされていれば「解決済みと知りながら」と言えるのかは、書かれていません。
 
-[定めてほしいこと（案）を読む →](../index.md#t4)
+[定めてほしいこと（案）を読む <i class="bi bi-arrow-right" aria-hidden="true"></i>](../index.md#t4)
 
 </div>
 
@@ -223,6 +221,6 @@ hide:
 
 </div>
 
-<p class="case-nav"><a href="../">← トップページ</a><a href="../tsukuba/">次の事例：つくば市 →</a></p>
+<p class="case-nav"><a href="../"><i class="bi bi-arrow-left" aria-hidden="true"></i> トップページ</a><a href="../tsukuba/">次の事例：つくば市 <i class="bi bi-arrow-right" aria-hidden="true"></i></a></p>
 
 </div>

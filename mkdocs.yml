@@ -4,11 +4,11 @@ site_url: https://minnanosaiban.github.io/madoguchi/
 site_dir: site
 nav:
   - Home: index.md
-  - 事例:
+  - 資料：通報事例:
       - 獨協医大: dokkyo/index.md
       - ENEOS: eneos/index.md
       - つくば市: tsukuba/index.md
-  - 国会審議: kokkai/index.md
+  - 資料：国会審議: kokkai/index.md
 extra_css:
   - css/shared/tokens.css
   - css/shared/base.css
@@ -21,11 +21,17 @@ extra_css:
   - https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css
 extra_javascript:
   - js/custom.js
+  - js/toc.js
+  - js/pdf.js
 theme:
   name: material
   variant: classic
   language: ja
   custom_dir: overrides
+  icon:
+    top: bootstrap/arrow-up
+    previous: bootstrap/arrow-left
+    next: bootstrap/arrow-right
   palette:
     - scheme: default
       primary: white

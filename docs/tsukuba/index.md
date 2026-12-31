@@ -3,14 +3,13 @@ title: つくば市
 description: つくば市の通報の事例。
 hide:
   - navigation
-  - toc
 ---
 
 <div class="center-container" markdown>
 
 <div class="hero-band case-hero" markdown>
 
-<p class="kicker">事例</p>
+<p class="kicker">通報事例</p>
 
 # つくば市
 
@@ -19,12 +18,11 @@ hide:
 <dl class="summary">
 <div><dt>通報</dt><dd>生活保護の事務の誤り、訪問時の安全、県の監査への事実と異なる回答などを、市の職員が通報</dd></div>
 <div><dt>返ってきたもの</dt><dd>最初の報告には、1年余り判断が返らず。市の公益通報制度の通知は「事実なし」。同じ通知が、事務の是正を求めていた</dd></div>
-<div><dt>いま</dt><dd>市の監査が、管理職の重大な過失を認めた（2026年9月）。職員らは、第三者による検証を求めている</dd></div>
 </dl>
 
 </div>
 
-<p class="top-toc-ask"><a href="#q10">先に、この事例から言えることを読む →</a></p>
+<p class="top-toc-ask"><a href="#q10">先に、この事例から言えることを読む <i class="bi bi-arrow-right" aria-hidden="true"></i></a></p>
 <nav class="top-toc labeled" aria-label="目次">
 <p class="top-toc-label">目次</p>
 <ol>
@@ -146,7 +144,7 @@ hide:
 
 問題の多くは、その後に改められました。それでも、何を調べ、どのような事実を確認したのかが通知に書かれていなければ、通報した人は、通報がどう扱われたのかを確かめられません。
 
-[定めてほしいこと（案）を読む →](../index.md#t4)
+[定めてほしいこと（案）を読む <i class="bi bi-arrow-right" aria-hidden="true"></i>](../index.md#t4)
 
 </div>
 
@@ -157,6 +155,6 @@ hide:
 
 </div>
 
-<p class="case-nav"><a href="../">← トップページ</a><span></span></p>
+<p class="case-nav"><a href="../"><i class="bi bi-arrow-left" aria-hidden="true"></i> トップページ</a><span></span></p>
 
 </div>

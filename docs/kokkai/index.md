@@ -3,7 +3,6 @@ title: 国会での審議：公益通報者保護法の改正（2025年）
 description: 公益通報者保護法の改正（2025年）の国会審議。このサイトの主題に関わる質疑、附帯決議、主な論点と政府の答弁、会議ごとの質問者と質問項目。
 hide:
   - navigation
-  - toc
 ---
 
 <div class="center-container" markdown>
@@ -318,6 +317,6 @@ hide:
 
 </div>
 
-<p class="case-nav"><a href="../#t6">← トップページ</a><a href="#kanren">このページの先頭へ ↑</a></p>
+<p class="case-nav"><a href="../#t6"><i class="bi bi-arrow-left" aria-hidden="true"></i> トップページ</a><a href="#kanren">このページの先頭へ <i class="bi bi-arrow-up" aria-hidden="true"></i></a></p>
 
 </div>

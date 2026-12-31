@@ -3,28 +3,26 @@ title: 獨協医科大学埼玉医療センター
 description: 獨協医科大学埼玉医療センターの事例。
 hide:
   - navigation
-  - toc
 ---
 
 <div class="center-container" markdown>
 
 <div class="hero-band case-hero" markdown>
 
-<p class="kicker">事例</p>
+<p class="kicker">通報事例</p>
 
-# 獨協医科大学埼玉医療センター
+# 獨協医科大学<br>埼玉医療センター
 
 <p class="hero-sub">調査結果は知らされず、職務から外された</p>
 
 <dl class="summary">
 <div><dt>通報</dt><dd>リハビリの実施時間の過大申告など、診療報酬の請求に関する問題を、言語聴覚士が通報</dd></div>
 <div><dt>返ってきたもの</dt><dd>病院からも行政からも、調査結果の通知はなし（通報者の説明）。その後、職務から外すと通告</dd></div>
-<div><dt>いま</dt><dd>職務外しなどを不法行為と認め、50万円の賠償を命じる判決が確定（2025年1月）。通報した内容の調査は、行われていない（通報者の説明）</dd></div>
 </dl>
 
 </div>
 
-<p class="top-toc-ask"><a href="#q10">先に、この事例から言えることを読む →</a></p>
+<p class="top-toc-ask"><a href="#q10">先に、この事例から言えることを読む <i class="bi bi-arrow-right" aria-hidden="true"></i></a></p>
 <nav class="top-toc labeled" aria-label="目次">
 <p class="top-toc-label">目次</p>
 <ol>
@@ -146,7 +144,7 @@ hide:
 
 その後、実施時間の入力などは改められました。それでも、何を調べ、どのような事実を確認したのかが知らされなければ、通報した人は、通報がどう扱われたのかを確かめられません。
 
-[定めてほしいこと（案）を読む →](../index.md#t4)
+[定めてほしいこと（案）を読む <i class="bi bi-arrow-right" aria-hidden="true"></i>](../index.md#t4)
 
 </div>
 
@@ -156,6 +154,6 @@ hide:
 
 </div>
 
-<p class="case-nav"><a href="../">← トップページ</a><a href="../eneos/">次の事例：ENEOS →</a></p>
+<p class="case-nav"><a href="../"><i class="bi bi-arrow-left" aria-hidden="true"></i> トップページ</a><a href="../eneos/">次の事例：ENEOS <i class="bi bi-arrow-right" aria-hidden="true"></i></a></p>
 
 </div>

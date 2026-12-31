@@ -1,6 +1,6 @@
 ---
-title: 国会での審議：会議ごとの質問者と質問項目
-description: 公益通報者保護法の改正（2025年）の国会審議。会議ごとの質問者と質問項目。
+title: 国会での審議：公益通報者保護法の改正（2025年）
+description: 公益通報者保護法の改正（2025年）の国会審議。このサイトの主題に関わる質疑、附帯決議、主な論点と政府の答弁、会議ごとの質問者と質問項目。
 hide:
   - navigation
   - toc
@@ -14,28 +14,216 @@ hide:
 
 # 国会での審議
 
-<p class="hero-sub">会議ごとの質問者と質問項目（公益通報者保護法の改正、2025年）</p>
+<p class="hero-sub">公益通報者保護法の改正（2025年）</p>
+
+<dl class="summary">
+<div><dt>結果</dt><dd>衆議院で修正のうえ可決され、2025年6月4日に参議院で可決、成立。施行は2026年12月1日</dd></div>
+<div><dt>審議</dt><dd>本会議2回、委員会5回、参考人質疑2回。参考人質疑を除くと、26人の議員が質問</dd></div>
+<div><dt>次の見直し</dt><dd>施行後3年が目途（2029年ごろ）。政府案の5年を、衆議院の委員会が3年に修正</dd></div>
+<div><dt>このサイトの主題</dt><dd>濫用的通報には質問があり、政府は、まず実態を調査すると答弁。事業者が通報者に、何を調べ、何を確認したのかまで知らせるよう求める質問は、見当たらない</dd></div>
+</dl>
 
 </div>
+
+<nav class="top-toc labeled" aria-label="目次">
+<p class="top-toc-label">目次</p>
+<ol>
+<li><a href="#kanren">このサイトの主題に関わる質疑</a></li>
+<li><a href="#futai">附帯決議</a></li>
+<li><a href="#ronten">主な論点と、政府の答弁</a></li>
+<li><a href="#keika">経過</a></li>
+<li><a href="#kaigi">会議ごとの質問者と質問項目</a></li>
+</ol>
+</nav>
+
+## このサイトの主題に関わる質疑 {#kanren .bar-title}
+
+<div class="body">
+
+<p class="answer"><strong>濫用的通報は、10人の議員が取り上げました。事業者が通報者に、何を調べ、何を確認したのかまで知らせるよう求める質問は、見当たりません。</strong></p>
+
+<section class="issue" id="k-ranyou">
+<h3>濫用的通報</h3>
+<dl class="qa">
+<div><dt>答弁</dt><dd>検討会で事業者側から、自己の利益を図る目的と思われる通報が少なからずあるとの指摘があった。例は、虚偽と知りながら行う通報や、すでに是正され解決した事案と知りながら、専ら自己の利益のために行う通報。一定の抑止は必要だが、罰則には通報者の萎縮を懸念する意見もあり、実態も明らかでないので、今回は禁止規定も罰則も設けなかった。どのくらいあるかは把握していない。「まずは、事例を幅広く集め、実態を調査する必要がある」（4月15日、大臣）。</dd></div>
+<div class="who"><dt>質問</dt><dd>阿部弘樹、加藤鮎子、西岡義高、中野英幸、山田勝彦、梅村聡、松沢成文、田村まみ、進藤金日子、高橋次郎の各議員</dd></div>
+</dl>
+</section>
+
+<section class="issue" id="k-tsuchi">
+<h3>調査の中身と、通報した人への通知</h3>
+<p class="issue-lead">関連する質疑は、次の4つです。</p>
+<dl class="qa">
+<div><dt>伊東信久議員<span class="when">4月17日</span></dt><dd>調査が形だけで終わる例や、行政機関が受理した後の説明が足りない例を挙げ、窓口の信頼性をどう確保するかを質問。<span class="ans">答弁：指針が調査の独立性や体制の定期的な点検を求めており、周知と支援に努める。</span></dd></div>
+<div><dt>石川香織議員<span class="when">4月17日</span>大椿ゆうこ議員<span class="when">5月14日</span></dt><dd>調査の独立性など、従事者の指定以外の義務の違反にも、罰則を設けることを質問。<span class="ans">答弁：指針は通報者への是正措置などの通知や内部規程の策定を求めているが、これらを命令や罰則の対象にするのは、企業活動への過剰な介入になるおそれがあり、困難。</span></dd></div>
+<div><dt>梅村聡議員<span class="when">4月24日</span></dt><dd>通報して後悔した理由の1位が「調査や是正が行われなかった」（57.2%）であるという消費者庁の調査を挙げ、その中に公益通報にあたらない通報がどのくらい含まれるかを質問。<span class="ans">答弁：濫用的通報が相当程度あるとの声はあるが、割合は把握しておらず、まず実態を調査する。</span></dd></div>
+<div><dt>高橋次郎議員<span class="when">5月16日、6月2日</span></dt><dd>行政機関が判断の結果を通報者に通知するかを質問。<span class="ans">答弁：行政機関向けのガイドラインが、是正措置などを行った場合に、支障のない範囲で通報者に速やかに通知するよう求めている。</span>実効性を測る指標についても質問。<span class="ans">答弁：通報のうち調査や是正に着手した割合などの推移を、次の見直しの中で分析することを検討する。</span></dd></div>
+</dl>
+</section>
+
+</div>
+
+## 附帯決議 {#futai .bar-title}
+
+<div class="body" markdown>
+
+**衆議院と参議院の委員会が、それぞれ9項目の附帯決議をしました。どちらも第6項で、消費者庁に、濫用的通報の実態の調査と、必要な措置の検討を求めています。**
+{.answer}
+
+- [衆議院の附帯決議](https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Futai/shohisha0635D5DA2EF12EA449258C7600202E18.htm)（2025年4月24日）：5会派の共同提案。賛成多数で決定
+- [参議院の附帯決議（PDF）](https://www.sangiin.go.jp/japanese/gianjoho/ketsugi/217/f421_060201.pdf)（2025年6月2日）：6会派の共同提案。全会一致で決定
+- [検討会の報告書（PDF）](https://www.cao.go.jp/consumer/iinkai/2025/452/doc/20250212_shiryou1-2.pdf)（2024年12月）も、同じことを求めています
+
+</div>
+
+## 主な論点と、政府の答弁 {#ronten .bar-title}
+
+<div class="body">
+
+<p class="answer"><strong>主な9つの論点について、政府の答弁と、質問した議員をまとめます。</strong></p>
+
+<ol class="issue-index">
+<li><a href="#r1">配置転換と嫌がらせ</a></li>
+<li><a href="#r2">通報者を探す行為</a></li>
+<li><a href="#r3">体制整備の義務を負う事業者の範囲</a></li>
+<li><a href="#r4">資料の持ち出しの免責</a></li>
+<li><a href="#r5">国と地方公共団体への行政措置、兵庫県の問題</a></li>
+<li><a href="#r6">通報の対象となる法律の範囲</a></li>
+<li><a href="#r7">保護される人の範囲</a></li>
+<li><a href="#r8">報奨金と付加金</a></li>
+<li><a href="#r9">検討会の構成と、見直しの時期</a></li>
+</ol>
+
+<section class="issue" id="r1">
+<h3><span class="no">1</span>配置転換と嫌がらせ</h3>
+<dl class="qa">
+<div><dt>争点</dt><dd>罰則と、立証責任の転換の対象に加えるか</dd></div>
+<div><dt>答弁</dt><dd>罰則の対象にするのは困難。配置転換は事業者の広い裁量で頻繁に行われ、不利益かどうかは個人の事情によるところが大きい、という理由です。立証責任の転換も、ほかの労働法制との均衡から、現状では困難。一方、配置転換や嫌がらせも、通報を理由とするものは現行法で禁止されており、そのことを法定指針に明示して周知する。今後は、裁判例の蓄積などを見て検討する。</dd></div>
+<div><dt>経過</dt><dd>立憲民主党は、不当な配置転換を対象に加える修正案を出し、翌日に撤回しました。</dd></div>
+<div class="who"><dt>質問</dt><dd>尾辻かな子、阿部弘樹、石川香織、西岡義高、本村伸子、山田勝彦、梅村聡、丹野みどり、大椿ゆうこ、松沢成文、田村まみ、石川大我、大門実紀史の各議員</dd></div>
+</dl>
+</section>
+
+<section class="issue" id="r2">
+<h3><span class="no">2</span>通報者を探す行為</h3>
+<dl class="qa">
+<div><dt>争点</dt><dd>「正当な理由」の範囲と、罰則</dd></div>
+<div><dt>答弁</dt><dd>通報者を探す行為は原則として許されず、「正当な理由」は例外的で限定的な場合にとどめる。例は、匿名の通報で、通報者がどの場面で不正を知ったかを特定しなければ調査や是正ができないときに、通報対応の担当者が尋ねること。解釈は、逐条解説やQ&amp;Aで示す。探す行為そのものへの罰則は、正当な調査を妨げるおそれがあるなどとして、設けない。探したうえで解雇や懲戒をした者は、罰則の対象になる。</dd></div>
+<div class="who"><dt>質問</dt><dd>尾辻かな子、阿部弘樹、石川香織、西岡義高、中野英幸、松田功、山田勝彦、青山大人、丹野みどり、大椿ゆうこ、松沢成文、高橋次郎の各議員</dd></div>
+</dl>
+</section>
+
+<section class="issue" id="r3">
+<h3><span class="no">3</span>体制整備の義務を負う事業者の範囲</h3>
+<dl class="qa">
+<div><dt>争点</dt><dd>300人以下に広げるか</dd></div>
+<div><dt>答弁</dt><dd>300人を超える事業者でも体制整備が徹底されていないので、まずその徹底を図る。300人以下の事業者には、周知と導入の支援を続ける。対象を広げることは、今後の検討の余地を否定しない。通報を理由とする不利益な取扱いの禁止は、事業者の規模にかかわらず適用される。</dd></div>
+<div class="who"><dt>質問</dt><dd>尾辻かな子、阿部弘樹、石川香織、伊東信久、西岡義高、たがや亮、角田秀穂、中野英幸、丹野みどり、大椿ゆうこ、松沢成文、田村まみ、上野通子、高橋次郎の各議員</dd></div>
+</dl>
+</section>
+
+<section class="issue" id="r4">
+<h3><span class="no">4</span>資料の持ち出しの免責</h3>
+<dl class="qa">
+<div><dt>答弁</dt><dd>一定の要件で免責する規定を設けるのは、現状では困難。持ち出しは事業者の情報管理に悪影響を及ぼす場合があり、裁判所は事案ごとに事情を総合して判断している、という理由です。</dd></div>
+<div class="who"><dt>質問</dt><dd>尾辻かな子、阿部弘樹、石川香織、西岡義高、梅村聡、丹野みどり、大椿ゆうこ、大門実紀史の各議員</dd></div>
+</dl>
+</section>
+
+<section class="issue" id="r5">
+<h3><span class="no">5</span>国と地方公共団体への行政措置、兵庫県の問題</h3>
+<dl class="qa">
+<div><dt>答弁</dt><dd>国と地方公共団体は、自ら法令を守ることが期待され、国民や住民に直接責任を負うので、消費者庁の指導や勧告などの行政措置は適用しない。この規定は維持する。地方公共団体には、地方自治法にもとづく技術的助言の範囲で対応する。兵庫県の個別の事案は、事実を認定する立場にないとして、コメントを控える。通報を理由に解雇や懲戒をした者への刑事罰は、国や地方公共団体でその決定をした者も対象になる。</dd></div>
+<div class="who"><dt>質問</dt><dd>尾辻かな子、阿部弘樹、井坂信彦、川内博史、たがや亮、本村伸子、大椿ゆうこ、松沢成文、田村まみ、大門実紀史の各議員</dd></div>
+</dl>
+</section>
+
+<section class="issue" id="r6">
+<h3><span class="no">6</span>通報の対象となる法律の範囲</h3>
+<dl class="qa">
+<div><dt>答弁</dt><dd>対象は、国民の生命、身体、財産などの保護を直接の目的とする法律（約500本）。原則としてすべての法令違反を対象にする方式は、通報が保護されるかどうかが不明確になるので困難。公文書管理法などを加えることも困難。</dd></div>
+<div class="who"><dt>質問</dt><dd>尾辻かな子、井坂信彦、伊東信久、たがや亮、梅村聡、大椿ゆうこ、松沢成文、田村まみの各議員</dd></div>
+</dl>
+</section>
+
+<section class="issue" id="r7">
+<h3><span class="no">7</span>保護される人の範囲</h3>
+<dl class="qa">
+<div><dt>答弁</dt><dd>今回、フリーランスを加えた。取引先の事業者は、個人ではないので対象にしない（取引先で働く人は保護される）。同僚、家族、支援者、ボランティアなどは、不利益な取扱いの実態が明らかでないので、状況を注視する。</dd></div>
+<div class="who"><dt>質問</dt><dd>尾辻かな子、阿部弘樹、石川香織、西岡義高、丹野みどり、大椿ゆうこ、松沢成文、田村まみ、上野通子、古庄玄知の各議員</dd></div>
+</dl>
+</section>
+
+<section class="issue" id="r8">
+<h3><span class="no">8</span>報奨金と付加金</h3>
+<dl class="qa">
+<div><dt>答弁</dt><dd>報奨金は、財源の確保と、国民の理解が得られるかに課題がある。付加金は、要否を慎重に検討する。まずは、制度の重要性を事業者と国民に訴えることに力を入れる。</dd></div>
+<div class="who"><dt>質問</dt><dd>尾辻かな子、石川香織、松沢成文の各議員</dd></div>
+</dl>
+</section>
+
+<section class="issue" id="r9">
+<h3><span class="no">9</span>検討会の構成と、見直しの時期</h3>
+<dl class="qa">
+<div><dt>答弁</dt><dd>検討会には、労働団体の代表や通報者を支援する弁護士が委員として参加し、日本弁護士連合会の委員からも聞き取りをした。通報の当事者を委員にするかは別として、当事者の話を聞くことは大事。見直しの時期は、裁判例の蓄積を見るために、施行後5年程度が必要。</dd></div>
+<div><dt>経過</dt><dd>見直しの目途は、衆議院の委員会で、5年から3年に修正されました。</dd></div>
+<div class="who"><dt>質問</dt><dd>尾辻かな子、山田勝彦、青山大人、たがや亮、本村伸子、大椿ゆうこ、石川大我、松沢成文、田村まみ、高橋次郎の各議員</dd></div>
+</dl>
+</section>
+
+</div>
+
+<div class="body note" markdown>
+
+会議録の発言を要約したもので、参考人質疑は含みません。「質問」に挙げたのは、その論点を取り上げた議員です。賛否の立場は、議員によって異なります。正確な文言は、[会議ごとの一覧](#kaigi)から会議録で確認できます。
+
+</div>
+
+## 経過 {#keika .bar-title}
+
+<div class="body schedule" markdown>
+
+日付を選ぶと、その会議の質問者と質問項目に移ります。
+
+<ol class="timeline">
+<li><span class="t-date">2024年5月〜12月</span><span class="t-text">消費者庁の検討会（全9回）</span></li>
+<li><span class="t-date">2024年12月27日</span><span class="t-text"><a href="https://www.cao.go.jp/consumer/iinkai/2025/452/doc/20250212_shiryou1-2.pdf">検討会の報告書</a></span></li>
+<li><span class="t-date">2025年3月4日</span><span class="t-text">政府が改正法案を国会に提出</span></li>
+<li><span class="t-date"><a href="#d0415">4月15日</a></span><span class="t-text">衆議院 本会議：趣旨説明と質疑。消費者問題に関する特別委員会へ付託</span></li>
+<li><span class="t-date"><a href="#d0417">4月17日</a></span><span class="t-text">衆議院 委員会：質疑</span></li>
+<li><span class="t-date"><a href="#d0422">4月22日</a></span><span class="t-text">衆議院 委員会：参考人質疑</span></li>
+<li><span class="t-date"><a href="#d0423">4月23日</a></span><span class="t-text">衆議院 委員会：修正案の趣旨説明、質疑</span></li>
+<li><span class="t-date"><a href="#d0424">4月24日</a></span><span class="t-text">衆議院 委員会：質疑、採決、附帯決議。同じ日の本会議で、修正して可決</span></li>
+<li><span class="t-date"><a href="#d0514">5月14日</a></span><span class="t-text">参議院 本会議：趣旨説明と質疑</span></li>
+<li><span class="t-date"><a href="#d0516">5月16日</a></span><span class="t-text">参議院 委員会：質疑</span></li>
+<li><span class="t-date"><a href="#d0523">5月23日</a></span><span class="t-text">参議院 委員会：参考人質疑</span></li>
+<li><span class="t-date"><a href="#d0602">6月2日</a></span><span class="t-text">参議院 委員会：質疑、採決、附帯決議</span></li>
+<li class="key"><span class="t-date">6月4日</span><span class="t-text">参議院本会議で可決、成立</span></li>
+<li><span class="t-date">6月11日</span><span class="t-text">公布（法律第62号）</span></li>
+<li class="key"><span class="t-date">2026年12月1日</span><span class="t-text">施行</span></li>
+<li class="key"><span class="t-date">2029年ごろ</span><span class="t-text">次の見直しの目途（施行後3年）</span></li>
+</ol>
+
+出典：[衆議院の審議経過](https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DDE826.htm)、[参議院の議案情報](https://www.sangiin.go.jp/japanese/joho1/kousei/gian/217/meisai/m217080217032.htm)、検討会の日程は報告書の巻末
+
+</div>
+
+## 会議ごとの質問者と質問項目 {#kaigi .bar-title}
 
 <div class="body" markdown>
 
 **本会議2回と委員会5回の質疑について、質問した議員と質問項目を、会議ごとに発言順で示します。参考人質疑2回は、参考人と質問した議員の名前だけを載せています。**
 {.answer}
 
-### 会議の一覧 {#kaigi}
+</div>
 
-- [4月15日　衆議院 本会議](#d0415)（趣旨説明と質疑）
-- [4月17日　衆議院 委員会](#d0417)（質疑）
-- [4月22日　衆議院 委員会](#d0422)（参考人質疑）
-- [4月23日　衆議院 委員会](#d0423)（修正案の趣旨説明、質疑）
-- [4月24日　衆議院 委員会](#d0424)（質疑、採決、附帯決議）
-- [5月14日　参議院 本会議](#d0514)（趣旨説明と質疑）
-- [5月16日　参議院 委員会](#d0516)（質疑）
-- [5月23日　参議院 委員会](#d0523)（参考人質疑）
-- [6月2日　参議院 委員会](#d0602)（質疑、採決、附帯決議）
+<div class="body note" markdown>
 
-委員会は、両院とも「消費者問題に関する特別委員会」です。質問項目は、会議録の議員の発言を要約したもので、すべてを網羅してはいません。答弁は、ここには載せていません。論点ごとの答弁の要約は、[トップページ](../index.md#ronten)にあります。政党名は、議員が所属する政党です。
+委員会は、両院とも「消費者問題に関する特別委員会」です。質問項目は、会議録の議員の発言を要約したもので、すべてを網羅してはいません。答弁は、[主な論点と、政府の答弁](#ronten)にまとめています。政党名は、議員が所属する政党です。
+
+</div>
+
+<div class="body meetings" markdown>
 
 ### 4月15日　衆議院 本会議 {#d0415}
 
@@ -130,6 +318,6 @@ hide:
 
 </div>
 
-<p class="case-nav"><a href="../#t6">← トップページ</a><span></span></p>
+<p class="case-nav"><a href="../#t6">← トップページ</a><a href="#kanren">このページの先頭へ ↑</a></p>
 
 </div>

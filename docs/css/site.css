@@ -1,4 +1,4 @@
-/* 通報、その後の問題 — サイト固有の見た目。
+/* 知らされない通報対応 — サイト固有の見た目。
    方針：紺1色＋無彩色（共通トークンのまま）。見出しは明朝、本文はゴシック。
    冒頭は紺の帯に白い文字。区切りは細い線と面の濃淡で表し、囲み罫は最小限にする。 */
 
@@ -425,3 +425,67 @@
 /* 補足のある項目は、上下の余白を広めにとる */
 .md-typeset .body > ul > li:has(.aside) { padding-top: 1.15rem; padding-bottom: 1.15rem; }
 .md-typeset .body > ul > li:has(.aside)::before { top: 1.95rem; }
+
+/* ---------- 資料ページ（国会での審議）：論点ごとのまとめ ---------- */
+/* 論点の索引：番号つきで2列。押すと、その論点へ移る */
+.md-typeset ol.issue-index { display: grid; grid-template-columns: 1fr 1fr; gap: .35rem 1.8rem; margin: 0 0 1.6rem; padding: 1rem 1.2rem 1rem 2.6rem; border-radius: 8px; background: var(--surface-gray); font-size: 14px; line-height: 1.7; }
+.md-typeset ol.issue-index li { margin: 0; }
+/* 論点1つ分：上に紺の線、見出し、その下に「争点／答弁／質問」 */
+.md-typeset .issue { margin: 0 0 1.4rem; padding: 1.1rem 1.4rem 0.5rem; border: 1px solid var(--line); border-top: 3px solid var(--md-link-color); border-radius: 0 0 8px 8px; background: var(--surface); scroll-margin-top: 5rem; }
+.md-typeset .issue:last-child { margin-bottom: 0; }
+.md-typeset .issue h3 { display: flex; align-items: baseline; gap: .7rem; margin: 0 0 .5rem !important; font-family: var(--serif); font-size: 1.05rem; font-weight: 600; line-height: 1.6; color: var(--md-typeset-color) !important; }
+.md-typeset .issue h3 .no { flex: none; font-size: 1.5rem; line-height: 1; color: var(--md-link-color); }
+.md-typeset .issue .issue-lead { margin: 0 0 .4rem; font-size: 15px; line-height: 1.85; }
+.md-typeset dl.qa { margin: 0; }
+.md-typeset dl.qa > div { display: grid; grid-template-columns: 4.2em 1fr; column-gap: 1rem; padding: .7rem 0; border-top: 1px solid var(--line); }
+.md-typeset dl.qa dt { margin: 0; padding-top: .25em; font-size: 12px; font-weight: 700; letter-spacing: .12em; line-height: 1.7; color: var(--muted); }
+.md-typeset dl.qa dd { margin: 0; font-size: 15px; line-height: 1.85; }
+/* 質問した議員：答弁より控えめに */
+.md-typeset dl.qa .who dd { font-size: 13px; line-height: 1.8; color: var(--muted); }
+/* 議員ごとの質疑（主題に関わる質疑）：名前の列を広く */
+.md-typeset #k-tsuchi dl.qa > div { grid-template-columns: 7.5em 1fr; }
+.md-typeset #k-tsuchi dl.qa dt { font-size: 14px; letter-spacing: 0; color: var(--md-typeset-color); }
+.md-typeset dl.qa dt .when { display: block; margin-bottom: .3rem; font-size: 12px; font-weight: 400; color: var(--muted); }
+.md-typeset dl.qa dd .ans { display: block; margin-top: .35rem; padding-left: .8rem; border-left: 2px solid var(--line-strong); font-size: 14px; line-height: 1.8; }
+/* 会議ごとの一覧：会議の見出しを区切りにする */
+.md-typeset .meetings h3 { margin: 2.6rem 0 .8rem !important; padding-bottom: .4rem; border-bottom: 2px solid var(--md-link-color); font-family: var(--serif); font-size: 1.05rem; font-weight: 600; color: var(--md-typeset-color) !important; }
+.md-typeset .meetings > h3:first-child { margin-top: 1.6rem !important; }
+.md-typeset .meetings > ul { border-top: 0; font-size: 15px; line-height: 1.85; }
+.md-typeset .meetings > ul + p { font-size: 13px; color: var(--muted); }
+.md-typeset .schedule .t-date a { color: var(--md-link-color); text-decoration: underline; text-underline-offset: 3px; }
+@media only screen and (max-width: 767px) {
+  .md-typeset ol.issue-index { grid-template-columns: 1fr; }
+  .md-typeset .issue { padding: 1rem 1rem .4rem; }
+  .md-typeset dl.qa > div, .md-typeset #k-tsuchi dl.qa > div { display: block; }
+  .md-typeset dl.qa dt { padding: 0 0 .2rem; }
+  .md-typeset dl.qa dt .when { display: inline; margin: 0 .8em 0 .5em; }
+}
+@media print {
+  .md-typeset .issue { break-inside: avoid; }
+  .md-typeset ol.issue-index { display: none; }
+}
+
+/* ---------- 太字と本文の差（ジャンプ率）----------
+   見出し → 太字の1文 → 本文、の3段階。太字だけ拾い読みできるように、
+   太字を一段上げ、本文を一段引く（本文は15pxより小さくしない）。 */
+[data-md-color-scheme="default"] { --body-soft: #333d47; }
+[data-md-color-scheme="slate"] { --body-soft: #c3c9d0; }
+.md-typeset .body { font-size: 15px; line-height: 1.9; color: var(--body-soft); }
+.md-typeset .body:not(.note):not(.schedule):not(.takeaway):not(.ask) > p:not(.answer) { font-size: 15px !important; color: var(--body-soft); }
+.md-typeset .body li { color: var(--body-soft); }
+.md-typeset .body strong { color: var(--md-typeset-color); }
+/* 節の冒頭の1文 */
+.md-typeset .body p.answer { margin-bottom: 1.3rem; font-size: 19px !important; line-height: 1.7 !important; color: var(--md-typeset-color); }
+/* 項目の太字：下の本文との間は詰め、項目どうしの間は広げる */
+.md-typeset .gaps > ol > li > strong:first-child,
+.md-typeset .objections > ul > li > strong:first-child { margin-bottom: 0.3rem; font-size: 18px; line-height: 1.65; }
+.md-typeset .gaps > ol > li { padding-top: 1.4rem; padding-bottom: 1.4rem; }
+.md-typeset .gaps > ol > li::before { top: 1rem; }
+.md-typeset .objections > ul > li { margin-bottom: 1.1rem; padding: 1.2rem 1.3rem; }
+/* 定めてほしいこと・事例のまとめは、このサイトの中心なので引かない */
+.md-typeset .body.ask, .md-typeset .body.ask li { font-size: 16px; color: var(--md-typeset-color); }
+.md-typeset .body.takeaway, .md-typeset .body.takeaway p { color: var(--md-typeset-color); }
+.md-typeset .body.note p { color: var(--body-soft); }
+@media print { [data-md-color-scheme] { --body-soft: #222; } }
+/* 補足は、本文を15pxにしても14pxより小さくしない */
+.md-typeset .body li .aside, .md-typeset .body li .but { font-size: 14px; }

@@ -3,12 +3,12 @@ site_description: 通報窓口の対応についての問題提起と事例。
 site_url: https://minnanosaiban.github.io/madoguchi/
 site_dir: site
 nav:
-  - Home: index.md
-  - 資料：通報事例:
+  - 要望: index.md
+  - 通報事例:
       - 獨協医大: dokkyo/index.md
       - ENEOS: eneos/index.md
       - つくば市: tsukuba/index.md
-  - 資料：国会審議: kokkai/index.md
+  - 国会審議: kokkai/index.md
 extra_css:
   - css/shared/tokens.css
   - css/shared/base.css

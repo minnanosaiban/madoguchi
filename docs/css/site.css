@@ -25,6 +25,8 @@
 /* ---------- 冒頭の帯 ---------- */
 .md-typeset .hero-band { width: 100%; padding: 4.4rem 0 4rem; color: var(--hero-fg) !important; }
 .hero-band::before { background: var(--hero-bg); }
+/* トップ：帯の上下の余白を、文字の見た目で揃える（上は題名の大きい行の高さぶん広く見えるので、下を広げる） */
+@media screen and (min-width: 768px) { .md-typeset .hero-band.top-hero { padding-bottom: 4.6rem; } }
 .md-typeset .hero-band h1 {
   margin: 0;
   font-family: var(--serif);
@@ -78,6 +80,27 @@
   line-height: 2;
   color: var(--hero-muted) !important;
 }
+/* トップ：帯の右下のPDFボタン。押すと出るメニューは、ヘッダーのPDFボタンと同じ（js/pdf.js が作る）。
+   紺の帯の上では塗らず、枠線と文字だけにする（求めの一文より目立たせない）。 */
+.md-typeset .hero-pdf { display: flex; justify-content: flex-end; margin: 1.8rem 0 0; }
+.md-typeset .hero-pdf .pdf-menu { margin: 0; }
+.md-typeset .hero-pdf .pdf-menu__button { border-color: var(--hero-muted); color: var(--hero-fg); }
+.md-typeset .hero-pdf .pdf-menu__button:hover,
+.md-typeset .hero-pdf .pdf-menu__button[aria-expanded="true"] { background: var(--hero-panel); border-color: var(--hero-fg); color: var(--hero-fg); }
+/* 開いている間は帯を前面に出す（下の見出しや本文がメニューに重ならないように。ヘッダーより下） */
+.md-typeset .hero-band:has(.pdf-menu__button[aria-expanded="true"]) { z-index: 3; }
+/* 帯の文字の指定（白字・箇条書きの余白）が、メニューの中に及ばないようにする */
+.md-typeset .hero-pdf .pdf-menu__panel { text-align: left; line-height: 1.6; }
+.md-typeset .hero-pdf .pdf-menu__list { list-style: none; margin: 0; padding: 0; }
+.md-typeset .hero-pdf .pdf-menu__list li { margin: 0; }
+.md-typeset .hero-pdf a.pdf-menu__item { color: inherit; }
+.md-typeset .hero-pdf .pdf-menu--up .pdf-menu__panel { top: auto; bottom: calc(100% + 0.5rem); }
+/* 狭い画面：ボタンの右端にそろえて、帯の幅いっぱいまで広げる */
+@media screen and (max-width: 30em) {
+  .md-typeset .hero-pdf .pdf-menu { position: relative; }
+  .md-typeset .hero-pdf .pdf-menu__panel { left: auto; right: 0; width: calc(100vw - 1.6rem); max-width: 22rem; }
+}
+@media print { .md-typeset .hero-pdf { display: none; } }
 
 /* 事例：通報／返ってきたもの／いま */
 .md-typeset .summary { margin: 2.2rem 0 0; border-top: 1px solid var(--hero-line); }
@@ -677,7 +700,7 @@
 [data-md-color-scheme="slate"] .pdf-menu__button:hover, [data-md-color-scheme="slate"] .pdf-menu__button[aria-expanded="true"] { color: #0f1a2b; }
 .pdf-menu__panel {
   position: absolute; top: calc(100% + 0.5rem); right: 0; z-index: 10;
-  width: 19rem; max-width: calc(100vw - 1.6rem);
+  width: 22rem; max-width: calc(100vw - 1.6rem);
   padding: 0.8rem 0.9rem 0.5rem;
   background: var(--md-default-bg-color, #fff); color: var(--md-default-fg-color, #222);
   border: 1px solid var(--line); border-radius: 8px;
@@ -691,11 +714,36 @@
 a.pdf-menu__item:hover { color: var(--md-link-color); }
 .pdf-menu__item.is-waiting { color: var(--muted); cursor: default; }
 .pdf-menu__name { min-width: 0; }
-.pdf-menu__tag { display: inline-block; margin-left: 0.6em; padding: 0 0.5em; border: 1px solid currentColor; border-radius: 3px; font-size: 11px; font-weight: 700; line-height: 1.6; white-space: nowrap; }
+.pdf-menu__kind { display: inline-block; margin-right: 0.6em; padding: 0 0.4em; border: 1px solid var(--line-strong); border-radius: 3px; color: var(--muted); font-size: 11px; line-height: 1.6; white-space: nowrap; }
 .pdf-menu__note { flex: none; font-size: 11.5px; color: var(--muted); white-space: nowrap; }
 @media print { .pdf-menu { display: none !important; } }
 /* 狭い画面では、メニューを画面の幅いっぱいに出す（ボタンの位置から左にはみ出さないように） */
 @media screen and (max-width: 30em) {
   .pdf-menu { position: static; }
   .pdf-menu__panel { left: 0.8rem; right: 0.8rem; top: calc(100% + 0.3rem); width: auto; max-width: none; }
+}
+
+/* ---------- タブ：「資料」の札を、資料のタブそれぞれの前に出す ----------
+   タブ名に「資料：」を書くと、どのタブも同じ書き出しになって見分けにくい。
+   タブ名は「通報事例」「国会審議」だけにして、その前に小さな枠つきの「資料」を置く。
+   1つめのタブは「要望」（トップページ）。mkdocs.yml の nav で、2つめ以降がすべて資料であることが前提（順番を変えたら、ここも直す）。 */
+.md-tabs__item:nth-child(n+2) { position: relative; margin-left: 2.4rem; }
+.md-tabs__item:nth-child(n+2)::before {
+  content: "資料";
+  position: absolute;
+  right: 100%;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 0 0.4em;
+  border: 1px solid var(--line-strong);
+  border-radius: 3px;
+  font-size: 0.55rem;
+  line-height: 1.7;
+  white-space: nowrap;
+  color: var(--muted);
+  pointer-events: none;
+}
+/* スマホ：1行に収まるように、間を詰める */
+@media screen and (max-width: 30em) {
+  .md-tabs__item:nth-child(n+2) { margin-left: 2.1rem; }
 }

@@ -79,12 +79,11 @@ def main():
             with open(src, encoding="utf-8") as f:
                 html = f.read()
             page_url = SITE_URL + path
-            # 柱（2ページ目から、上に小さく）：左にサイト名とページ名、右にウェブ版のURL
+            # 柱（2ページ目から、上に小さく）：左にサイト名とページ名
             running = (
-                '@page { @top-left { content: %s; font-family: "Noto Sans JP", sans-serif; font-size: 8pt; color: #666; }'
-                ' @top-right { content: %s; font-family: "Noto Sans JP", sans-serif; font-size: 8pt; color: #666; } }\n'
-                "@page :first { @top-left { content: none; } @top-right { content: none; } }\n"
-            ) % (css_string(SITE_NAME + "｜" + label), css_string(page_url))
+                '@page { @top-left { content: %s; font-family: "Noto Sans JP", sans-serif; font-size: 8pt; color: #666; } }\n'
+                "@page :first { @top-left { content: none; } }\n"
+            ) % css_string(SITE_NAME + "｜" + label)
             colophon = (
                 '<p class="pdf-colophon"><b>ウェブ版</b>（出典・資料へのリンクはこちらから開けます）　%s<br>'
                 "%s｜%s　PDF作成：%s</p>"

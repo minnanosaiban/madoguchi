@@ -20,6 +20,8 @@ hide:
 <div><dt>返ってきたもの</dt><dd>病院からも行政からも、調査結果の通知はなし（通報者の説明）。その後、職務から外すと通告</dd></div>
 </dl>
 
+<div class="hero-pdf"></div>
+
 </div>
 
 <p class="top-toc-ask"><a href="#q10">先に、この事例から言えることを読む <i class="bi bi-arrow-right" aria-hidden="true"></i></a></p>

@@ -28,6 +28,7 @@ theme:
   variant: classic
   language: ja
   custom_dir: overrides
+  favicon: images/favicon.svg
   icon:
     top: bootstrap/arrow-up
     previous: bootstrap/arrow-left

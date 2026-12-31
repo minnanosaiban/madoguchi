@@ -1,0 +1,134 @@
+# サイトのページを、印刷用のPDF（A4）にする。
+#
+# 使い方（先に build.bat でサイトを作っておく）:
+#   python scripts/make_pdf.py            … 下の PAGES を全部
+#   python scripts/make_pdf.py top eneos  … 名前で選ぶ
+#
+# 出力先は docs/pdf/。ファイル名は docs/js/pdf.js の一覧と同じ。
+# 見た目は scripts/pdf.css（PDFを作るときだけ差し込む。サイトの表示は変わらない）。
+# Chrome を画面なしで動かして印刷するので、Chrome か Edge が必要。追加のパッケージは不要。
+import datetime
+import functools
+import http.server
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import threading
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE = os.path.join(ROOT, "site")
+OUT = os.path.join(ROOT, "docs", "pdf")
+SITE_NAME = "知らされない通報対応"
+SITE_URL = "https://minnanosaiban.github.io/madoguchi/"
+
+# 名前, サイト内のパス, PDFのファイル名, 柱に出すページ名
+PAGES = [
+    ("top", "", "madoguchi_top.pdf", "要望"),
+    ("eneos", "eneos/", "madoguchi_eneos.pdf", "通報事例　ENEOS"),
+]
+
+BROWSERS = [
+    r"C:\Program Files\Google\Chrome\Application\chrome.exe",
+    r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe",
+    r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
+    r"C:\Program Files\Microsoft\Edge\Application\msedge.exe",
+]
+
+
+class Quiet(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *args):
+        pass
+
+
+def css_string(s):
+    return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
+
+
+def main():
+    want = sys.argv[1:]
+    pages = [p for p in PAGES if not want or p[0] in want]
+    if not pages:
+        sys.exit("該当するページがありません: " + " ".join(want))
+    browser = next((b for b in BROWSERS if os.path.exists(b)), None)
+    if not browser:
+        sys.exit("Chrome も Edge も見つかりません。")
+    if not os.path.exists(os.path.join(SITE, "index.html")):
+        sys.exit("site/ がありません。先に build.bat を実行してください。")
+
+    with open(os.path.join(ROOT, "scripts", "pdf.css"), encoding="utf-8") as f:
+        css = f.read()
+    today = datetime.date.today()
+    made = "%d年%d月%d日" % (today.year, today.month, today.day)
+
+    # site/ をこのPCの中だけで配信する（空いているポートを自動で使う）
+    handler = functools.partial(Quiet, directory=SITE)
+    server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    origin = "http://127.0.0.1:%d/" % server.server_address[1]
+
+    os.makedirs(OUT, exist_ok=True)
+    profile = tempfile.mkdtemp()
+    tmp_dir = os.path.join(SITE, "_pdf")
+    os.makedirs(tmp_dir, exist_ok=True)
+    try:
+        for name, path, pdf_name, label in pages:
+            src = os.path.join(SITE, path.replace("/", os.sep), "index.html")
+            with open(src, encoding="utf-8") as f:
+                html = f.read()
+            page_url = SITE_URL + path
+            # 柱（2ページ目から、上に小さく）：左にサイト名とページ名、右にウェブ版のURL
+            running = (
+                '@page { @top-left { content: %s; font-family: "Noto Sans JP", sans-serif; font-size: 8pt; color: #666; }'
+                ' @top-right { content: %s; font-family: "Noto Sans JP", sans-serif; font-size: 8pt; color: #666; } }\n'
+                "@page :first { @top-left { content: none; } @top-right { content: none; } }\n"
+            ) % (css_string(SITE_NAME + "｜" + label), css_string(page_url))
+            colophon = (
+                '<p class="pdf-colophon"><b>ウェブ版</b>（出典・資料へのリンクはこちらから開けます）　%s<br>'
+                "%s｜%s　PDF作成：%s</p>"
+            ) % (page_url, SITE_NAME, label, made)
+            # 相対パス（CSS・画像）が元のページと同じ場所を指すようにする
+            html = html.replace("<head>", '<head><base href="%s">' % (origin + path), 1)
+            html = html.replace("</head>", "<style>\n" + running + css + "\n</style></head>", 1)
+            # 本文の最後（.center-container を閉じる直前）に案内を入れる
+            idx = html.rfind("</article>")
+            if idx == -1:
+                sys.exit("本文の終わりが見つかりません: " + src)
+            html = html[:idx] + colophon + html[idx:]
+            # PDFの題名（ファイルを開いたときのタブ名など）
+            title = SITE_NAME if not path else SITE_NAME + "｜" + label.replace("　", " ")
+            html = re.sub(r"<title>.*?</title>", "<title>%s</title>" % title, html, count=1, flags=re.S)
+            tmp_html = os.path.join(tmp_dir, name + ".html")
+            with open(tmp_html, "w", encoding="utf-8") as f:
+                f.write(html)
+
+            out = os.path.join(OUT, pdf_name)
+            subprocess.run(
+                [
+                    browser,
+                    "--headless=new",
+                    "--disable-gpu",
+                    "--no-pdf-header-footer",
+                    "--virtual-time-budget=10000",  # ウェブフォントの読み込みを待つ
+                    "--user-data-dir=" + profile,
+                    "--print-to-pdf=" + out,
+                    origin + "_pdf/" + name + ".html",
+                ],
+                check=True,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+            )
+            print("%s  (%d KB)" % (out, os.path.getsize(out) // 1024))
+    finally:
+        server.shutdown()
+        for f in os.listdir(tmp_dir):
+            os.remove(os.path.join(tmp_dir, f))
+        os.rmdir(tmp_dir)
+        # Chrome が終了直後までファイルを握っていることがあるので、片づけの失敗は無視する
+        shutil.rmtree(profile, ignore_errors=True)
+
+
+if __name__ == "__main__":
+    main()

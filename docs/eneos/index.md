@@ -20,6 +20,8 @@ hide:
 <div><dt>返ってきたもの</dt><dd>「解決済み」と通知。意味を尋ねると、国が挙げた濫用的通報の例とほぼ同じ言葉で通報者を注意</dd></div>
 </dl>
 
+<div class="hero-pdf"></div>
+
 </div>
 
 <p class="top-toc-ask"><a href="#q10">先に、この事例から言えることを読む <i class="bi bi-arrow-right" aria-hidden="true"></i></a></p>

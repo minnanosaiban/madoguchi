@@ -1,18 +1,17 @@
-// PDFボタン：ヘッダーの右と、トップページの帯の右下（<div class="hero-pdf">）に置き、押すと「どのPDFを開くか」を選ぶメニューが出る。
+// PDFボタン：ヘッダーの右と、各ページの青帯の右下（<div class="hero-pdf">）に置き、押すと「どのPDFを開くか」を選ぶメニューが出る。
 //
 // PDFができたら：
 //   1) PDFファイルを docs/pdf/ に置く（ファイル名は下の一覧の file と同じにする）
 //   2) 下の一覧で、そのPDFの ready を true にする
 // ready が false の間は、メニューに「準備中」と出て、押せない。
-// page は、そのPDFに対応するページの場所（サイトの先頭からの相対パス）。いま見ているページのPDFは、一覧の先頭に出す。
 (function () {
   var PDFS = [
     { title: "すべてのページ", note: "1つにまとめたPDF", file: "madoguchi_all.pdf", ready: false, all: true },
-    { title: "要望", file: "madoguchi_top.pdf", page: "", ready: false },
-    { title: "獨協医科大学埼玉医療センター", doc: true, file: "madoguchi_dokkyo.pdf", page: "dokkyo/", ready: false },
-    { title: "ENEOS", doc: true, file: "madoguchi_eneos.pdf", page: "eneos/", ready: false },
-    { title: "つくば市", doc: true, file: "madoguchi_tsukuba.pdf", page: "tsukuba/", ready: false },
-    { title: "国会審議", doc: true, file: "madoguchi_kokkai.pdf", page: "kokkai/", ready: false }
+    { title: "要望", file: "madoguchi_top.pdf", ready: true },
+    { title: "獨協医科大学埼玉医療センター", doc: true, file: "madoguchi_dokkyo.pdf", ready: false },
+    { title: "ENEOS", doc: true, file: "madoguchi_eneos.pdf", ready: true },
+    { title: "つくば市", doc: true, file: "madoguchi_tsukuba.pdf", ready: false },
+    { title: "国会審議", doc: true, file: "madoguchi_kokkai.pdf", ready: false }
   ];
 
   // サイトの先頭のURL（このファイルの場所 js/pdf.js から求める。どの階層のページでも同じになる）
@@ -30,10 +29,6 @@
     var header = document.querySelector(".md-header__inner");
     if (!header || !base) return;
 
-    // いま見ているページ（サイトの先頭からの相対パス）
-    var here = location.href.split("#")[0].split("?")[0];
-    var current = here.indexOf(base) === 0 ? here.slice(base.length).replace(/index\.html$/, "") : null;
-
     // ボタンとメニューを1組作る（ヘッダー用と帯用で、中身は同じ）
     function makeMenu(id) {
     var wrap = el("div", "pdf-menu");
@@ -50,13 +45,8 @@
     panel.appendChild(el("div", "pdf-menu__title", "PDFで読む・印刷する"));
     var list = el("ul", "pdf-menu__list");
 
-    // いま見ているページのPDFを先頭に、次に「すべてのページ」、残りは一覧の順
-    var items = PDFS.slice().sort(function (a, b) {
-      function rank(p) { return p.page === current ? 0 : p.all ? 1 : 2; }
-      return rank(a) - rank(b);
-    });
-
-    items.forEach(function (p) {
+    // 並びは、どのページでも上の一覧の順
+    PDFS.forEach(function (p) {
       var li = el("li");
       var row = p.ready ? el("a", "pdf-menu__item") : el("span", "pdf-menu__item is-waiting");
       if (p.ready) {
@@ -109,7 +99,7 @@
     var palette = header.querySelector('[data-md-component="palette"]');
     if (palette) header.insertBefore(top, palette); else header.appendChild(top);
 
-    // 帯の右下（トップページ）
+    // 帯の右下（<div class="hero-pdf"> があるページ）
     var hero = document.querySelector(".hero-pdf");
     // 中身を空にしてから置く（ブラウザに残った古いページのリンクと、2つ並ばないように）
     if (hero) { hero.textContent = ""; hero.appendChild(makeMenu("pdf-menu-list-hero")); }

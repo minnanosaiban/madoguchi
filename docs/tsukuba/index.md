@@ -20,6 +20,8 @@ hide:
 <div><dt>返ってきたもの</dt><dd>最初の報告には、1年余り判断が返らず。市の公益通報制度の通知は「事実なし」。同じ通知が、事務の是正を求めていた</dd></div>
 </dl>
 
+<div class="hero-pdf"></div>
+
 </div>
 
 <p class="top-toc-ask"><a href="#q10">先に、この事例から言えることを読む <i class="bi bi-arrow-right" aria-hidden="true"></i></a></p>

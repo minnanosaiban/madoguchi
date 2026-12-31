@@ -1,0 +1,89 @@
+/* PDF（A4・紙に印刷して読む）用の見た目。scripts/make_pdf.py が、PDFを作るときだけページに差し込む。
+   サイトの画面表示には影響しない。 */
+
+@page {
+  size: A4;
+  margin: 17mm 18mm 19mm;
+  /* ページ番号（下・中央）。上の柱（サイト名とページ名）は make_pdf.py がページごとに足す */
+  @bottom-center {
+    content: counter(page) " / " counter(pages);
+    font-family: "Noto Sans JP", sans-serif; font-size: 8.5pt; color: #555;
+  }
+}
+
+@media print {
+  /* ---- 紙の上では、白地・黒文字・本文の幅いっぱい ---- */
+  :root { --col: 100% !important; }
+  html, body, .md-container, .md-main, .md-main__inner, .md-content, .md-content__inner, .md-typeset {
+    background: #fff !important; margin: 0 !important; padding: 0 !important; max-width: none !important;
+  }
+  .md-header, .md-tabs, .md-footer, .md-sidebar, .md-top, .md-dialog, .md-announce,
+  .pdf-menu, .hero-pdf, .top-toc, .top-toc-ask, .case-nav, .case-go, .toc-side { display: none !important; }
+  .center-container { display: block !important; margin: 0 !important; padding: 0 !important; }
+  [data-md-color-scheme] { --body-soft: #1a1a1a; --muted: #444; --surface-gray: #f1f3f6; }
+  .md-typeset, .md-typeset .body, .md-typeset .body li { color: #1a1a1a; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+  /* ---- 表題（1ページ目の上） ---- */
+  .md-typeset .hero-band { max-width: none; margin: 0; padding: 0 0 1.1rem; border-bottom: 1.5pt solid #003682; }
+  .md-typeset .hero-band h1 { margin: 0 0 .5rem !important; font-size: 1.75rem !important; line-height: 1.35 !important; }
+  .md-typeset .hero-band .kicker { margin: 0 0 .3rem; }
+  .md-typeset .hero-band .hero-sub { margin: 0 0 1.1rem; font-size: 16px !important; }
+  .md-typeset .hero-band .hero-lead { margin: 0; font-size: 15px !important; line-height: 1.85 !important; }
+  .md-typeset .hero-band .hero-ask { margin: 1rem 0; padding: .7rem 1rem; font-size: 18px !important; line-height: 1.7 !important; }
+  .md-typeset .hero-band .hero-note { margin: 0; font-size: 13.5px !important; line-height: 1.8 !important; color: #333 !important; }
+  .md-typeset .summary { margin: 0; break-inside: avoid; }
+  .md-typeset .summary > div { grid-template-columns: 8.5em 1fr; padding: .55rem 0; }
+  .md-typeset .summary dt { font-size: 13px; white-space: nowrap; }
+  .md-typeset .summary dd { font-size: 14.5px; }
+  .md-typeset .case-hero .summary { margin-top: 1rem; }
+  .md-typeset .case-hero { border-bottom: 0; padding-bottom: 0; }
+
+  /* ---- 見出しと本文：画面より余白を詰める ---- */
+  .md-typeset h2.bar-title,
+  .md-typeset .hero-band + h2.bar-title,
+  .md-typeset .top-toc + h2.bar-title,
+  .md-typeset .body + .top-toc + h2.bar-title,
+  .md-typeset .body.ask + .top-toc + h2.bar-title { margin: 1.7rem 0 .8rem !important; font-size: 1.3rem !important; break-after: avoid; }
+  .md-typeset .body { font-size: 15px; line-height: 1.8; }
+  .md-typeset .body p.answer { margin: 0 0 .7rem; font-size: 17px !important; line-height: 1.65 !important; break-after: avoid; }
+  .md-typeset .body > ul > li, .md-typeset .body > ol > li { padding-top: .55rem !important; padding-bottom: .55rem !important; break-inside: avoid; }
+  .md-typeset .body > ul > li::before { top: 1.25rem !important; }
+  .md-typeset .gaps > ol > li { padding-top: .8rem !important; padding-bottom: .8rem !important; }
+  .md-typeset .gaps > ol > li > strong:first-child { font-size: 16.5px; }
+  .md-typeset p, .md-typeset li { orphans: 3; widows: 3; }
+
+  /* ---- 定めてほしいこと（案）・まとめ：途中でページをまたがない ---- */
+  .md-typeset .ask, .md-typeset .takeaway { break-inside: avoid; box-shadow: none; border: 1px solid #c9ced6; border-top: 2.5pt solid #003682; }
+  .md-typeset .body.ask > ol > li { padding-top: .7rem !important; padding-bottom: .7rem !important; }
+  .md-typeset .takeaway p { font-size: 16px !important; line-height: 1.9 !important; }
+
+  /* ---- 備考・出典 ---- */
+  .md-typeset .body.note { margin-top: .8rem; padding: .5rem .9rem; break-inside: avoid; }
+  .md-typeset .body.note p { font-size: 12.5px !important; line-height: 1.75; }
+  .md-typeset .body.sources { font-size: 12.5px; }
+  .md-typeset figure.flow + .body + .body.note { margin-top: .8rem; }
+  .md-typeset .body.note img.note-img { max-width: 310px; margin: .5rem auto .3rem; }
+
+  /* ---- 事例の一覧（要望のページ） ---- */
+  .md-typeset .cases { display: block; }
+  .md-typeset a.case-card { display: block; margin: 0 0 .5rem; padding: .6rem 1.1rem .5rem; box-shadow: none; border: 1px solid #c9ced6; break-inside: avoid; color: #1a1a1a; }
+  .md-typeset a.case-card .case-name { margin-bottom: .3rem; }
+
+  /* ---- 図・時系列 ---- */
+  .md-typeset figure.flow { margin: .6rem auto; max-width: 600px; break-inside: avoid; zoom: .82; }
+  .md-typeset .body > ol.timeline > li { break-inside: avoid; padding: 0 !important; }
+  .md-typeset ol.timeline { break-inside: avoid; }
+  .md-typeset .t-date { padding: .45rem 0; font-size: 13.5px; }
+  .md-typeset .t-text { padding: .45rem 0 .45rem 1.5rem; font-size: 14.5px; }
+  .md-typeset .t-text::before { top: 1rem; }
+  /* 要望のページ：事例3件を同じページに並べる */
+  .md-typeset #t1 { break-before: page; margin-top: 0 !important; }
+
+  /* ---- リンク：紙では押せないので、色は残して下線だけ細く ---- */
+  .md-typeset a { color: #003682; }
+
+  /* ---- 最後に付ける「ウェブ版」の案内（make_pdf.py が足す） ---- */
+  .md-typeset .pdf-colophon { margin: 1.6rem 0 0; padding-top: .6rem; border-top: 1px solid #c9ced6; font-size: 12px !important; line-height: 1.7 !important; color: #444; break-inside: avoid; }
+  .md-typeset .pdf-colophon b { font-weight: 500; color: #1a1a1a; }
+}

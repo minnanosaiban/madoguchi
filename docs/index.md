@@ -1,6 +1,6 @@
 ---
 title: 知らされない通報対応
-description: 通報窓口が窓口として機能するための問題提起と、3つの事例。
+description: 通報窓口が窓口として機能するための問題提起と、通報の事例。
 hide:
   - navigation
 ---
@@ -40,7 +40,7 @@ hide:
 <p class="top-toc-label">目次</p>
 <ol>
 <li><a href="#t2">いまの仕組みで足りないところ</a></li>
-<li><a href="#t1">3つの事例で起きたこと</a></li>
+<li><a href="#t1">事例で起きたこと</a></li>
 <li><a href="#t3">「濫用的通報」と示唆された例</a></li>
 <!-- <li><a href="#t5">考えられる反対意見</a></li> -->
 <li><a href="#t6">国会での審議と、次の見直し</a></li>
@@ -71,7 +71,7 @@ hide:
 
 </div>
 
-## 3つの事例で起きたこと {#t1 .bar-title}
+## 事例で起きたこと {#t1 .bar-title}
 
 <div class="body cases">
 <a class="case-card" href="dokkyo/"><span class="case-name">獨協医科大学埼玉医療センター</span><span class="case-dl"><span class="k">通報</span><span class="v">リハビリの実施時間の過大申告など、診療報酬の請求に関する問題を、言語聴覚士が通報</span><span class="k">返ってきたもの</span><span class="v">病院からも行政からも、調査結果の通知はなし（通報者の説明）。その後、職務から外すと通告</span></span><span class="case-go">事例を読む <i class="bi bi-arrow-right" aria-hidden="true"></i></span></a>

@@ -22,6 +22,8 @@ hide:
 <div><dt>このサイトの主題</dt><dd>濫用的通報には質問があり、政府は、まず実態を調査すると答弁。事業者が通報者に、何を調べ、何を確認したのかまで知らせるよう求める質問は、見当たらない</dd></div>
 </dl>
 
+<div class="hero-pdf"></div>
+
 </div>
 
 <nav class="top-toc labeled" aria-label="目次">

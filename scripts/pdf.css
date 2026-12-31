@@ -87,7 +87,7 @@
 
   /* ---- 事例の一覧（要望のページ） ---- */
   .md-typeset .cases { display: block; }
-  .md-typeset a.case-card { display: block; margin: 0 0 1.5rem; padding: 0; box-shadow: none; border: 0; border-radius: 0; background: none; break-inside: avoid; color: #1a1a1a; }
+  .md-typeset a.case-card { display: block; margin: 0 0 3rem; padding: 0; box-shadow: none; border: 0; border-radius: 0; background: none; break-inside: avoid; color: #1a1a1a; }
   .md-typeset a.case-card .case-name { margin-bottom: 0; }
   .md-typeset .case-dl { gap: .35rem 1.1rem; margin-top: .4rem; font-size: 14.5px; line-height: 1.7; }
 
@@ -102,6 +102,15 @@
   .md-typeset #t3 + .body > ul { break-inside: avoid; }
   /* 要望のページ：出典のリンクだけが次のページに残らないように、直前の段落と一緒に送る */
   .md-typeset #t3 + .body > p:last-child { break-after: avoid; break-inside: avoid; }
+  /* 要望のページ：「濫用的通報」と示唆された例は、途中でページを分けない（次のページの先頭から始める） */
+  .md-typeset #t3 { break-before: page; margin-top: 0 !important; }
+  /* 「濫用的通報」と「国会での審議」を1ページに収める（末尾のウェブ版の案内だけが次のページにこぼれないように） */
+  .md-typeset #t3 + .body > ul > li, .md-typeset #t6 + .body > ul > li { padding-top: .14rem !important; padding-bottom: .14rem !important; }
+  .md-typeset #t3 + .body > ul > li::before, .md-typeset #t6 + .body > ul > li::before { top: 1rem !important; }
+  .md-typeset #t6 + .body, .md-typeset #t6 + .body > ul, .md-typeset #t6 + .body > ul > li:last-child, .md-typeset .center-container { margin-bottom: 0 !important; padding-bottom: 0 !important; }
+  .md-typeset #t6 + .body > p.answer { margin-bottom: .3rem !important; }
+  /* 見出しの縦棒を少し内側にする（境目ぴったりだと、前のページの下端に切れ端がにじむ） */
+  .md-typeset h2.bar-title.bar-title::before { top: 3px; bottom: 3px; }
   /* 要望のページ：事例3件を同じページに並べる */
   .md-typeset #t1 { break-before: page; margin-top: 0 !important; }
 
@@ -109,6 +118,6 @@
   .md-typeset a { color: #003682; }
 
   /* ---- 最後に付ける「ウェブ版」の案内（make_pdf.py が足す） ---- */
-  .md-typeset .pdf-colophon { margin: 1.6rem 0 0; padding-top: .6rem; border-top: 1px solid #c9ced6; font-size: 12px !important; line-height: 1.7 !important; color: #444; break-inside: avoid; }
+  .md-typeset .pdf-colophon { margin: .4rem 0 0; padding-top: 0; border-top: 1px solid #c9ced6; font-size: 12px !important; line-height: 1.7 !important; color: #444; break-inside: avoid; }
   .md-typeset .pdf-colophon b { font-weight: 500; color: #1a1a1a; }
 }

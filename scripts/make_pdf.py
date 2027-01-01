@@ -91,6 +91,22 @@ def main():
             # 相対パス（CSS・画像）が元のページと同じ場所を指すようにする
             html = html.replace("<head>", '<head><base href="%s">' % (origin + path), 1)
             html = html.replace("</head>", "<style>\n" + running + css + "\n</style></head>", 1)
+            # 要望のページ：紙ではホバーが開けないので、「足りないところ」の1番と2番の下に中身を置く
+            if name == "top":
+                for cite_id in ("cite-shishin2", "cite-houkoku"):
+                    cite = re.search(r'id="%s"><span class="cite-head">(.*?)</span>(.*?)</span>' % cite_id, html, re.S)
+                    end = html.find("</li>", cite.end()) if cite else -1
+                    if end == -1:
+                        sys.exit("ホバーの中身の差し込み先が見つかりません: " + cite_id)
+                    box = '<div class="pdf-cite"><b>%s</b><br>%s</div>' % cite.groups()
+                    html = html[:end] + box + html[end:]
+                # 1ページ目にも、冒頭の文が引く指針本文を置く（理由の2段落の下）
+                cite = re.search(r'id="cite-shishin"><span class="cite-head">(.*?)</span>(.*?)</span>', html, re.S)
+                notes = list(re.finditer(r'<p class="hero-note">.*?</p>', html, re.S))
+                if not cite or not notes:
+                    sys.exit("指針本文の差し込み先が見つかりません: " + src)
+                box = '<div class="pdf-cite"><b>%s</b><br>%s</div>' % cite.groups()
+                html = html[: notes[-1].end()] + box + html[notes[-1].end() :]
             # 本文の最後（.center-container を閉じる直前）に案内を入れる
             idx = html.rfind("</article>")
             if idx == -1:

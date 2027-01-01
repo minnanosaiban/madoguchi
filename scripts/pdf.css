@@ -37,6 +37,10 @@
   .md-typeset .hero-band .hero-lead { margin: 0; font-size: 15px !important; line-height: 1.85 !important; }
   .md-typeset .hero-band .hero-ask { margin: 1.6rem 0; padding: .9rem 1.1rem; font-size: 18px !important; line-height: 1.7 !important; }
   .md-typeset .hero-band .hero-note { margin: 0; font-size: 13.5px !important; line-height: 1.8 !important; color: #333 !important; }
+  .md-typeset .hero-band .hero-note + .hero-note { margin-top: 1.1rem; }
+  /* 指針本文（ウェブ版のホバーの中身。make_pdf.py が足す） */
+  .md-typeset .pdf-cite { margin: .8rem 0 0; padding: .2rem .9rem; border-left: 3px solid #b0b0b0; font-size: 12.5px; line-height: 1.75; text-align: left; color: #333; break-inside: avoid; }
+  .md-typeset .pdf-cite b { font-weight: 700; }
   .md-typeset .summary { margin: 0; break-inside: avoid; }
   .md-typeset .summary > div { grid-template-columns: 8.5em 1fr; padding: .55rem 0; }
   .md-typeset .summary dt { font-size: 13px; white-space: nowrap; }
@@ -52,7 +56,7 @@
   /* 見出しの上を広く、下を狭くして、見出しと中身をひとまとまりに見せる。表題のすぐ後はさらに広く */
   .md-typeset .hero-band + h2.bar-title.bar-title,
   .md-typeset .hero-band + .top-toc-ask + .top-toc + h2.bar-title.bar-title { margin-top: 4rem !important; }
-  .md-typeset #t4.bar-title.bar-title.bar-title { margin-top: 24mm !important; } /* 要望の「定めてほしいこと（案）」 */
+  .md-typeset #t4.bar-title.bar-title.bar-title { break-before: page; margin-top: 0 !important; } /* 要望の「定めてほしいこと（案）」は2ページ目から */
   .md-typeset .body { font-size: 15px; line-height: 1.8; }
   .md-typeset .body p.answer { margin: 0 0 .7rem; font-size: 17px !important; line-height: 1.65 !important; break-after: avoid; break-inside: avoid; }
   .md-typeset .body > ul > li, .md-typeset .body > ol > li { padding-top: .36rem !important; padding-bottom: .36rem !important; break-inside: avoid; }
@@ -78,6 +82,9 @@
   /* ※の但し書きは3つの案すべてにかかるので、3番から離す */
   .md-typeset .body.ask p.ask-note { margin-top: 1.1rem; }
 
+  /* 要望の「いまの仕組みで足りないところ」は3ページ目から（2ページ目に詰め込むと窮屈） */
+  .md-typeset #t2.bar-title.bar-title.bar-title { break-before: page; margin-top: 0 !important; }
+
   /* ---- 備考・出典 ---- */
   .md-typeset .body.note { margin-top: .6rem; padding: .2rem .9rem; break-inside: avoid; }
   .md-typeset .body.note p { font-size: 12.5px !important; line-height: 1.75; }
@@ -87,8 +94,8 @@
 
   /* ---- 事例の一覧（要望のページ） ---- */
   .md-typeset .cases { display: block; }
-  .md-typeset a.case-card { display: block; margin: 0 0 3rem; padding: 0; box-shadow: none; border: 0; border-radius: 0; background: none; break-inside: avoid; color: #1a1a1a; }
-  .md-typeset a.case-card .case-name { margin-bottom: 0; }
+  .md-typeset .case-card { display: block; margin: 0 0 3rem; padding: 0; box-shadow: none; border: 0; border-radius: 0; background: none; break-inside: avoid; color: #1a1a1a; }
+  .md-typeset .case-card .case-name { margin-bottom: 0; }
   .md-typeset .case-dl { gap: .35rem 1.1rem; margin-top: .4rem; font-size: 14.5px; line-height: 1.7; }
 
   /* ---- 図・時系列 ---- */
@@ -113,6 +120,43 @@
   .md-typeset h2.bar-title.bar-title::before { top: 3px; bottom: 3px; }
   /* 要望のページ：事例3件を同じページに並べる */
   .md-typeset #t1 { break-before: page; margin-top: 0 !important; }
+
+  /* ==== 要望のページ：1ページ目は「要望」と「その理由」だけを大きく見せる ==== */
+  .md-typeset .top-hero h1 { margin-bottom: .5rem !important; font-size: 2.1rem !important; }
+  .md-typeset .top-hero .hero-sub { margin-bottom: 3.2rem; font-size: 17px !important; }
+  .md-typeset .top-hero .hero-lead { font-size: 15px !important; line-height: 1.9 !important; }
+  /* 要望の一文：上下を紺の線ではさみ、小さな「要望」の札を付ける（ウェブ版の「定めてほしいこと」の枠と同じ作り） */
+  .md-typeset .top-hero .hero-ask { margin: 3.2rem 0 3rem !important; padding: 1.2rem 0 1.4rem !important; border-left: 0 !important; border-top: 2.5pt solid #003682; border-bottom: 2.5pt solid #003682; font-size: 22px !important; line-height: 1.75 !important; color: #111 !important; word-break: auto-phrase; text-wrap: balance; }
+  .md-typeset .top-hero .hero-ask::before { content: "要 望"; display: block; margin-bottom: .5rem; font-family: "Noto Sans JP", sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: .1em; color: #003682; }
+  /* 理由の2段落：本文と同じ大きさ・濃さにして、左に細い線を付ける */
+  .md-typeset .top-hero .hero-note { padding-left: 1rem; border-left: 2px solid #b8c0cc; font-size: 15px !important; line-height: 1.85 !important; color: #1a1a1a !important; }
+  .md-typeset .top-hero .hero-note + .hero-note { margin-top: 1.3rem; }
+  .md-typeset .top-hero .pdf-cite { margin-top: 3rem; }
+  /* ==== 要望のページ：2ページ目「定めてほしいこと（案）」は1ページを広く使う ==== */
+  .md-typeset #t4 + .body.ask, .md-typeset #t4 + .body.ask li { font-size: 18px; line-height: 1.85; word-break: auto-phrase; }
+  .md-typeset #t4 + .body.ask > ol > li { padding: 1.5rem 0 1.5rem 3.6rem !important; }
+  .md-typeset #t4 + .body.ask > ol > li + li { border-top: 1px solid #c9ced6 !important; }
+  .md-typeset #t4 + .body.ask > ol > li::before { top: 1.25rem; font-size: 2.3rem; }
+  .md-typeset #t4 + .body.ask > ol > li strong { color: #003682; }
+  .md-typeset #t4 + .body.ask p.ask-note { margin-top: 1.8rem; padding-top: 1.1rem; border-top: 1px solid #c9ced6; font-size: 14px !important; line-height: 1.8; }
+
+  /* ==== 要望のページ：最後の「国会での審議」の案内は、上の太字から離す ==== */
+  .md-typeset #t6 + .body + .cases { margin-top: 1.6rem; }
+
+  /* ==== 事例のページ：1ページ目は、事例をひとことで言う一文を大きく見せる（要望のページの「要望」と同じ作り） ==== */
+  .md-typeset .case-hero .kicker { margin: 0 0 .4rem; font-size: 12.5px !important; font-weight: 700; letter-spacing: .3em; color: #003682 !important; }
+  .md-typeset .case-hero h1 { margin-bottom: 2.2rem !important; font-size: 2.1rem !important; }
+  .md-typeset .case-hero .hero-sub { margin: 0 !important; padding: 1.2rem 0 1.3rem; border-top: 2.5pt solid #003682; border-bottom: 2.5pt solid #003682; font-size: 22px !important; font-weight: 700; line-height: 1.75 !important; color: #111 !important; word-break: auto-phrase; }
+  .md-typeset .case-hero .summary { margin-top: 1.8rem; }
+  .md-typeset .case-hero .summary > div { padding: .7rem 0; }
+  .md-typeset .case-hero .summary dt { font-weight: 700; color: #003682 !important; }
+  .md-typeset .case-hero .summary dd { font-size: 15px; line-height: 1.8; }
+
+  /* ==== 事例のページ：最後の「この事例から言えること」は、上下を紺の線ではさんで大きく見せる ==== */
+  .md-typeset .body.takeaway.takeaway { padding: 1.5rem 0 1.2rem !important; border-top: 2.5pt solid #003682 !important; border-bottom: 2.5pt solid #003682 !important; }
+  .md-typeset .body.takeaway p { margin: 0 0 1.3rem; font-size: 17px !important; line-height: 2 !important; color: #111 !important; }
+  .md-typeset .body.takeaway p:last-child { margin-bottom: 0; font-size: 14.5px !important; }
+  .md-typeset .body.takeaway + .body.sources { margin-top: 1.4rem; }
 
   /* ---- リンク：紙では押せないので、色は残して下線だけ細く ---- */
   .md-typeset a { color: #003682; }

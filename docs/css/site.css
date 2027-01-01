@@ -59,9 +59,37 @@
   line-height: 2;
   color: var(--hero-fg) !important;
 }
-/* 下線は帯の文字色に合わせる（本文用の線色は濃い帯の上で見えにくい） */
-.md-typeset .hero-band .hero-lead u { text-decoration-color: currentColor; text-underline-offset: 4px; }
+/* 傍点：横書きなので文字の上に打つ。色は文字色のまま */
+.md-typeset .hero-band .hero-lead .bouten { font-style: normal; -webkit-text-emphasis: filled dot; text-emphasis: filled dot; -webkit-text-emphasis-position: over right; text-emphasis-position: over right; }
 .md-typeset .hero-band .hero-lead + .hero-ask { margin-top: 1.3rem; }
+
+/* 出典のホバー：PCはマウスを乗せる、スマホはタップ（tabindexでフォーカス）で原文を表示。
+   吹き出しは段落の幅にそろえ、画面の外にはみ出さないようにする */
+.md-typeset .hero-lead,
+.md-typeset .gaps li { position: relative; }
+.md-typeset .cite { cursor: help; text-decoration: underline dotted; text-underline-offset: 4px; }
+.md-typeset .cite-pop {
+  display: none;
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: 5;
+  padding: 0.8rem 1rem;
+  background: #fff;
+  color: #111;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+  font-size: 13px;
+  line-height: 1.8;
+  text-align: left;
+  cursor: auto;
+}
+.md-typeset .cite-head { display: block; margin-bottom: 0.3rem; font-weight: 700; }
+.md-typeset .cite:hover .cite-pop,
+.md-typeset .cite:focus .cite-pop,
+.md-typeset .cite:focus-within .cite-pop { display: block; }
+@media print { .md-typeset .cite-pop { display: none !important; } .md-typeset .cite { text-decoration: none; } }
 
 /* トップ：要望の一文 */
 .md-typeset .hero-band .hero-ask {

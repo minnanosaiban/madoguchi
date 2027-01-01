@@ -23,7 +23,11 @@
     background: #fff !important; margin: 0 !important; padding: 0 !important; max-width: none !important;
   }
   .md-header, .md-tabs, .md-footer, .md-sidebar, .md-top, .md-dialog, .md-announce,
-  .pdf-menu, .hero-pdf, .top-toc, .top-toc-ask, .case-nav, .case-go, .toc-side { display: none !important; }
+  .pdf-menu, .hero-pdf, .top-toc, .top-toc-ask, .case-nav, .toc-side { display: none !important; }
+  /* 事例・資料へのリンク：PDFでも押せるので、「事例を読む →」をリンクの見た目（紺・下線）で左に出す */
+  .md-typeset .case-go { margin-top: .5rem; text-align: left; font-size: 13.5px; color: #003682; }
+  .md-typeset .case-go { text-decoration: underline; text-decoration-color: rgba(0, 54, 130, .3); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  .md-typeset .case-go i { animation: none !important; }
   .center-container { display: block !important; margin: 0 !important; padding: 0 !important; }
   [data-md-color-scheme] { --body-soft: #1a1a1a; --muted: #444; --surface-gray: #f1f3f6; }
   .md-typeset, .md-typeset .body, .md-typeset .body li { color: #1a1a1a; }
@@ -202,6 +206,8 @@
   .md-typeset .gaps > ol > li::before { left: .1rem; top: 1.1rem; font-family: "Noto Sans JP", sans-serif; font-size: 16.5px; font-weight: 700; line-height: 1.7; color: #666; }
   .md-typeset .gaps > ol > li > p { margin-top: .2rem; margin-bottom: .2rem; line-height: 1.7; }
   .md-typeset .gaps .pdf-cite { margin-top: .4rem; font-size: 11.5px; line-height: 1.55; }
-  .md-typeset .gaps + .body.note { margin-top: .4rem; }
+  /* 2番・3番の上と、3番の下（出典の前）をあける */
+  .md-typeset .gaps > ol > li + li { margin-top: 8mm; }
+  .md-typeset .gaps + .body.note { margin-top: 10mm; }
   .md-typeset .gaps + .body.note p { font-size: 11.5px !important; line-height: 1.55; }
 }

@@ -219,11 +219,13 @@ hide:
 
 </div>
 
+<!--
 <div class="body sources" markdown>
 
 資料：[裁判記録と株主総会の記録](https://minnanosaiban.github.io/hotline/)、[消費者庁「濫用的通報について」（2024年11月）](https://www.caa.go.jp/policies/policy/consumer_partnerships/meeting_materials/assets/consumer_partnerships_cms205_241105_04.pdf)
 
 </div>
+-->
 
 <p class="case-nav"><a href="../"><i class="bi bi-arrow-left" aria-hidden="true"></i> トップページ</a><a href="../tsukuba/">次の事例：つくば市 <i class="bi bi-arrow-right" aria-hidden="true"></i></a></p>
 

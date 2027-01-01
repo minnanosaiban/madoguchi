@@ -790,3 +790,6 @@ a.pdf-menu__item:hover { color: var(--md-link-color); }
 
 /* 備考の見出し「― 参考 ―」は中央に置く（PDFもこの指定を使う） */
 .md-typeset .note-label { display: block; text-align: center; }
+
+/* 画像の下の出典は、画像に合わせて中央に置く */
+.md-typeset .body.note p:has(> img.note-img) + p { text-align: center; }

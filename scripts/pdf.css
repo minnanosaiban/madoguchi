@@ -166,16 +166,18 @@
   .md-typeset .case-hero ~ .body > ul > li { padding-top: .85rem !important; }
   .md-typeset .case-hero ~ .body > ul > li::before { top: 1.74rem !important; }
 
-  .md-typeset .case-hero ~ .body.note img.note-img { max-width: 520px; }
+  /* 画像の中の文字が、備考の本文と同じぐらいの大きさになる幅 */
+  .md-typeset .case-hero ~ .body.note img.note-img { max-width: 430px; }
   /* 備考の本文の下と、1枚目の画像の出典の下をあける */
-  .md-typeset .case-hero ~ .body.note > p:nth-of-type(1),
-  .md-typeset .case-hero ~ .body.note > p:nth-of-type(3) { margin-bottom: 8mm !important; }
+  .md-typeset .case-hero ~ .body.note > p:nth-of-type(1) { margin-bottom: 16mm !important; }
+  .md-typeset .case-hero ~ .body.note .note-label { padding-top: 6mm; margin-bottom: 6mm; }
+  .md-typeset .case-hero ~ .body.note > p:nth-of-type(3) { margin-bottom: 16mm !important; }
 
   /* 「どこに、何を通報しましたか？」はページの先頭から（その前のページはXの投稿画像を大きく） */
   .md-typeset #q2.bar-title.bar-title.bar-title { break-before: page; margin-top: 0 !important; }
   /* 6ページ目に「通報の後」と「外部の機関」を収める */
   .md-typeset #q6.bar-title.bar-title.bar-title { margin-top: 11mm !important; }
-  .md-typeset #q7.bar-title.bar-title.bar-title { margin-top: 22mm !important; }
+  .md-typeset #q3.bar-title.bar-title.bar-title, .md-typeset #q7.bar-title.bar-title.bar-title { margin-top: 30mm !important; }
   /* 事例のページ：1ページ目は表紙（訴えたい一文だけ）。目次は2ページ目の先頭で、その下に「何が起きていましたか？」 */
   .md-typeset #q1.bar-title.bar-title.bar-title { margin-top: 32mm !important; }
   /* ==== 事例のページ：最後の「この事例から言えること」は、上下を紺の線ではさんで大きく見せる ==== */

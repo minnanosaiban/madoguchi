@@ -793,3 +793,9 @@ a.pdf-menu__item:hover { color: var(--md-link-color); }
 
 /* 画像の下の出典は、画像に合わせて中央に置く */
 .md-typeset .body.note p:has(> img.note-img) + p { text-align: center; }
+
+/* 「事例を読む →」「資料を読む →」の矢印を、右へゆっくり動かす（動きを減らす設定の人には動かさない） */
+@media (prefers-reduced-motion: no-preference) {
+  .md-typeset .case-go i { display: inline-block; animation: arrow-nudge 1.4s ease-in-out infinite; }
+}
+@keyframes arrow-nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(5px); } }

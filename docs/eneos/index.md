@@ -102,13 +102,21 @@ hide:
 
 <div class="body" markdown>
 
+**ひとつめの問題について**
+通報者の理解では、この支払いは、豪州法上「GST-free」にあたります。豪州のGST法は、豪州にいない外国の会社へのサービスを、条件を満たせばGST-freeとしています（38-190条）。そうであれば、豪州企業は消費税を請求すべきではありませんでした。
+
+**ふたつめの問題について**
 本社の会計の記録には、この送金の請求が「GST還付額」（GSTは豪州消費税）と書かれています。会社法は、会社に、正確な会計帳簿を作るよう求めています（432条）。子会社が還付を受けていなかったのであれば、この記録は事実と違うことになります。
 
 </div>
 
 <div class="body note" markdown>
 
-備考：消費税の支払先となった豪州企業のグループは、ENEOSホールディングスが2026年5月に公表した海外事業の買収で、ENEOS側に助言しています（[同グループの発表](https://www.nortonrosefulbright.com/en-sg/news/press-releases/2026/05/norton-rose-fulbright-advises-eneos-on-acquisition-of-regional-refining-and-downstream-assets)）。
+備考：消費税の支払先となった豪州企業のグループは、ENEOSホールディングスが2026年5月に公表した海外事業の買収で、ENEOS側に助言しています<!--（[同グループの発表](https://www.nortonrosefulbright.com/en-sg/news/press-releases/2026/05/norton-rose-fulbright-advises-eneos-on-acquisition-of-regional-refining-and-downstream-assets)）-->。
+
+<img class="note-img" src="img/nikkei-post-20260514.png" alt="ENEOSによる米シェブロン事業の買収を伝える、日本経済新聞 電子版のXへの投稿（2026年5月14日）" loading="lazy">
+
+画像：日本経済新聞 電子版のXより（2026年5月14日）
 
 <img class="note-img" src="img/kaishu-post-20260515.png" alt="ENEOSホールディングスによる海外事業の買収を伝える、高市早苗氏のXへの投稿（2026年5月15日）" loading="lazy">
 

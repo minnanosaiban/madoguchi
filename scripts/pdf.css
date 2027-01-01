@@ -100,6 +100,9 @@
 
   /* ---- 図・時系列 ---- */
   .md-typeset figure.flow { margin: .6rem auto; max-width: 600px; break-inside: avoid; zoom: .79; }
+  /* 図の上と、図の下の説明の上をあける。図はページの先頭に来ると上の margin が消えるので、padding であける（zoom の分だけ大きめ） */
+  .md-typeset figure.flow { padding-top: 12mm; }
+  .md-typeset figure.flow + .body { margin-top: 24mm !important; }
   .md-typeset .body > ol.timeline > li { break-inside: avoid; padding: 0 !important; }
   .md-typeset ol.timeline { break-inside: avoid; }
   .md-typeset .t-date { padding: .45rem 0; font-size: 13.5px; }
@@ -140,11 +143,12 @@
   .md-typeset .pdf-toc .pdf-toc-page { min-width: 2.5em; text-align: right; white-space: nowrap; color: #555; }
   /* ==== 要望のページ：2ページ目「定めてほしいこと（案）」は1ページを広く使う ==== */
   .md-typeset #t4 + .body.ask, .md-typeset #t4 + .body.ask li { font-size: 18px; line-height: 1.85; word-break: auto-phrase; }
-  .md-typeset #t4 + .body.ask > ol > li { padding: 1.5rem 0 1.5rem 3.6rem !important; }
-  .md-typeset #t4 + .body.ask > ol > li + li { border-top: 1px solid #c9ced6 !important; }
-  .md-typeset #t4 + .body.ask > ol > li::before { top: 1.25rem; font-size: 2.3rem; }
+  .md-typeset #t4 + .body.ask > ol > li { padding: 1.5rem 0 1.5rem 2.8rem !important; }
+  .md-typeset #t4 + .body.ask > ol > li + li { border-top: 0 !important; }
+  /* 番号は項目の文より目立たせない（1行目の高さにそろえる） */
+  .md-typeset #t4 + .body.ask > ol > li::before { top: 1.3rem; font-size: 1.6rem; }
   .md-typeset #t4 + .body.ask > ol > li strong { color: #003682; }
-  .md-typeset #t4 + .body.ask p.ask-note { margin-top: 1.8rem; padding-top: 1.1rem; border-top: 1px solid #c9ced6; font-size: 14px !important; line-height: 1.8; }
+  .md-typeset #t4 + .body.ask p.ask-note { margin-top: 1.8rem; padding-top: 1.1rem; font-size: 14px !important; line-height: 1.8; }
 
   /* ==== 要望のページ：最後の「国会での審議」の案内は、上の太字から離す ==== */
   .md-typeset #t6 + .body + .cases { margin-top: 1.6rem; }
@@ -162,13 +166,17 @@
   .md-typeset .case-hero ~ .body > ul > li { padding-top: .85rem !important; }
   .md-typeset .case-hero ~ .body > ul > li::before { top: 1.74rem !important; }
 
-  .md-typeset .case-hero ~ .body.note img.note-img { max-width: 400px; }
+  .md-typeset .case-hero ~ .body.note img.note-img { max-width: 520px; }
+  /* 備考の本文の下と、1枚目の画像の出典の下をあける */
+  .md-typeset .case-hero ~ .body.note > p:nth-of-type(1),
+  .md-typeset .case-hero ~ .body.note > p:nth-of-type(3) { margin-bottom: 8mm !important; }
 
   /* 「どこに、何を通報しましたか？」はページの先頭から（その前のページはXの投稿画像を大きく） */
   .md-typeset #q2.bar-title.bar-title.bar-title { break-before: page; margin-top: 0 !important; }
   /* 6ページ目に「通報の後」と「外部の機関」を収める */
-  .md-typeset #q6.bar-title.bar-title.bar-title, .md-typeset #q7.bar-title.bar-title.bar-title { margin-top: 11mm !important; }
-  /* 目次の下の「何が起きていましたか？」 */
+  .md-typeset #q6.bar-title.bar-title.bar-title { margin-top: 11mm !important; }
+  .md-typeset #q7.bar-title.bar-title.bar-title { margin-top: 22mm !important; }
+  /* 事例のページ：1ページ目は表紙（訴えたい一文だけ）。目次は2ページ目の先頭で、その下に「何が起きていましたか？」 */
   .md-typeset #q1.bar-title.bar-title.bar-title { margin-top: 32mm !important; }
   /* ==== 事例のページ：最後の「この事例から言えること」は、上下を紺の線ではさんで大きく見せる ==== */
   .md-typeset .body.takeaway.takeaway { padding: 1.5rem 0 1.2rem !important; border-top: 2.5pt solid #003682 !important; border-bottom: 2.5pt solid #003682 !important; }
@@ -185,7 +193,11 @@
   .md-typeset .pdf-colophon b { font-weight: 500; color: #1a1a1a; }
 
   /* 「足りないところ」は、引用の枠と出典まで1ページに収める */
-  .md-typeset .gaps > ol > li { padding-top: .3rem !important; padding-bottom: .3rem !important; }
+  .md-typeset .gaps > ol > li { padding-top: 1.1rem !important; padding-bottom: .1rem !important; }
+  /* 番号は、太字の1行目と同じ大きさ・同じ書体の灰色にする。
+     2ページ目の案（紺の大きな数字）と同じ見た目だと、案1〜3と1対1で対応しているように読まれるため */
+  .md-typeset .gaps > ol > li { padding-left: 1.7rem !important; }
+  .md-typeset .gaps > ol > li::before { left: .1rem; top: 1.1rem; font-family: "Noto Sans JP", sans-serif; font-size: 16.5px; font-weight: 700; line-height: 1.7; color: #666; }
   .md-typeset .gaps > ol > li > p { margin-top: .2rem; margin-bottom: .2rem; line-height: 1.7; }
   .md-typeset .gaps .pdf-cite { margin-top: .4rem; font-size: 11.5px; line-height: 1.55; }
   .md-typeset .gaps + .body.note { margin-top: .4rem; }

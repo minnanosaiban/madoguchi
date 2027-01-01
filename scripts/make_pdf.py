@@ -17,6 +17,7 @@ import subprocess
 import sys
 import tempfile
 import threading
+import urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
@@ -113,6 +114,12 @@ def main():
                 '<p class="pdf-colophon"><b>ウェブ版</b>（出典・資料へのリンクはこちらから開けます）　%s<br>'
                 "%s｜%s　PDF作成：%s</p>"
             ) % (page_url, SITE_NAME, label, made)
+            # サイト内へのリンクは、公開しているアドレスに直す（そのままだと、PDFの中のリンクがこのPCの中の仮のアドレスを指す）
+            html = re.sub(
+                r'(<a\b[^>]*?\shref=")([^"#][^"]*)"',
+                lambda m: m.group(1) + urllib.parse.urljoin(page_url, m.group(2)) + '"',
+                html,
+            )
             # 相対パス（CSS・画像）が元のページと同じ場所を指すようにする
             html = html.replace("<head>", '<head><base href="%s">' % (origin + path), 1)
             html = html.replace("</head>", "<style>\n" + running + css + "\n</style></head>", 1)
@@ -141,7 +148,7 @@ def main():
                     '<li><span>%s</span><span class="pdf-toc-page" data-id="%s"></span></li>' % (t, i) for i, t in heads
                 )
                 html = html[:at] + toc + html[at:]
-            # ENEOSのページ：「何が起きていましたか？」の上に目次を置き、2ページ目から始める
+            # ENEOSのページ：「何が起きていましたか？」の上に目次を置き、2ページ目から始める（1ページ目は表紙）
             if name == "eneos":
                 at = html.find('<h2 class="bar-title" id="q1">')
                 heads = re.findall(r'<h2 class="bar-title" id="(q\d+)">(.*?)</h2>', html, re.S)
@@ -150,8 +157,7 @@ def main():
                 toc = '<nav class="pdf-toc"><p>目次</p><ol>%s</ol></nav>' % "".join(
                     '<li><span>%s</span><span class="pdf-toc-page" data-id="%s"></span></li>' % (t, i) for i, t in heads
                 )
-                html = html[:at] + toc + html[at:]
-            # 紙ではホバーの中身が消えるので、その前後の空白を取る（「。」だけが次の行に落ちるのを防ぐ）
+                html = html[:at] + toc + html[at:]            # 紙ではホバーの中身が消えるので、その前後の空白を取る（「。」だけが次の行に落ちるのを防ぐ）
             html = re.sub(r'\s+(<span class="cite-pop")', r"\1", html)
             html = re.sub(r"(</span></span>)\s+。", r"\1。", html)
             # 本文の最後（.center-container を閉じる直前）に案内を入れる

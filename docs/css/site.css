@@ -787,3 +787,6 @@ a.pdf-menu__item:hover { color: var(--md-link-color); }
 @media screen and (max-width: 30em) {
   .md-tabs__item:nth-child(n+2) { margin-left: 2.1rem; }
 }
+
+/* 備考の見出し「― 参考 ―」は中央に置く（PDFもこの指定を使う） */
+.md-typeset .note-label { display: block; text-align: center; }

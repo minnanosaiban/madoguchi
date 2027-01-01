@@ -42,7 +42,7 @@ hide:
 
 <div class="body" markdown>
 
-**消費税の払いすぎ（ひとつめの問題）を通報した後、会社の通報対応のなかに、不適切会計の疑い（ふたつめの問題）が生じました。**
+**消費税の払いすぎ（ひとつめの問題）を通報した後、会社の通報対応の過程で、会社法上の問題にもなり得る不適切会計の疑い（ふたつめの問題）が生じました。**
 {.answer}
 
 - 通報者は、自身の業務で手続きした「会社の豪州企業に対する豪州消費税の支払い」について、会社の窓口に通報しました<strong class="prob">（ひとつめの問題）</strong>。
@@ -112,11 +112,11 @@ hide:
 
 <div class="body note" markdown>
 
-備考：消費税の支払先となった豪州企業のグループは、ENEOSホールディングスが2026年5月に公表した海外事業の買収で、ENEOS側に助言しています<!--（[同グループの発表](https://www.nortonrosefulbright.com/en-sg/news/press-releases/2026/05/norton-rose-fulbright-advises-eneos-on-acquisition-of-regional-refining-and-downstream-assets)）-->。
+<span class="note-label">― 参考 ―</span><br>消費税の支払先となった豪州企業のグループは、ENEOSホールディングスが2026年5月に公表した海外事業の買収で、ENEOS側に助言しています<!--（[同グループの発表](https://www.nortonrosefulbright.com/en-sg/news/press-releases/2026/05/norton-rose-fulbright-advises-eneos-on-acquisition-of-regional-refining-and-downstream-assets)）-->。なお、本事例で扱う支払いは、シェブロン事業の買収とは別のプロジェクトに関するものです。
 
 <img class="note-img" src="img/nikkei-post-20260514.png" alt="ENEOSによる米シェブロン事業の買収を伝える、日本経済新聞 電子版のXへの投稿（2026年5月14日）" loading="lazy">
 
-画像：日本経済新聞 電子版のXより（2026年5月14日）
+画像：[日本経済新聞 電子版のXより](https://x.com/nikkei/status/2054782493362942468)（2026年5月14日）
 
 <img class="note-img" src="img/kaishu-post-20260515.png" alt="ENEOSホールディングスによる海外事業の買収を伝える、高市早苗氏のXへの投稿（2026年5月15日）" loading="lazy">
 

@@ -13,7 +13,7 @@ hide:
 
 # ENEOS
 
-<p class="hero-sub">「解決済み」。根拠となる事実は、示されなかった</p>
+<p class="hero-sub">	「解決済み」の根拠は示されず、<br>尋ねると濫用的通報を示唆された</p>
 
 <dl class="summary">
 <div><dt>通報</dt><dd>まず、豪州消費税の払いすぎを通報。その後、通報への対応のなかに不適切な会計処理の疑いがあると指摘</dd></div>
@@ -147,15 +147,7 @@ hide:
 
 - 会社は、消費税がかからない理由を、「GSTの法改正により」と通報者にも共有しました。しかし、該当する法改正は見つかりません。
 - 会社は、子会社が還付を受けて本社と精算した、と通報者に説明しました。しかし、還付を受けたことを裏づける記録は、示されていません。
-- 「解決済み」の意味を尋ねると、「すでに解決した事案であることを知りながら専ら自己の利益のために通報制度を利用することは、適切な制度利用とは言いかねます」と回答。この言葉は、国が濫用的通報の例に挙げた言葉と、ほぼ同じです。
-
-</div>
-
-<div class="body note" markdown>
-
-備考：消費者庁の資料と国の検討会の報告書は、濫用的通報の例として、「既に是正され、解決した事案であることを知りながら、専ら自己の利益を実現するために行う通報」を挙げています。検討会では、濫用的通報に罰則を設けるべきとの意見も出されました。一方で、通報しようとする人が萎縮するおそれを挙げ、さらに検討が必要とする提案もありました。
-[消費者庁「濫用的通報について」（2024年11月・PDF）](https://www.caa.go.jp/policies/policy/consumer_partnerships/meeting_materials/assets/consumer_partnerships_cms205_241105_04.pdf)
-[公益通報者保護制度検討会 報告書（2024年12月・PDF）17〜18頁](https://www.cao.go.jp/consumer/iinkai/2025/452/doc/20250212_shiryou1-2.pdf)
+- 「解決済み」の意味を尋ねると、「すでに解決した事案であることを知りながら専ら自己の利益のために通報制度を利用することは、適切な制度利用とは言いかねます」と回答。この言葉は、国が濫用的通報の例に挙げた言葉と、ほぼ同じです<span class="cite" tabindex="0" aria-describedby="cite-ranyou">（消費者庁の資料・検討会の報告書17〜18頁）<span class="cite-pop" role="tooltip" id="cite-ranyou"><span class="cite-head">消費者庁の資料と国の検討会の報告書</span>濫用的通報の例として、「既に是正され、解決した事案であることを知りながら、専ら自己の利益を実現するために行う通報」を挙げています。検討会では、濫用的通報に罰則を設けるべきとの意見も出されました。一方で、通報しようとする人が萎縮するおそれを挙げ、さらに検討が必要とする提案もありました。<br><a href="https://www.caa.go.jp/policies/policy/consumer_partnerships/meeting_materials/assets/consumer_partnerships_cms205_241105_04.pdf">消費者庁「濫用的通報について」（2024年11月・PDF）</a><br><a href="https://www.cao.go.jp/consumer/iinkai/2025/452/doc/20250212_shiryou1-2.pdf">公益通報者保護制度検討会 報告書（2024年12月・PDF）17〜18頁</a></span></span>。
 
 </div>
 

@@ -162,10 +162,14 @@
   .md-typeset .case-hero ~ .body > ul > li { padding-top: .85rem !important; }
   .md-typeset .case-hero ~ .body > ul > li::before { top: 1.74rem !important; }
 
-  /* 「どこに、何を通報しましたか？」の4項目を同じページに収める（備考の画像と見出しの上を少し詰める） */
-  .md-typeset .case-hero ~ .body.note img.note-img { max-width: 245px; }
-  .md-typeset #q2.bar-title.bar-title.bar-title { margin-top: 13mm !important; }
+  .md-typeset .case-hero ~ .body.note img.note-img { max-width: 400px; }
 
+  /* 「どこに、何を通報しましたか？」はページの先頭から（その前のページはXの投稿画像を大きく） */
+  .md-typeset #q2.bar-title.bar-title.bar-title { break-before: page; margin-top: 0 !important; }
+  /* 6ページ目に「通報の後」と「外部の機関」を収める */
+  .md-typeset #q6.bar-title.bar-title.bar-title, .md-typeset #q7.bar-title.bar-title.bar-title { margin-top: 11mm !important; }
+  /* 目次の下の「何が起きていましたか？」 */
+  .md-typeset #q1.bar-title.bar-title.bar-title { margin-top: 32mm !important; }
   /* ==== 事例のページ：最後の「この事例から言えること」は、上下を紺の線ではさんで大きく見せる ==== */
   .md-typeset .body.takeaway.takeaway { padding: 1.5rem 0 1.2rem !important; border-top: 2.5pt solid #003682 !important; border-bottom: 2.5pt solid #003682 !important; }
   .md-typeset .body.takeaway p { margin: 0 0 1.3rem; font-size: 17px !important; line-height: 2 !important; color: #111 !important; }
@@ -173,9 +177,17 @@
   .md-typeset .body.takeaway + .body.sources { margin-top: 1.4rem; }
 
   /* ---- リンク：紙では押せないので、色は残して下線だけ細く ---- */
-  .md-typeset a { color: #003682; }
+  /* 下線は1px（0.75pt）より細くできないので、線の色を薄くして細く見せる */
+  .md-typeset a { color: #003682; text-decoration: underline; text-decoration-color: rgba(0, 54, 130, .3) !important; text-decoration-thickness: 1px !important; text-underline-offset: 3px; }
 
   /* ---- 最後に付ける「ウェブ版」の案内（make_pdf.py が足す） ---- */
   .md-typeset .pdf-colophon { margin: .4rem 0 0; padding-top: 0; border-top: 1px solid #c9ced6; font-size: 12px !important; line-height: 1.7 !important; color: #444; break-inside: avoid; }
   .md-typeset .pdf-colophon b { font-weight: 500; color: #1a1a1a; }
+
+  /* 「足りないところ」は、引用の枠と出典まで1ページに収める */
+  .md-typeset .gaps > ol > li { padding-top: .3rem !important; padding-bottom: .3rem !important; }
+  .md-typeset .gaps > ol > li > p { margin-top: .2rem; margin-bottom: .2rem; line-height: 1.7; }
+  .md-typeset .gaps .pdf-cite { margin-top: .4rem; font-size: 11.5px; line-height: 1.55; }
+  .md-typeset .gaps + .body.note { margin-top: .4rem; }
+  .md-typeset .gaps + .body.note p { font-size: 11.5px !important; line-height: 1.55; }
 }

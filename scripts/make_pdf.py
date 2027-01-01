@@ -61,10 +61,12 @@ def toc_pages(pdf_path, heads):
         return re.sub(r"\s+", "", unicodedata.normalize("NFKC", t))
 
     texts = [flat(pg.extract_text() or "") for pg in PdfReader(pdf_path).pages]
+    keys = [(hid, flat(re.sub(r"<.*?>", "", title))) for hid, title in heads]
+    # 目次のあるページ（「目次」と全部の見出しがある最初のページ）では、目次の中の1回分を数えない
+    toc_no = next((n for n, t in enumerate(texts, 1) if "目次" in t and all(k in t for _, k in keys)), None)
     pages = {}
-    for hid, title in heads:
-        key = flat(re.sub(r"<.*?>", "", title))
-        hit = [n for n, t in enumerate(texts, 1) if key in t]
+    for hid, key in keys:
+        hit = [n for n, t in enumerate(texts, 1) if t.count(key) > (1 if n == toc_no else 0)]
         if hit:
             pages[hid] = hit[-1]
     return pages
@@ -139,6 +141,16 @@ def main():
                     '<li><span>%s</span><span class="pdf-toc-page" data-id="%s"></span></li>' % (t, i) for i, t in heads
                 )
                 html = html[:at] + toc + html[at:]
+            # ENEOSのページ：「何が起きていましたか？」の上に目次を置き、2ページ目から始める
+            if name == "eneos":
+                at = html.find('<h2 class="bar-title" id="q1">')
+                heads = re.findall(r'<h2 class="bar-title" id="(q\d+)">(.*?)</h2>', html, re.S)
+                if at == -1 or not heads:
+                    sys.exit("目次の差し込み先が見つかりません: " + src)
+                toc = '<nav class="pdf-toc"><p>目次</p><ol>%s</ol></nav>' % "".join(
+                    '<li><span>%s</span><span class="pdf-toc-page" data-id="%s"></span></li>' % (t, i) for i, t in heads
+                )
+                html = html[:at] + toc + html[at:]
             # 紙ではホバーの中身が消えるので、その前後の空白を取る（「。」だけが次の行に落ちるのを防ぐ）
             html = re.sub(r'\s+(<span class="cite-pop")', r"\1", html)
             html = re.sub(r"(</span></span>)\s+。", r"\1。", html)
@@ -178,7 +190,7 @@ def main():
                 pages = toc_pages(out, heads)
                 if pages:
                     html = re.sub(
-                        r'(<span class="pdf-toc-page" data-id="(t\d+)">)',
+                        r'(<span class="pdf-toc-page" data-id="([a-z]\d+)">)',
                         lambda m: m.group(1) + ("%d頁" % pages[m.group(2)] if m.group(2) in pages else ""),
                         html,
                     )

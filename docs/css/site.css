@@ -66,7 +66,8 @@
 /* 出典のホバー：PCはマウスを乗せる、スマホはタップ（tabindexでフォーカス）で原文を表示。
    吹き出しは段落の幅にそろえ、画面の外にはみ出さないようにする */
 .md-typeset .hero-lead,
-.md-typeset .gaps li { position: relative; }
+.md-typeset .gaps li,
+.md-typeset li:has(> .cite) { position: relative; }
 .md-typeset .cite { cursor: help; text-decoration: underline dotted; text-underline-offset: 4px; }
 .md-typeset .cite-pop {
   display: none;
@@ -85,6 +86,8 @@
   text-align: left;
   cursor: auto;
 }
+/* 吹き出しの中のリンクは、青帯の中でもリンクと分かる色にする */
+.md-typeset .cite .cite-pop a { color: #003682 !important; text-decoration: underline; }
 .md-typeset .cite-head { display: block; margin-bottom: 0.3rem; font-weight: 700; }
 .md-typeset .cite:hover .cite-pop,
 .md-typeset .cite:focus .cite-pop,

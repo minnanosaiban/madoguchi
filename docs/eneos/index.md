@@ -191,7 +191,7 @@ hide:
 <li><span class="t-date">2021年5月</span><span class="t-text">通報者提訴</span></li>
 <li><span class="t-date">2023年6月</span><span class="t-text">通報者側敗訴</span></li>
 <li><span class="t-date">2024年2月</span><span class="t-text">通報者提訴</span></li>
-<li><span class="t-date">2024年5月22日</span><span class="t-text">新社長が前社長のセクハラ不祥事に触れて通報を呼びかけたことも受け、通報フォームで通報</span></li>
+<li><span class="t-date">2024年5月22日</span><span class="t-text">新社長が前社長のセクハラ不祥事に触れて、全従業員に通報を呼びかけたことも受け、通報フォームで通報</span></li>
 <li class="key"><span class="t-date">2024年5月27日</span><span class="t-text">回答。「既に解決済みのため、調査不開始」</span></li>
 <li><span class="t-date">2025年9月</span><span class="t-text">通報者側敗訴</span></li>
 <li><span class="t-date">2026年9月29日</span><span class="t-text">弁護士の助言により、通報フォームで通報。その後、通報フォームで質問と指摘を重ねる</span></li>

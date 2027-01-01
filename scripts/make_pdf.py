@@ -47,6 +47,29 @@ def css_string(s):
     return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
 
 
+def toc_pages(pdf_path, heads):
+    """見出しごとのページ番号を返す。{id: ページ番号}。pypdf がなければ空。
+    見出しの文字は目次にも出るので、その文字がある最後のページを見出しのページとする。"""
+    try:
+        import unicodedata
+
+        from pypdf import PdfReader
+    except ImportError:
+        return {}
+
+    def flat(t):
+        return re.sub(r"\s+", "", unicodedata.normalize("NFKC", t))
+
+    texts = [flat(pg.extract_text() or "") for pg in PdfReader(pdf_path).pages]
+    pages = {}
+    for hid, title in heads:
+        key = flat(re.sub(r"<.*?>", "", title))
+        hit = [n for n, t in enumerate(texts, 1) if key in t]
+        if hit:
+            pages[hid] = hit[-1]
+    return pages
+
+
 def main():
     want = sys.argv[1:]
     pages = [p for p in PAGES if not want or p[0] in want]
@@ -107,6 +130,15 @@ def main():
                     sys.exit("指針本文の差し込み先が見つかりません: " + src)
                 box = '<div class="pdf-cite"><b>%s</b><br>%s</div>' % cite.groups()
                 html = html[: notes[-1].end()] + box + html[notes[-1].end() :]
+                # 2ページ目の「定めてほしいこと（案）」の上に、目次を置く。ページ番号は、一度PDFにしてから調べて入れる（下の toc_pages）
+                heads = re.findall(r'<h2 class="bar-title" id="(t\d+)">(.*?)</h2>', html, re.S)
+                at = html.find('<h2 class="bar-title" id="t4">')
+                if not heads or at == -1:
+                    sys.exit("目次の差し込み先が見つかりません: " + src)
+                toc = '<nav class="pdf-toc"><p>目次</p><ol>%s</ol></nav>' % "".join(
+                    '<li><span>%s</span><span class="pdf-toc-page" data-id="%s"></span></li>' % (t, i) for i, t in heads
+                )
+                html = html[:at] + toc + html[at:]
             # 本文の最後（.center-container を閉じる直前）に案内を入れる
             idx = html.rfind("</article>")
             if idx == -1:
@@ -116,25 +148,40 @@ def main():
             title = SITE_NAME if not path else SITE_NAME + "｜" + label.replace("　", " ")
             html = re.sub(r"<title>.*?</title>", "<title>%s</title>" % title, html, count=1, flags=re.S)
             tmp_html = os.path.join(tmp_dir, name + ".html")
-            with open(tmp_html, "w", encoding="utf-8") as f:
-                f.write(html)
-
             out = os.path.join(OUT, pdf_name)
-            subprocess.run(
-                [
-                    browser,
-                    "--headless=new",
-                    "--disable-gpu",
-                    "--no-pdf-header-footer",
-                    "--virtual-time-budget=10000",  # ウェブフォントの読み込みを待つ
-                    "--user-data-dir=" + profile,
-                    "--print-to-pdf=" + out,
-                    origin + "_pdf/" + name + ".html",
-                ],
-                check=True,
-                stdout=subprocess.DEVNULL,
-                stderr=subprocess.DEVNULL,
-            )
+
+            def render(doc):
+                with open(tmp_html, "w", encoding="utf-8") as f:
+                    f.write(doc)
+                subprocess.run(
+                    [
+                        browser,
+                        "--headless=new",
+                        "--disable-gpu",
+                        "--no-pdf-header-footer",
+                        "--virtual-time-budget=10000",  # ウェブフォントの読み込みを待つ
+                        "--user-data-dir=" + profile,
+                        "--print-to-pdf=" + out,
+                        origin + "_pdf/" + name + ".html",
+                    ],
+                    check=True,
+                    stdout=subprocess.DEVNULL,
+                    stderr=subprocess.DEVNULL,
+                )
+
+            render(html)
+            # 目次があるページは、できたPDFから見出しのページ番号を調べて入れ、もう一度刷る
+            if 'class="pdf-toc"' in html:
+                pages = toc_pages(out, heads)
+                if pages:
+                    html = re.sub(
+                        r'(<span class="pdf-toc-page" data-id="(t\d+)">)',
+                        lambda m: m.group(1) + ("%d頁" % pages[m.group(2)] if m.group(2) in pages else ""),
+                        html,
+                    )
+                    render(html)
+                else:
+                    print("（pypdf がないので、目次のページ番号は入れていません。pip install pypdf で入ります）")
             print("%s  (%d KB)" % (out, os.path.getsize(out) // 1024))
     finally:
         server.shutdown()

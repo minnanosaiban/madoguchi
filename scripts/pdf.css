@@ -56,7 +56,7 @@
   /* 見出しの上を広く、下を狭くして、見出しと中身をひとまとまりに見せる。表題のすぐ後はさらに広く */
   .md-typeset .hero-band + h2.bar-title.bar-title,
   .md-typeset .hero-band + .top-toc-ask + .top-toc + h2.bar-title.bar-title { margin-top: 4rem !important; }
-  .md-typeset #t4.bar-title.bar-title.bar-title { break-before: page; margin-top: 0 !important; } /* 要望の「定めてほしいこと（案）」は2ページ目から */
+  .md-typeset #t4.bar-title.bar-title.bar-title { margin-top: 16mm !important; } /* 要望の「定めてほしいこと（案）」は2ページ目。上に目次（.pdf-toc）が入り、そこで改ページする */
   .md-typeset .body { font-size: 15px; line-height: 1.8; }
   .md-typeset .body p.answer { margin: 0 0 .7rem; font-size: 17px !important; line-height: 1.65 !important; break-after: avoid; break-inside: avoid; }
   .md-typeset .body > ul > li, .md-typeset .body > ol > li { padding-top: .36rem !important; padding-bottom: .36rem !important; break-inside: avoid; }
@@ -132,6 +132,12 @@
   .md-typeset .top-hero .hero-note { padding-left: 1rem; border-left: 2px solid #b8c0cc; font-size: 15px !important; line-height: 1.85 !important; color: #1a1a1a !important; }
   .md-typeset .top-hero .hero-note + .hero-note { margin-top: 1.3rem; }
   .md-typeset .top-hero .pdf-cite { margin-top: 3rem; }
+  /* 目次（make_pdf.py が足す）。2ページ目の先頭に置く */
+  .md-typeset .pdf-toc { break-before: page; margin: 0; font-size: 14.5px; break-inside: avoid; }
+  .md-typeset .pdf-toc p { margin: 0 0 .4rem; font-size: 12.5px !important; font-weight: 700; letter-spacing: .3em; color: #003682 !important; }
+  .md-typeset .pdf-toc ol { margin: 0; padding: 0; list-style: none; border-top: 1px solid #c9ced6; }
+  .md-typeset .pdf-toc li { display: flex; justify-content: space-between; gap: 1rem; margin: 0; padding: .42rem .2rem; border-bottom: 1px solid #e3e6eb; color: #1a1a1a; }
+  .md-typeset .pdf-toc .pdf-toc-page { min-width: 2.5em; text-align: right; white-space: nowrap; color: #555; }
   /* ==== 要望のページ：2ページ目「定めてほしいこと（案）」は1ページを広く使う ==== */
   .md-typeset #t4 + .body.ask, .md-typeset #t4 + .body.ask li { font-size: 18px; line-height: 1.85; word-break: auto-phrase; }
   .md-typeset #t4 + .body.ask > ol > li { padding: 1.5rem 0 1.5rem 3.6rem !important; }

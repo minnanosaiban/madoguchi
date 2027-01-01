@@ -1,6 +1,6 @@
 ---
-title: 獨協医科大学埼玉医療センター
-description: 獨協医科大学埼玉医療センターの事例。
+title: 厚生労働省
+description: 厚生労働省への通報の事例。
 hide:
   - navigation
 ---
@@ -11,7 +11,7 @@ hide:
 
 <p class="kicker">通報事例</p>
 
-# 獨協医科大学<br>埼玉医療センター
+# 厚生労働省
 
 <p class="hero-sub">調査結果は知らされず、職務から外された</p>
 

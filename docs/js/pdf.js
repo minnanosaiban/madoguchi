@@ -8,7 +8,7 @@
   var PDFS = [
     { title: "すべてのページ", note: "1つにまとめたPDF", file: "madoguchi_all.pdf", ready: false, all: true },
     { title: "要望", file: "madoguchi_top.pdf", ready: true },
-    { title: "獨協医科大学埼玉医療センター", doc: true, file: "madoguchi_dokkyo.pdf", ready: false },
+    { title: "厚生労働省", doc: true, file: "madoguchi_mhlw.pdf", ready: false },
     { title: "ENEOS", doc: true, file: "madoguchi_eneos.pdf", ready: true },
     { title: "つくば市", doc: true, file: "madoguchi_tsukuba.pdf", ready: false },
     { title: "国会審議", doc: true, file: "madoguchi_kokkai.pdf", ready: false }

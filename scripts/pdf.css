@@ -131,7 +131,7 @@
   /* 理由の2段落：本文と同じ大きさ・濃さにして、左に細い線を付ける */
   .md-typeset .top-hero .hero-note { padding-left: 1rem; border-left: 2px solid #b8c0cc; font-size: 15px !important; line-height: 1.85 !important; color: #1a1a1a !important; }
   .md-typeset .top-hero .hero-note + .hero-note { margin-top: 1.3rem; }
-  .md-typeset .top-hero .pdf-cite { margin-top: 3rem; }
+  .md-typeset .top-hero .pdf-cite { margin-top: 4.6rem; }
   /* 目次（make_pdf.py が足す）。2ページ目の先頭に置く */
   .md-typeset .pdf-toc { break-before: page; margin: 0; font-size: 14.5px; break-inside: avoid; }
   .md-typeset .pdf-toc p { margin: 0 0 .4rem; font-size: 12.5px !important; font-weight: 700; letter-spacing: .3em; color: #003682 !important; }
@@ -157,6 +157,14 @@
   .md-typeset .case-hero .summary > div { padding: .7rem 0; }
   .md-typeset .case-hero .summary dt { font-weight: 700; color: #003682 !important; }
   .md-typeset .case-hero .summary dd { font-size: 15px; line-height: 1.8; }
+
+  /* 事例のページ：箇条書きの項目の上の余白を広げる（印の「–」も同じだけ下げる） */
+  .md-typeset .case-hero ~ .body > ul > li { padding-top: .85rem !important; }
+  .md-typeset .case-hero ~ .body > ul > li::before { top: 1.74rem !important; }
+
+  /* 「どこに、何を通報しましたか？」の4項目を同じページに収める（備考の画像と見出しの上を少し詰める） */
+  .md-typeset .case-hero ~ .body.note img.note-img { max-width: 245px; }
+  .md-typeset #q2.bar-title.bar-title.bar-title { margin-top: 13mm !important; }
 
   /* ==== 事例のページ：最後の「この事例から言えること」は、上下を紺の線ではさんで大きく見せる ==== */
   .md-typeset .body.takeaway.takeaway { padding: 1.5rem 0 1.2rem !important; border-top: 2.5pt solid #003682 !important; border-bottom: 2.5pt solid #003682 !important; }

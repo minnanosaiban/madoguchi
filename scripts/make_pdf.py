@@ -139,6 +139,9 @@ def main():
                     '<li><span>%s</span><span class="pdf-toc-page" data-id="%s"></span></li>' % (t, i) for i, t in heads
                 )
                 html = html[:at] + toc + html[at:]
+            # 紙ではホバーの中身が消えるので、その前後の空白を取る（「。」だけが次の行に落ちるのを防ぐ）
+            html = re.sub(r'\s+(<span class="cite-pop")', r"\1", html)
+            html = re.sub(r"(</span></span>)\s+。", r"\1。", html)
             # 本文の最後（.center-container を閉じる直前）に案内を入れる
             idx = html.rfind("</article>")
             if idx == -1:

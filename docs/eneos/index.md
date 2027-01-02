@@ -17,7 +17,7 @@ hide:
 
 <dl class="summary">
 <div><dt>通報</dt><dd>まず、豪州消費税の払いすぎた事実を通報。その後、知らされた通報の対応のなかに不適切な会計処理の疑いがあると指摘</dd></div>
-<div><dt>返ってきたもの</dt><dd>「解決済み」と通知。意味を尋ねると、国が挙げた濫用的通報の例とほぼ同じ言葉で通報者を注意</dd></div>
+<div><dt>返ってきたもの</dt><dd>「解決済み」と通知。意味を尋ねると、国が濫用的通報として例示した言葉とほぼ同じ言葉で通報者を注意</dd></div>
 </dl>
 
 <div class="hero-pdf"></div>
@@ -102,10 +102,10 @@ hide:
 <div class="body" markdown>
 
 **ひとつめの問題について**
-通報者の理解では、この支払いは、豪州法上「GST-free」にあたります。豪州のGST法は、豪州にいない外国の会社へのサービスを、条件を満たせばGST-freeとしています（38-190条）。そうであれば、豪州企業は消費税を請求すべきではありませんでした。
+豪州の法律では、GST-free（免税）の供給に、GST（豪州消費税）はかかりません（<span class="cite" tabindex="0" aria-describedby="cite-gst-free">豪州GST法9-5条・38-1条<span class="cite-pop" role="tooltip" id="cite-gst-free"><span class="cite-head">豪州GST法 9-5条・38-1条（原文の抜粋・訳は当サイト）</span>9-5条 “the supply is not a taxable supply to the extent that it is GST-free or input taxed.”（GST-freeまたは仕入税額控除のない非課税となる範囲では、課税供給ではない。）<br>38-1条 “If a supply is GST-free, then: no GST is payable on the supply”（供給がGST-freeであれば、その供給にGSTはかからない。）<br><a href="https://www.legislation.gov.au/C2004A00446/latest/text">A New Tax System (Goods and Services Tax) Act 1999（豪州政府の法令サイト・英語）</a></span></span>）。GST-freeにあたるサービスについて、豪州企業は豪州消費税を請求すべきではありませんでした。
 
 **ふたつめの問題について**
-本社の会計の記録には、この送金の請求が「GST還付額」（GSTは豪州消費税）と書かれています。会社法は、会社に、正確な会計帳簿を作るよう求めています（432条）。子会社が還付を受けていなかったのであれば、この記録は事実と違うことになります。
+本社の会計の記録には、この送金の請求が「GST還付額」と書かれています。法律は、正確な会計帳簿を作るよう求めています（<span class="cite" tabindex="0" aria-describedby="cite-kaisha432">会社法432条<span class="cite-pop" role="tooltip" id="cite-kaisha432"><span class="cite-head">会社法 432条1項</span>株式会社は、法務省令で定めるところにより、適時に、正確な会計帳簿を作成しなければならない。<br><a href="https://laws.e-gov.go.jp/law/417AC0000000086">会社法（e-Gov法令検索）</a></span></span>）。子会社が還付を受けていなかったのであれば、この記録は事実と違うことになります。
 
 </div>
 
@@ -164,7 +164,7 @@ hide:
 <p class="rep-head">ふたつめの問題について</p>
 <p>会社は、子会社が還付を受けて本社と精算した、と通報者に説明しました。しかし、どの支払いの還付かは示されませんでした。</p>
 <p>2024年の通報には、「解決済み」のため調査しない、と伝えられました。2026年に、その「解決済み」の意味を尋ねました。</p>
-<p>回答は、「すでに解決した事案であることを知りながら専ら自己の利益のために通報制度を利用することは、適切な制度利用とは言いかねます」でした。この言葉は、国が濫用的通報の例に挙げた言葉と、ほぼ同じです<span class="cite" tabindex="0" aria-describedby="cite-ranyou">（消費者庁の資料・検討会の報告書17〜18頁）<span class="cite-pop" role="tooltip" id="cite-ranyou"><span class="cite-head">消費者庁の資料と国の検討会の報告書</span>濫用的通報の例として、「既に是正され、解決した事案であることを知りながら、専ら自己の利益を実現するために行う通報」を挙げています。<br><a href="https://www.caa.go.jp/policies/policy/consumer_partnerships/meeting_materials/assets/consumer_partnerships_cms205_241105_04.pdf">消費者庁「濫用的通報について」（2024年11月・PDF）</a><br><a href="https://www.cao.go.jp/consumer/iinkai/2025/452/doc/20250212_shiryou1-2.pdf">公益通報者保護制度検討会 報告書（2024年12月・PDF）17〜18頁</a></span></span>。</p>
+<p>回答は、「すでに解決した事案であることを知りながら専ら自己の利益のために通報制度を利用することは、適切な制度利用とは言いかねます」でした。この言葉は、国が濫用的通報として例示した言葉と、ほぼ同じです<span class="cite" tabindex="0" aria-describedby="cite-ranyou">（消費者庁の資料・検討会の報告書17〜18頁）<span class="cite-pop" role="tooltip" id="cite-ranyou"><span class="cite-head">消費者庁の資料と国の検討会の報告書</span>濫用的通報の例示として、「既に是正され、解決した事案であることを知りながら、専ら自己の利益を実現するために行う通報」を挙げています。<br><a href="https://www.caa.go.jp/policies/policy/consumer_partnerships/meeting_materials/assets/consumer_partnerships_cms205_241105_04.pdf">消費者庁「濫用的通報について」（2024年11月・PDF）</a><br><a href="https://www.cao.go.jp/consumer/iinkai/2025/452/doc/20250212_shiryou1-2.pdf">公益通報者保護制度検討会 報告書（2024年12月・PDF）17〜18頁</a></span></span>。</p>
 </section>
 
 </div>
@@ -215,9 +215,9 @@ hide:
 
 会社は「解決済み」と伝えました。しかし、その解決が、通報者が問題にした支払いについてのものなのかは、分かりません。
 
-分からなければ、通報者は尋ねるしかありません。しかし、尋ねた結果、「すでに解決した事案であることを知りながら専ら自己の利益のために」制度を利用するのは適切でない、と注意されれば、それ以上指摘しにくくなります。
+分からなければ、通報者は尋ねるしかありません。しかし、尋ねた結果、国が濫用的通報として例示した言葉とほぼ同じ言葉で注意されれば、それ以上指摘しにくくなります。
 
-国の報告書の例には、何を知らされていれば「知りながら」と言えるのかは、書かれていません。
+国の例示は、「解決した事案であることを知りながら」行う通報です。しかし、何を知らされていれば「知りながら」と言えるのかは、書かれていません。
 
 [定めてほしいこと（案）を読む <i class="bi bi-arrow-right" aria-hidden="true"></i>](../index.md#t4)
 

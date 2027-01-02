@@ -67,7 +67,8 @@
    吹き出しは段落の幅にそろえ、画面の外にはみ出さないようにする */
 .md-typeset .hero-lead,
 .md-typeset .gaps li,
-.md-typeset li:has(> .cite) { position: relative; }
+.md-typeset li:has(> .cite),
+.md-typeset p:has(> .cite) { position: relative; }
 .md-typeset .cite { cursor: help; text-decoration: underline dotted; text-underline-offset: 4px; }
 .md-typeset .cite-pop {
   display: none;
@@ -799,3 +800,29 @@ a.pdf-menu__item:hover { color: var(--md-link-color); }
   .md-typeset .case-go i { display: inline-block; animation: arrow-nudge 1.4s ease-in-out infinite; }
 }
 @keyframes arrow-nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(5px); } }
+
+/* ---------- 通報の一覧（問題ごとにまとめ、日付と内容を2列に並べる）----------
+   罫線は使わない。まとまりは薄い面で、項目の区切りは余白で表す。 */
+.md-typeset .body .rep { margin: 0 0 .9rem; padding: 1.05rem 1.3rem 1.1rem; border-radius: 8px; background: var(--surface-gray); }
+.md-typeset .body .rep:last-child { margin-bottom: 0; }
+.md-typeset .body .rep p.rep-head { margin: 0 0 .55rem !important; font-size: 15px !important; font-weight: 700; line-height: 1.7; letter-spacing: 0; color: var(--md-typeset-color) !important; }
+.md-typeset dl.rep-list { margin: 0; }
+.md-typeset dl.rep-list > div { display: grid; grid-template-columns: 6.4em 1fr; column-gap: 1.1rem; }
+.md-typeset dl.rep-list > div + div { margin-top: .75rem; }
+.md-typeset dl.rep-list dt { margin: 0; font-size: 14px; font-weight: 700; line-height: 1.95; white-space: nowrap; color: var(--md-typeset-color); }
+.md-typeset dl.rep-list dd { margin: 0; font-size: 15px; line-height: 1.8; color: var(--body-soft); }
+@media only screen and (max-width: 767px) {
+  .md-typeset .body .rep { padding: .9rem 1rem 1rem; }
+  .md-typeset dl.rep-list > div { display: block; }
+  .md-typeset dl.rep-list > div + div { margin-top: .85rem; }
+  .md-typeset dl.rep-list dt { line-height: 1.7; }
+}
+@media print { .md-typeset .body .rep { break-inside: avoid; } }
+/* 通報の一覧の中の太字（「事実」「疑念」など）：本文より濃い黒にする */
+.md-typeset dl.rep-list dd b { font-weight: 700; color: var(--md-typeset-color); }
+/* 通報の一覧と同じ面に、文章を入れるとき */
+.md-typeset .body .rep > p:not(.rep-head) { margin: 0; font-size: 15px; line-height: 1.85; color: var(--body-soft); }
+.md-typeset .body .rep > p:not(.rep-head) + p { margin-top: .75rem; }
+/* 文章だけの備考（時系列の下など）：段落の間を空ける */
+.md-typeset .body.note.plain { margin-top: 1.8rem; }
+.md-typeset .body.note.plain p + p { margin-top: .7rem; }

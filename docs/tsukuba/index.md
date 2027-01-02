@@ -33,7 +33,7 @@ hide:
 <li><a href="#q3">通報者には、何が伝えられましたか？</a></li>
 <li><a href="#q6">通報の後、何が起きましたか？</a></li>
 <li><a href="#q7">外部の機関は、どう対応しましたか？</a></li>
-<li><a href="#q8">時系列</a></li>
+<li><a href="#q8">これまでの時系列</a></li>
 <li><a href="#q10">この事例から言えること</a></li>
 </ol>
 </nav>
@@ -108,7 +108,7 @@ hide:
 
 </div>
 
-## 時系列 {#q8 .bar-title}
+## これまでの時系列 {#q8 .bar-title}
 
 <div class="body" markdown>
 

@@ -17,6 +17,8 @@ hide:
 
 <p class="hero-ask">通報の結果は、その根拠となった事実まで含めて、通報した人に知らせるよう、国の指針で定めてください。</p>
 
+<p class="hero-note">通報窓口が通報した人のためのものではないとしても、根拠となった事実が示されなければ、通報した人には、対応への不審が残ります。</p>
+
 <p class="hero-note">通報の対象になった仕事を通報した人自身が担当している場合、結論の対象が分からなければ、いままでのやり方を続けてよいのかを判断できません。</p>
 
 <p class="hero-note">根拠となった事実が示されないまま、確かめようともう一度尋ねると、「解決した事案であることを知りながら」の通報、つまり濫用的通報だと示唆された例があります。</p>
@@ -77,7 +79,7 @@ hide:
 
 <div class="body cases">
 <a class="case-card" href="mhlw/"><span class="case-name">厚生労働省</span><span class="case-dl"><span class="k">通報</span><span class="v">リハビリの実施時間の過大申告など、診療報酬の請求に関する問題を、言語聴覚士が通報</span><span class="k">返ってきたもの</span><span class="v">病院からも行政からも、調査結果の通知はなし（通報者の説明）。その後、職務から外すと通告</span></span><span class="case-go">事例を読む <i class="bi bi-arrow-right" aria-hidden="true"></i></span></a>
-<a class="case-card" href="eneos/"><span class="case-name">ENEOS</span><span class="case-dl"><span class="k">通報</span><span class="v">まず、豪州消費税の払いすぎを通報。その後、通報への対応のなかに不適切な会計処理の疑いがあると指摘</span><span class="k">返ってきたもの</span><span class="v">「解決済み」と通知。意味を尋ねると、国が挙げた濫用的通報の例とほぼ同じ言葉で通報者を注意</span></span><span class="case-go">事例を読む <i class="bi bi-arrow-right" aria-hidden="true"></i></span></a>
+<a class="case-card" href="eneos/"><span class="case-name">ENEOS</span><span class="case-dl"><span class="k">通報</span><span class="v">まず、豪州消費税の払いすぎた事実を通報。その後、知らされた通報の対応のなかに不適切な会計処理の疑いがあると指摘</span><span class="k">返ってきたもの</span><span class="v">「解決済み」と通知。意味を尋ねると、国が挙げた濫用的通報の例とほぼ同じ言葉で通報者を注意</span></span><span class="case-go">事例を読む <i class="bi bi-arrow-right" aria-hidden="true"></i></span></a>
 <a class="case-card" href="tsukuba/"><span class="case-name">つくば市</span><span class="case-dl"><span class="k">通報</span><span class="v">現金の扱いと、県の監査への回答</span><span class="k">返ってきたもの</span><span class="v">「事実なし」。同じ通知が、事務の是正を求めていた</span></span><span class="case-go">事例を読む <i class="bi bi-arrow-right" aria-hidden="true"></i></span></a>
 </div>
 

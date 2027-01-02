@@ -5,8 +5,8 @@ site_dir: site
 nav:
   - 要望: index.md
   - 通報事例:
-      - 厚生労働省: mhlw/index.md
       - ENEOS: eneos/index.md
+      - 厚生労働省: mhlw/index.md
       - つくば市: tsukuba/index.md
   - 国会審議: kokkai/index.md
 extra_css:

@@ -11,7 +11,10 @@ hide:
 
 # 知らされない通報対応
 
+<div class="hero-subrow">
 <p class="hero-sub">通報窓口が、窓口として機能するために</p>
+<div class="hero-pdf"></div>
+</div>
 
 <p class="hero-lead"><em class="bouten">通報した人のために</em>、法律と国の指針は、2つのことを定めています。①通報を理由に不利益な扱いをしないことと、②対応の結果を知らせることです。しかし、②で定められているのは、「是正した」などの結論の通知までです <span class="cite" tabindex="0" aria-describedby="cite-shishin">（指針の解説19頁）<span class="cite-pop" role="tooltip" id="cite-shishin"><span class="cite-head">指針本文（指針の解説19頁）</span>書面により内部公益通報を受けた場合において、当該内部公益通報に係る通報対象事実の中止その他是正に必要な措置をとったときはその旨を、当該内部公益通報に係る通報対象事実がないときはその旨を、適正な業務の遂行及び利害関係人の秘密、信用、名誉、プライバシー等の保護に支障がない範囲において、当該内部公益通報を行った者に対し、速やかに通知する。<br><a href="https://www.caa.go.jp/policies/policy/consumer_partnerships/whisleblower_protection_system/overview/assets/consumer_partnerships_cms205_260331_03.pdf">指針の解説（PDF）19頁</a></span></span> 。</p>
 
@@ -20,8 +23,6 @@ hide:
 <p class="hero-note">通報の対象になった仕事を通報した人自身が担当している場合、結論の対象が分からなければ、いままでのやり方を続けてよいのかを判断できません。</p>
 
 <p class="hero-note">根拠となった事実が示されないまま、確かめようともう一度尋ねると、「解決した事案であることを知りながら」の通報、つまり濫用的通報だと示唆された例があります。</p>
-
-<div class="hero-pdf"></div>
 
 </div>
 
@@ -76,8 +77,8 @@ hide:
 ## 事例で起きたこと {#t1 .bar-title}
 
 <div class="body cases">
-<a class="case-card" href="mhlw/"><span class="case-name">厚生労働省</span><span class="case-dl"><span class="k">通報</span><span class="v">リハビリの実施時間の過大申告など、診療報酬の請求に関する問題を、言語聴覚士が通報</span><span class="k">返ってきたもの</span><span class="v">病院からも行政からも、調査結果の通知はなし（通報者の説明）。その後、職務から外すと通告</span></span><span class="case-go">事例を読む <i class="bi bi-arrow-right" aria-hidden="true"></i></span></a>
 <a class="case-card" href="eneos/"><span class="case-name">ENEOS</span><span class="case-dl"><span class="k">通報</span><span class="v">まず、豪州消費税の払いすぎた事実を通報。その後、知らされた通報の対応のなかに不適切な会計処理の疑いがあると指摘</span><span class="k">返ってきたもの</span><span class="v">「解決済み」と通知。意味を尋ねると、国が濫用的通報として例示した言葉とほぼ同じ言葉で通報者を注意</span></span><span class="case-go">事例を読む <i class="bi bi-arrow-right" aria-hidden="true"></i></span></a>
+<a class="case-card" href="mhlw/"><span class="case-name">厚生労働省</span><span class="case-dl"><span class="k">通報</span><span class="v">リハビリの実施時間の過大申告など、診療報酬の請求に関する問題を、言語聴覚士が通報</span><span class="k">返ってきたもの</span><span class="v">病院からも行政からも、調査結果の通知はなし（通報者の説明）。その後、職務から外すと通告</span></span><span class="case-go">事例を読む <i class="bi bi-arrow-right" aria-hidden="true"></i></span></a>
 <a class="case-card" href="tsukuba/"><span class="case-name">つくば市</span><span class="case-dl"><span class="k">通報</span><span class="v">現金の扱いと、県の監査への回答</span><span class="k">返ってきたもの</span><span class="v">「事実なし」。同じ通知が、事務の是正を求めていた</span></span><span class="case-go">事例を読む <i class="bi bi-arrow-right" aria-hidden="true"></i></span></a>
 </div>
 

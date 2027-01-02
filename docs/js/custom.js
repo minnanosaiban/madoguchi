@@ -61,3 +61,8 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 });
+
+// 印刷するときは、開閉する備考を開く（::details-content に対応していないブラウザのため）
+window.addEventListener("beforeprint", function () {
+  document.querySelectorAll("details.fold:not([open])").forEach(function (d) { d.open = true; });
+});

@@ -13,7 +13,10 @@ hide:
 
 # 国会での審議
 
+<div class="hero-subrow">
 <p class="hero-sub">公益通報者保護法の改正（2025年）</p>
+<div class="hero-pdf"></div>
+</div>
 
 <dl class="summary">
 <div><dt>結果</dt><dd>衆議院で修正のうえ可決され、2025年6月4日に参議院で可決、成立。施行は2026年12月1日</dd></div>
@@ -21,8 +24,6 @@ hide:
 <div><dt>次の見直し</dt><dd>施行後3年が目途（2029年ごろ）。政府案の5年を、衆議院の委員会が3年に修正</dd></div>
 <div><dt>このサイトの主題</dt><dd>濫用的通報には質問があり、政府は、まず実態を調査すると答弁。事業者が通報者に、何を調べ、何を確認したのかまで知らせるよう求める質問は、見当たらない</dd></div>
 </dl>
-
-<div class="hero-pdf"></div>
 
 </div>
 
@@ -319,6 +320,5 @@ hide:
 
 </div>
 
-<p class="case-nav"><a href="../#t6"><i class="bi bi-arrow-left" aria-hidden="true"></i> トップページ</a><a href="#kanren">このページの先頭へ <i class="bi bi-arrow-up" aria-hidden="true"></i></a></p>
 
 </div>

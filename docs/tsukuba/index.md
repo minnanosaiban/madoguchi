@@ -13,14 +13,15 @@ hide:
 
 # つくば市
 
+<div class="hero-subrow">
 <p class="hero-sub">「事実なし」。同じ通知が、是正を求めていた</p>
+<div class="hero-pdf"></div>
+</div>
 
 <dl class="summary">
 <div><dt>通報</dt><dd>生活保護の事務の誤り、訪問時の安全、県の監査への事実と異なる回答などを、市の職員が通報</dd></div>
 <div><dt>返ってきたもの</dt><dd>最初の報告には、1年余り判断が返らず。市の公益通報制度の通知は「事実なし」。同じ通知が、事務の是正を求めていた</dd></div>
 </dl>
-
-<div class="hero-pdf"></div>
 
 </div>
 
@@ -157,6 +158,5 @@ hide:
 
 </div>
 
-<p class="case-nav"><a href="../"><i class="bi bi-arrow-left" aria-hidden="true"></i> トップページ</a><span></span></p>
 
 </div>

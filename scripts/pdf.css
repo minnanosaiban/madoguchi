@@ -179,9 +179,14 @@
 
   /* 「どこに、何を通報しましたか？」はページの先頭から（その前のページはXの投稿画像を大きく） */
   .md-typeset #q2.bar-title.bar-title.bar-title { break-before: page; margin-top: 0 !important; }
-  /* 6ページ目に「通報の後」と「外部の機関」を収める */
-  .md-typeset #q6.bar-title.bar-title.bar-title { margin-top: 11mm !important; }
-  .md-typeset #q3.bar-title.bar-title.bar-title, .md-typeset #q7.bar-title.bar-title.bar-title { margin-top: 30mm !important; }
+  .md-typeset #q3.bar-title.bar-title.bar-title { margin-top: 30mm !important; }
+  /* 「通報者には」と「通報の後」を1ページに収める（最後の段落だけが次のページにこぼれないように、面と段落の余白を詰める） */
+  .md-typeset #q3 + .body .rep { margin-bottom: .5rem; padding: .65rem 1.1rem .7rem; }
+  .md-typeset #q3 + .body .rep > p:not(.rep-head) { line-height: 1.7; }
+  .md-typeset #q3 + .body .rep > p:not(.rep-head) + p { margin-top: .45rem; }
+  .md-typeset #q3 + .body .rep p.rep-head { margin-bottom: .3rem !important; }
+  .md-typeset #q6.bar-title.bar-title.bar-title { margin-top: 19mm !important; }
+  .md-typeset #q6 + .body > p { margin-bottom: .6rem; line-height: 1.7; }
   /* 事例のページ：1ページ目は表紙（訴えたい一文だけ）。目次は2ページ目の先頭で、その下に「何が起きていましたか？」 */
   .md-typeset #q1.bar-title.bar-title.bar-title { margin-top: 32mm !important; }
   /* ==== 事例のページ：最後の「この事例から言えること」は、上下を紺の線ではさんで大きく見せる ==== */

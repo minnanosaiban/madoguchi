@@ -13,14 +13,15 @@ hide:
 
 # 厚生労働省
 
+<div class="hero-subrow">
 <p class="hero-sub">調査結果は知らされず、職務から外された</p>
+<div class="hero-pdf"></div>
+</div>
 
 <dl class="summary">
 <div><dt>通報</dt><dd>リハビリの実施時間の過大申告など、診療報酬の請求に関する問題を、言語聴覚士が通報</dd></div>
 <div><dt>返ってきたもの</dt><dd>病院からも行政からも、調査結果の通知はなし（通報者の説明）。その後、職務から外すと通告</dd></div>
 </dl>
-
-<div class="hero-pdf"></div>
 
 </div>
 
@@ -156,6 +157,5 @@ hide:
 
 </div>
 
-<p class="case-nav"><a href="../"><i class="bi bi-arrow-left" aria-hidden="true"></i> トップページ</a><a href="../eneos/">次の事例：ENEOS <i class="bi bi-arrow-right" aria-hidden="true"></i></a></p>
 
 </div>

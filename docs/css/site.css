@@ -797,7 +797,8 @@ a.pdf-menu__item:hover { color: var(--md-link-color); }
 
 /* 「事例を読む →」「資料を読む →」の矢印を、右へゆっくり動かす（動きを減らす設定の人には動かさない） */
 @media (prefers-reduced-motion: no-preference) {
-  .md-typeset .case-go i { display: inline-block; animation: arrow-nudge 1.4s ease-in-out infinite; }
+  .md-typeset .case-go i,
+  .md-typeset .top-toc-ask i { display: inline-block; animation: arrow-nudge 1.4s ease-in-out infinite; }
 }
 @keyframes arrow-nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(5px); } }
 
@@ -826,3 +827,49 @@ a.pdf-menu__item:hover { color: var(--md-link-color); }
 /* 文章だけの備考（時系列の下など）：段落の間を空ける */
 .md-typeset .body.note.plain { margin-top: 1.8rem; }
 .md-typeset .body.note.plain p + p { margin-top: .7rem; }
+
+/* ---------- 帯の副題の行：右端にPDFのボタンを置く ----------
+   開いて最初の画面で、印刷できる資料だと分かるようにする。スマホでは副題の下に置く。 */
+.md-typeset .hero-subrow { display: flex; align-items: flex-end; justify-content: space-between; gap: 1.2rem; margin: 0.7rem 0 0; }
+.md-typeset .hero-band .hero-subrow .hero-sub { flex: 1 1 auto; margin-top: 0; }
+.md-typeset .hero-subrow .hero-pdf { flex: none; margin: 0 0 0.2rem; }
+@media only screen and (max-width: 767px) {
+  .md-typeset .hero-subrow { display: block; }
+  .md-typeset .hero-subrow .hero-pdf { justify-content: flex-start; margin: 0.9rem 0 0; }
+  .md-typeset .hero-subrow .hero-pdf .pdf-menu { position: relative; }
+  .md-typeset .hero-subrow .hero-pdf .pdf-menu__panel { left: 0; right: auto; width: calc(100vw - 1.6rem); max-width: 22rem; }
+}
+@media print { .md-typeset .hero-subrow { display: block; } }
+
+/* PDFメニュー：開けるPDFは、アイコンと紺の文字、乗せると薄い面で、押せると分かるようにする */
+.pdf-menu__item { justify-content: flex-start; }
+.pdf-menu__icon { flex: none; width: 1.3em; font-size: 17px; font-style: normal; text-align: center; color: var(--md-link-color); }
+.pdf-menu__name { flex: 1 1 auto; }
+.md-typeset .hero-pdf a.pdf-menu__item, a.pdf-menu__item { color: var(--md-link-color); font-weight: 700; cursor: pointer; }
+a.pdf-menu__item:hover { background: var(--surface-gray); }
+a.pdf-menu__item .pdf-menu__name { text-decoration: underline; text-underline-offset: 3px; }
+a.pdf-menu__item .pdf-menu__kind { display: inline-block; text-decoration: none; }
+
+/* 事例・資料の帯：下の余白を、帯の上端から題名（ENEOSなど）の文字までの高さに揃える（どちらも約120px） */
+@media screen and (min-width: 768px) { .md-typeset .hero-band.case-hero { padding-top: 3.05rem; padding-bottom: 6rem; } }
+/* トップの帯：上（題名の文字まで）と下（最後の文字から）を、事例の帯と同じ約120pxにする */
+@media screen and (min-width: 768px) { .md-typeset .hero-band.top-hero { padding-top: 5.35rem; padding-bottom: 5.6rem; } }
+
+/* ---------- 開閉する備考：左右に細い線、中央に題と「v」。左の縦棒はなし ----------
+   テーマ標準の details の枠・色・アイコンは打ち消す。 */
+.md-typeset details.body.note.fold { display: block; margin-top: 48px; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; overflow: visible; font-size: 15px; }
+.md-typeset details.body.note.fold > summary { display: flex; align-items: center; gap: 1rem; min-height: 0; margin: 0; padding: .4rem 0; border: 0; background: none; color: var(--md-link-color); font-size: 14px; font-weight: 400; text-align: center; list-style: none; cursor: pointer; }
+.md-typeset details.body.note.fold > summary::-webkit-details-marker { display: none; }
+.md-typeset details.body.note.fold > summary::before,
+.md-typeset details.body.note.fold > summary::after { content: ""; position: static; flex: 1 1 1.5rem; width: auto; height: 1px; margin: 0; background: var(--line-strong); -webkit-mask: none; mask: none; transform: none; }
+.md-typeset details.body.note.fold > summary > span { flex: 0 1 auto; }
+.md-typeset details.body.note.fold > summary > span::after { content: ""; display: inline-block; width: .42em; height: .42em; margin-left: .55em; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-.2em) rotate(45deg); }
+.md-typeset details.body.note.fold[open] > summary > span::after { transform: translateY(.05em) rotate(225deg); }
+.md-typeset details.body.note.fold > summary:hover > span { text-decoration: underline; text-underline-offset: 4px; }
+.md-typeset details.body.note.fold[open] > summary { margin-bottom: 1rem; }
+.md-typeset details.body.note.fold > p { margin-left: 0; margin-right: 0; }
+/* 印刷では閉じていても中身を出し、「v」は出さない */
+@media print {
+  .md-typeset details.body.note.fold::details-content { content-visibility: visible; display: block; height: auto; }
+  .md-typeset details.body.note.fold > summary > span::after { display: none; }
+}

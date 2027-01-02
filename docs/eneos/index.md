@@ -13,14 +13,15 @@ hide:
 
 # ENEOS
 
+<div class="hero-subrow">
 <p class="hero-sub">	「解決済み」の根拠は示されず、<br>尋ねると濫用的通報を示唆された</p>
+<div class="hero-pdf"></div>
+</div>
 
 <dl class="summary">
 <div><dt>通報</dt><dd>まず、豪州消費税の払いすぎた事実を通報。その後、知らされた通報の対応のなかに不適切な会計処理の疑いがあると指摘</dd></div>
 <div><dt>返ってきたもの</dt><dd>「解決済み」と通知。意味を尋ねると、国が濫用的通報として例示した言葉とほぼ同じ言葉で通報者を注意</dd></div>
 </dl>
-
-<div class="hero-pdf"></div>
 
 </div>
 
@@ -109,9 +110,11 @@ hide:
 
 </div>
 
-<div class="body note" markdown>
+<details class="body note fold" markdown>
+<summary><span>参考：消費税の支払先の豪州企業について</span></summary>
 
-<span class="note-label">― ― ― 参考 ― ― ―</span><br>消費税の支払先となった豪州企業のグループは、ENEOSホールディングスが2026年5月に公表した海外事業の買収で、ENEOS側に助言しています<!--（[同グループの発表](https://www.nortonrosefulbright.com/en-sg/news/press-releases/2026/05/norton-rose-fulbright-advises-eneos-on-acquisition-of-regional-refining-and-downstream-assets)）-->。なお、本事例で扱う支払いは、シェブロン事業の買収とは別のプロジェクトに関するものです。
+
+消費税の支払先となった豪州企業のグループは、ENEOSホールディングスが2026年5月に公表した海外事業の買収で、ENEOS側に助言しています<!--（[同グループの発表](https://www.nortonrosefulbright.com/en-sg/news/press-releases/2026/05/norton-rose-fulbright-advises-eneos-on-acquisition-of-regional-refining-and-downstream-assets)）-->。なお、本事例で扱う支払いは、シェブロン事業の買収とは別のプロジェクトに関するものです。
 
 <img class="note-img" src="img/nikkei-post-20260514.png" alt="ENEOSによる米シェブロン事業の買収を伝える、日本経済新聞 電子版のXへの投稿（2026年5月14日）" loading="lazy">
 
@@ -121,7 +124,7 @@ hide:
 
 画像：この買収を伝える投稿（[高市早苗氏のXより](https://x.com/takaichi_sanae/status/2055225416172859483)、2026年5月15日）
 
-</div>
+</details>
 
 ## どこに、何を通報しましたか？ {#q2 .bar-title}
 
@@ -141,7 +144,7 @@ hide:
 <p class="rep-head">ふたつめの問題について</p>
 <dl class="rep-list">
 <div><dt>2018年11月</dt><dd>ひとつめの問題の通報の前後に発生した<b>「事実経過」</b>を通報フォームで通報、その後面談等</dd></div>
-<div><dt>2024年5月</dt><dd>新社長が前社長のセクハラ不祥事に触れて、全従業員に通報を呼びかけたことも受け、子会社から本社への送金は明確である一方、子会社が本社の分の還付を受けたことは確認できないことによる<b>「疑念」</b>を通報フォームで通報</dd></div>
+<div><dt>2024年5月</dt><dd>子会社から本社への送金は明確なのに、子会社が本社の分の還付を受けたことは確認できない、という<b>「疑念」</b>を通報フォームで通報。当時、新社長が、前社長のセクハラ不祥事に触れて、全従業員に通報を呼びかけていた。</dd></div>
 <div><dt>2026年9月</dt><dd>弁護士の助言により、通報者に通知した「解決済み」は、是正したという意味か、問題がなかったという意味か、と通報フォームで<b>「照会」</b>するかたちで通報</dd></div>
 </dl>
 </section>
@@ -178,6 +181,8 @@ hide:
 
 通報後に結んだ契約（2018年9月）は、豪州消費税は課さないが、豪州企業が課すべきと判断すれば請求できる、と定めています。
 
+この契約は、2024年2月提訴の裁判で争点になりました。通報者は、これを通報者に通知すべき是正措置だと主張しましたが、裁判所はその通知の義務を認めませんでした。（労働判例ジャーナル No.163）
+
 また、通報の後、その業務の移管が行われ、通報者は、会社と豪州企業の契約に関する情報から遮断された状態になりました。裁判所は、業務の移管は担当者の異動に伴うもので、不利益な取扱いではないと判断しました。
 
 </div>
@@ -186,7 +191,7 @@ hide:
 
 <div class="body" markdown>
 
-**ふたつめの問題については、2024年5月に、疑念を明確化した通報を行いました。この通報への対応は、裁判では争われていません。**
+**ふたつめの問題の「疑念」は、裁判では争っていません。2024年5月に、この疑念点を明確化した通報をしました。**
 {.answer}
 
 <ol class="timeline">
@@ -197,13 +202,13 @@ hide:
 <li><span class="t-date">2019年10月</span><span class="t-text">通報に対する回答</span></li>
 <li><span class="t-date">2021年5月</span><span class="t-text">提訴。通報に対して調査をしなかったことなどが争点</span></li>
 <li><span class="t-date">2023年6月</span><span class="t-text">通報者側敗訴</span></li>
-<li><span class="t-date">2024年2月</span><span class="t-text">提訴。<span class="cite" tabindex="0" aria-describedby="cite-saiban">是正措置を通報者に通知しなかったこと<span class="cite-pop" role="tooltip" id="cite-saiban"><span class="cite-head">2024年2月提訴の裁判の争点</span>争点は、通報後に、会社が豪州企業と結んだ消費税の扱いを定める契約（2018年9月）についてです。通報者は、これを通報者に通知すべき是正措置だと主張しましたが、裁判所はその通知の義務を認めませんでした。（労働判例ジャーナル No.163）</span></span>が争点</span></li>
-<li><span class="t-date">2024年5月22日</span><span class="t-text">新社長が前社長のセクハラ不祥事に触れて、全従業員に通報を呼びかけたことも受け、通報フォームで通報</span></li>
+<li><span class="t-date">2024年2月</span><span class="t-text">提訴。是正措置を通報者に通知しなかったことが争点</span></li>
+<li><span class="t-date">2024年5月22日</span><span class="t-text">通報フォームで通報。当時、新社長が、前社長のセクハラ不祥事に触れて、全従業員に通報を呼びかけていた</span></li>
 <li class="key"><span class="t-date">2024年5月27日</span><span class="t-text">回答。「既に解決済みのため、調査不開始」</span></li>
 <li><span class="t-date">2025年9月</span><span class="t-text">通報者側敗訴</span></li>
 <li><span class="t-date">2026年9月29日</span><span class="t-text">弁護士の助言により、通報フォームで通報。その後、通報フォームで質問と指摘を重ねる</span></li>
 <li class="key"><span class="t-date">2026年10月5日</span><span class="t-text">回答。通報者に濫用的通報を示唆</span></li>
-<li><span class="t-date">2026年11月5日</span><span class="t-text">弁護士を通じて内容証明で照会。豪州の税務当局から子会社へ金銭の支払いがあったのか</span></li>
+<li><span class="t-date">2026年11月5日</span><span class="t-text">弁護士を通じて内容証明で照会</span></li>
 <li><span class="t-date">現在</span><span class="t-text">照会に対する会社回答を受け、次の照会内容を検討中</span></li>
 </ol>
 
@@ -231,6 +236,5 @@ hide:
 </div>
 -->
 
-<p class="case-nav"><a href="../"><i class="bi bi-arrow-left" aria-hidden="true"></i> トップページ</a><a href="../tsukuba/">次の事例：つくば市 <i class="bi bi-arrow-right" aria-hidden="true"></i></a></p>
 
 </div>
